@@ -1,81 +1,2615 @@
-
-{
-  "data": [
-    {
-      "question": "What is the main mission of IDSC, and how does it support decision-makers in Egypt?",
-      "expected_answer": "IDSC aims to reinforce decision-makers' efforts on developmental issues by providing supportive alternatives, recommendations, and scenarios.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p4_c0",
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p4_c1"
-      ]
-    },
-    {
-      "question": "Which major digital and information infrastructure initiatives did IDSC contribute to establishing?",
-      "expected_answer": "IDSC contributed to the citizen's ID project, introducing the Internet to Egypt, establishing the Strategic Documents Center and Public Opinion Poll Center, and developing information centers and government services.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p4_c2"
-      ]
-    },
-    {
-      "question": "What strategic economic documents did IDSC produce?",
-      "expected_answer": "IDSC produced the State Ownership Policy for Assets and the Egyptian Economy's Most Prominent Strategic Directions (2024-2030) document.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p4_c3"
-      ]
-    },
-    {
-      "question": "How was IDSC recognized internationally for its work as a think tank?",
-      "expected_answer": "IDSC received international recognition through its rankings in the University of Pennsylvania's Think Tanks and Civil Societies Program, including being among the top 20 think tanks responding to COVID-19 in 2020 and ranking 14th in Africa and the Middle East.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p5_c0",
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p5_c1"
-      ]
-    },
-    {
-      "question": "What awards did IDSC receive in 2023?",
-      "expected_answer": "In 2023, IDSC received six Digital Government Awards in Dubai and three Globee Business Awards.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p5_c2"
-      ]
-    },
-    {
-      "question": "How many international awards did IDSC win over the last five years, and what recognition did it receive in 2024?",
-      "expected_answer": "IDSC won 18 international awards over five years. In January 2024, it received three Middle East and North Africa Stevie Awards trophies, including two gold awards.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p5_c1",
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p5_c2",
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p5_c3"
-      ]
-    },
-    {
-      "question": "What were the major political and social transformations Egypt pursued in 2024?",
-      "expected_answer": "Egypt pursued political reforms, institutional and legal modernization, and social welfare programs focused on food security, employment, housing support, and poverty alleviation.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p10_c0",
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p10_c1"
-      ]
-    },
-    {
-      "question": "What role did the 2024 presidential elections play in Egypt's transformation?",
-      "expected_answer": "The presidential elections held in 2024 were described as one of the most significant milestones in Egypt's democratic journey.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p10_c0"
-      ]
-    },
-    {
-      "question": "What economic characteristics does Egypt aim to strengthen as it moves toward 2025?",
-      "expected_answer": "Egypt aims to build a more resilient, inclusive, and diversified economy while consolidating reforms and strengthening democratic institutions.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p11_c0"
-      ]
-    },
-    {
-      "question": "Which chapters of the report focus on Egypt's political achievements and social development?",
-      "expected_answer": "The report covers political topics such as democratic elections, legislative changes, the government program, national security, and diplomacy. Its social development topics include healthcare, education, social protection, women and youth empowerment, disability rights, children, and culture.",
-      "relevant_chunk_ids": [
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p8_c0",
-        "Building the Future Egypt’s Political and Social Achievements in 2024 and the Road to 2025_p9_c0"
-      ]
-    }
-  ]
-}
+[
+  
+  {
+    "question": "How does the performance of neural machine learning systems differ between masculine and feminine pronouns?",
+    "expected_answer": "Neural machine learning systems tend to perform better for masculine pronouns than for feminine ones.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p1_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  
+  {
+    "question": "What challenges are highlighted in resolving coreference in the example involving Roxanne and Isabel?",
+    "expected_answer": "The challenge highlighted is the difficulty in resolving coreference due to multiple entities and pronouns, as seen in the complex relationships between Roxanne, Isabel, and other characters.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p2_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What are some popular approaches to coreference resolution mentioned in the document?",
+    "expected_answer": "Popular approaches to coreference resolution mentioned include rule-based methods, mention pair, mention ranking, and clustering.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p1_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What does the document say about the e2e-coref model's performance in pronoun resolution?",
+    "expected_answer": "The document states that the e2e-coref model, despite being state-of-the-art in coreference resolution, did not show good results in the pronoun resolution task.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p2_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the overall conclusion drawn in the document regarding gender bias in pronoun resolution?",
+    "expected_answer": "The overall conclusion is that the BERT-based solution achieves a much lower gender bias in pronoun resolution compared to traditional methods.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the main goal of the competition mentioned in the document regarding coreference resolution systems?",
+    "expected_answer": "The main goal is to build a coreference resolution system that is not susceptible to gender bias and works equally well for masculine and feminine pronouns.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p2_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What are the three mutually-exclusive classes for pronoun resolution in the dataset?",
+    "expected_answer": "The three mutually-exclusive classes are either A, B, or 'Neither'.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p2_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What evaluation metric was chosen for the competition, and what does it measure?",
+    "expected_answer": "The evaluation metric chosen is multiclass logarithmic loss, which measures the performance of the model in predicting the correct class for each pronoun.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p2_c5"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "How does the Google AI Language team address gender bias in pronoun resolution?",
+    "expected_answer": "They address gender bias by creating a gender-balanced labeled corpus of 8,908 ambiguous pronoun-name pairs and running state-of-the-art coreference resolution models to measure performance separately for masculine and feminine pronouns.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the definition of 'gender bias' as measured by the Google AI Language team?",
+    "expected_answer": "Gender bias is defined as the ratio B = F / M, where F is the F1 score for feminine pronoun-named entity pairs and M is the F1 score for masculine pronoun-named entity pairs.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What heuristics did the Google AI Language team propose for improving pronoun resolution?",
+    "expected_answer": "They proposed simple heuristics called surface, structural, and Wikipedia cues, with the best being 'Parallelism' and 'URL'.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What were the F1 scores achieved by the 'Parallelism + URL' cue compared to e2e-coref?",
+    "expected_answer": "The 'Parallelism + URL' cue achieved F1 scores of 0.742 for masculine and 0.716 for feminine pronouns, which were better than those of e2e-coref.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What observation did the Google AI Language team make regarding Transformer architecture in coreference resolution?",
+    "expected_answer": "They observed that the coreference signal is localized on specific heads in the deep layers of the network.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What was the performance of Transformer models compared to other heuristics in terms of F1 scores?",
+    "expected_answer": "The Transformer models did not perform better than e2e-coref or Parallelism cues, with F1 scores lower than 0.63.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the significance of the BERT-based pronoun resolution system mentioned in the document?",
+    "expected_answer": "The BERT-based pronoun resolution system is reported to be much stronger and more gender-unbiased compared to previous models.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the architecture of BERT and how many transformer layers does it have?",
+    "expected_answer": "BERT is a transformer architecture with 12 to 24 transformer layers.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c5"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What auxiliary task does BERT perform alongside predicting missing words?",
+    "expected_answer": "BERT also learns to resolve whether two consequent sentences are connected to each other.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "Describe the process of extracting BERT embeddings for named entities and pronouns.",
+    "expected_answer": "Embeddings for entities A, B, and pronouns are concatenated from Cased and Uncased large BERT models, with the best results from intermediate layers (-4 to -6). Pointwise products of embeddings for Pronoun and entities A and B are also added.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c1",
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What modifications were made to the BERT classifier for the task?",
+    "expected_answer": "The 'run_classifier.py' script was modified, and preprocessing included stripping text to 64 symbols, segmenting it, running BERT Wordpiece, and adding start and end tokens.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What types of features were added to improve the model's performance?",
+    "expected_answer": "69 features were added, including predictions from coreference models, syntactic roles of entities, positional and frequency-based features, and named entities predicted with SpaCy.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c3",
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What was the effect of adding additional features on the quality of pronoun resolution?",
+    "expected_answer": "Adding all these features had only a minor effect on the quality of pronoun resolution, resulting in a 0.01 decrease in logarithmic loss.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "How many independently trained fine-tuned BERT classifiers were included in the final setup?",
+    "expected_answer": "The final setup includes 6 independently trained fine-tuned BERT classifiers.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What types of neural network architectures were used in the final setup?",
+    "expected_answer": "The final setup included 6 fine-tuned BERT classifiers and 5 multi-layered perceptrons trained with different combinations of BERT embeddings and hand-crafted features.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the significance of the pointwise products of embeddings in the context of the task?",
+    "expected_answer": "The pointwise products of embeddings express the similarity between the pronoun and entities A and B, and represent the extent to which entities A and B are similar to each other but differ from the pronoun.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "Which teams' solutions were referenced in the proposed pipeline?",
+    "expected_answer": "The proposed pipeline is built upon solutions by teams 'Ken Krige' and '[ods.ai] five zeros'.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p4_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What are the different models used for pronoun resolution in the study, and how do they differ in terms of input and output dimensions?",
+    "expected_answer": "The study uses two MLPs for Cased and Uncased BERT models, both taking 9216-dimensional input and outputting 112-dimensional vectors. Additionally, two Siamese networks were trained on distances between Pronoun and A-embeddings, and Pronoun and B-embeddings. Another MLP took only 69-dimensional feature vectors as input.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "How does the blending model improve the performance of pronoun resolution compared to the frozen model?",
+    "expected_answer": "The blending model combines predicted probabilities for A, B, and 'Neither' with a weight of 0.65 for the fine-tuned model and 0.35 for the frozen model, resulting in improved performance metrics such as logarithmic loss.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What was the impact of correcting mislabeled instances on the gender bias observed in the models?",
+    "expected_answer": "Correcting mislabeled instances led to a conclusion that the models became less susceptible to gender bias, as indicated by improved performance metrics after the corrections.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c3",
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c5"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What were the results of the GAP test and Kaggle test in terms of logarithmic loss for the different models?",
+    "expected_answer": "For the GAP test, the fine-tuned model had a logarithmic loss of 0.29, the frozen model had 0.299, and the blend model had 0.257. For the Kaggle test, the fine-tuned model had 0.192, the frozen model had 0.226, and the blend model had 0.185.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "How do the F1 scores of the proposed models compare to those reported in the GAP paper?",
+    "expected_answer": "The proposed solution achieved an overall F1 score of 0.911, which is significantly higher than the 0.729 reported for the 'Parallelism + URL' heuristic in the GAP paper.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What does the study conclude about the gender bias in pronoun resolution after correcting labels?",
+    "expected_answer": "The study concludes that fixing incorrect labels almost eliminates gender bias in terms of F1 score and accuracy of pronoun resolution.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c2",
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What are the performance metrics reported for the fine-tuned, frozen, and blended models on the GAP test set?",
+    "expected_answer": "The performance metrics reported include logarithmic loss, accuracy, and F1 score for masculine and feminine pronouns, with the fine-tuned model showing the best overall performance.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c0",
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the significance of the blending model's effect on logarithmic loss and F1 score?",
+    "expected_answer": "The blending model improves logarithmic loss by averaging predicted probabilities, making them less extreme, but does not significantly impact F1 score and accuracy.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What was the total number of label corrections proposed during the competition, and how many were applied to the GAP test set?",
+    "expected_answer": "A total of 158 label corrections were proposed during the competition, resulting in 66 pronoun coreferences being corrected for the GAP test set.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p5_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What does the study suggest about the overall performance of the proposed BERT-based approach compared to heuristics?",
+    "expected_answer": "The study suggests that the proposed BERT-based approach results in considerably better quality in pronoun resolution compared to the heuristics described in the GAP paper.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c2"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What datasets are planned for benchmarking the system mentioned in the document?",
+    "expected_answer": "The system is planned to be benchmarked on OntoNotes, Winograd, and DPR datasets.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "Which authors contributed to the paper discussing entity-centric coreference resolution?",
+    "expected_answer": "The authors are Kevin Clark and Christopher D. Manning.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the focus of the research conducted by Heeyoung Lee and colleagues?",
+    "expected_answer": "Their research focuses on deterministic coreference resolution based on entity-centric, precision-ranked rules.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c5"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What performance metrics are reported in the results table for the proposed models?",
+    "expected_answer": "The performance metrics reported are Logarithmic loss, Accuracy, and F1 score.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "How does the performance of the fine-tuned model compare to the frozen model in terms of F1 score?",
+    "expected_answer": "The fine-tuned model has an F1 score of 0.932, while the frozen model has an F1 score of 0.908.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the significance of the Winograd schema challenge mentioned in the document?",
+    "expected_answer": "The Winograd schema challenge is significant as it is a benchmark for evaluating coreference resolution systems.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c1"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "Which conference proceedings are referenced for the BERT model?",
+    "expected_answer": "The BERT model is referenced in the Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What are the authors' acknowledgments related to in the document?",
+    "expected_answer": "The authors acknowledge the Open Data Science community for discussions related to Natural Language Processing and Deep Learning, and express gratitude to Kaggle and Google AI Language teams for organizing the Gendered Pronoun Resolution challenge.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c3"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the overall F1 score for the blended model on the GAP test set?",
+    "expected_answer": "The overall F1 score for the blended model on the GAP test set is 0.926.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c0"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What does the acronym 'ELRA' stand for in the context of the document?",
+    "expected_answer": "ELRA stands for European Language Resources Association.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p6_c5"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the title of the work by Kellie Webster and others mentioned in the document?",
+    "expected_answer": "Mind the gap: A balanced corpus of gendered ambiguous pronouns.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c0",
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p3_c1",
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "Who are the editors of the Advances in Neural Information Processing Systems 30?",
+    "expected_answer": "I. Guyon, U. V. Luxburg, S. Bengio, H. Wallach, R. Fergus, S. Vishwanathan, and R. Garnett.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What type of features are discussed in the work by Sam Wiseman and colleagues?",
+    "expected_answer": "Learning global features for coreference resolution.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "In which conference proceedings was the work by Sam Wiseman et al. published?",
+    "expected_answer": "Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies.",
+    "relevant_chunk_ids": [
+      "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT_p7_c4"
+    ],
+    "source": "032_NLP_Resolving_Gendered_Ambiguous_Pronouns_with_BERT.pdf"
+  },
+  {
+    "question": "What is the main problem that knowledge graphs (KGs) face, and how does the proposed model address this issue?",
+    "expected_answer": "Knowledge graphs typically suffer from missing relations, which leads to the task of knowledge base completion or relation prediction. The proposed model addresses this issue by using an attention-based feature embedding that captures both entity and relation features in an entity's neighborhood, allowing it to encapsulate complex and hidden information.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How do translational models and CNN-based models differ in their approach to relation prediction?",
+    "expected_answer": "Translational models learn embeddings using simple operations and limited parameters, which results in low-quality embeddings. In contrast, CNN-based models learn more expressive embeddings due to their parameter efficiency and ability to consider complex relations.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c3",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What are the three main objectives of the proposed attention-based model for relation prediction?",
+    "expected_answer": "The three main objectives of the proposed model are: 1) to capture multi-hop relations surrounding a given node, 2) to encapsulate the diversity of roles played by an entity in various relations, and 3) to consolidate existing knowledge present in semantically similar relation clusters.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c5",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What mechanism does the proposed model use to enhance the flow of knowledge between entities?",
+    "expected_answer": "The proposed model uses relation composition to introduce an auxiliary edge between n-hop neighbors, which allows for the flow of knowledge between entities as the model depth increases.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "In what way does the proposed model extend graph attention mechanisms?",
+    "expected_answer": "The proposed model generalizes and extends graph attention mechanisms to capture both entity and relation features in a multi-hop neighborhood of a given entity.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What role do the generalized graph attention model and ConvKB play in the architecture of the proposed model?",
+    "expected_answer": "In the architecture of the proposed model, the generalized graph attention model acts as the encoder, while ConvKB serves as the decoder.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What insights does the empirical study provide regarding the proposed attention-based model?",
+    "expected_answer": "The empirical study offers insights into the efficacy of the attention-based model, demonstrating marked performance gains in comparison to state-of-the-art methods on all datasets.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What applications do knowledge graphs find uses in, according to the document?",
+    "expected_answer": "Knowledge graphs find applications in semantic search, dialogue generation, and question answering, among others.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the significance of the attention mechanism in the proposed model?",
+    "expected_answer": "The attention mechanism in the proposed model is significant because it guides attention to both entity and relation features in a multi-hop neighborhood, allowing for a more nuanced understanding of the relationships within the knowledge graph.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c5"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What are the main categories of knowledge graph (KG) embedding methods discussed in the document?",
+    "expected_answer": "The main categories of KG embedding methods discussed are compositional, translational, CNN based, and graph based models.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the proposed attention-based embedding model compare to state-of-the-art methods on the FB15K-237 dataset?",
+    "expected_answer": "The proposed attention-based embedding model achieves an improvement of 104% over the state-of-the-art method for the Hits@1 metric on the FB15K-237 dataset.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What are the limitations of compositional models like RESCAL and NTN?",
+    "expected_answer": "Compositional models like RESCAL and NTN require a large number of parameters to model relations, making them cumbersome to compute.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the primary advantage of translational models such as TransE and ComplEx?",
+    "expected_answer": "Translational models like TransE and ComplEx are faster, require fewer parameters, and are relatively easier to train compared to other models.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c5"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the main drawback of the R-GCN model compared to CNN based models?",
+    "expected_answer": "The R-GCN model does not outperform the CNN based models, which suggests that it may not be as effective for relation prediction tasks.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Describe the structure of a knowledge graph as defined in the document.",
+    "expected_answer": "A knowledge graph is denoted by G = (E,R), where E represents the set of entities (nodes) and R represents the set of relations (edges). A triple (es,r,e o) is represented as an edge r between nodes es and er in G.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the purpose of the scoring function f in embedding models?",
+    "expected_answer": "The scoring function f aims to learn an effective representation of entities and relations such that for a given input triple t, f(t) gives the likelihood of t being a valid triple.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How do graph attention networks (GATs) improve upon graph convolutional networks (GCNs)?",
+    "expected_answer": "GATs improve upon GCNs by learning to assign different weights to neighbors, allowing for a more nuanced aggregation of information from an entity's neighborhood.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c2",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What are the components of the ConvE model for relation prediction?",
+    "expected_answer": "The ConvE model comprises a convolutional layer, a fully connected projection layer, and an inner product layer for final predictions, using multiple filters to generate different feature maps.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c6"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the main advantage of Graph Attention Networks (GATs) over Graph Convolutional Networks (GCNs)?",
+    "expected_answer": "GATs learn to assign varying levels of importance to nodes in every node's neighborhood, rather than treating all neighboring nodes with equal importance as GCNs do.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the attention mechanism in GATs compute the relative attention values for edges?",
+    "expected_answer": "The relative attention αij is computed using a softmax function over all the values in the neighborhood of the source node.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the output of a single GAT layer and how is it calculated?",
+    "expected_answer": "The output of a single GAT layer is calculated using the equation ⃗x′i = σ(∑j∈Ni αijW⃗ xj), where σ is a non-linear function and αij are the normalized attention coefficients.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c5",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Why are GATs considered unsuitable for Knowledge Graphs (KGs)?",
+    "expected_answer": "GATs are unsuitable for KGs because they ignore relation (edge) features, which are integral to KGs where entities play different roles depending on their associated relations.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p3_c6"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Describe the input and output of the attentional layer proposed in the document.",
+    "expected_answer": "The input consists of two embedding matrices: entity embeddings represented by a matrix H and relation embeddings represented by a matrix G. The output consists of corresponding embedding matrices H′ and G′.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How is the representation of a triple associated with an entity learned in the proposed model?",
+    "expected_answer": "The representation of a triple is learned by performing a linear transformation over the concatenation of entity and relation feature vectors corresponding to that triple.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the purpose of applying the LeakyReLU non-linearity in the attention mechanism?",
+    "expected_answer": "The LeakyReLU non-linearity is applied after performing a linear transformation to get the absolute attention value of the triple.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Explain how relative attention values for triples are computed in the proposed model.",
+    "expected_answer": "Relative attention values are computed by applying softmax over the absolute attention values obtained from the linear transformation and LeakyReLU application.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c3",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What role do entities play in Knowledge Graphs according to the document?",
+    "expected_answer": "In Knowledge Graphs, entities play different roles depending on the relation they are associated with, as illustrated by the example of Christopher Nolan appearing in different triples.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the formula for computing the relative attention values αijk for a single triple?",
+    "expected_answer": "The formula for computing the relative attention values αijk is αijk = softmaxjk(bijk) = exp(bijk) / ∑n∈Ni ∑r∈Rij exp(binr).",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the model stabilize the learning process and encapsulate more information about the neighborhood?",
+    "expected_answer": "The model stabilizes the learning process and encapsulates more information about the neighborhood by using multi-head attention, which calculates embeddings through M independent attention mechanisms that are then concatenated.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c4",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p4_c5"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What transformation is applied to the input relation embedding matrix G in the graph attention layer?",
+    "expected_answer": "A linear transformation is applied to the input relation embedding matrix G, parameterized by a weight matrix WR, resulting in G′ = G.WR.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p5_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p5_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the purpose of averaging the embeddings in the final layer of the model?",
+    "expected_answer": "The purpose of averaging the embeddings in the final layer is to obtain final embedding vectors for entities, rather than concatenating the embeddings from multiple heads.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p5_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the model address the loss of initial embedding information during learning?",
+    "expected_answer": "The model addresses the loss of initial embedding information by linearly transforming the input entity embeddings Hi to obtain transformed embeddings Ht, and then adding the initial entity embedding information to the final attentional layer embeddings.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p5_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Describe the aggregation process for learning new entity embeddings in the model.",
+    "expected_answer": "The aggregation process involves capturing information from direct in-flowing neighbors in the first layer and accumulating information from n-hop neighbors in subsequent layers, allowing entities to gather knowledge from distant neighbors iteratively.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p5_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What training objective does the model borrow from Bordes et al. (2013)?",
+    "expected_answer": "The model borrows the idea of a translational scoring function, aiming to learn embeddings such that for a valid triple, the condition hi + gk ≈ hj holds, minimizing the L1-norm dissimilarity measure.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p5_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the role of the ConvKB decoder in the model?",
+    "expected_answer": "The ConvKB decoder analyzes the global embedding properties of a triplet across each dimension and generalizes the transitional characteristics in the model.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How is the soft-margin loss used in training the model?",
+    "expected_answer": "The soft-margin loss is used to train the model by summing the losses over both valid and invalid triples, ensuring that the model learns to distinguish between them effectively.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What datasets were used to evaluate the proposed method in the study?",
+    "expected_answer": "The study used five benchmark datasets: WN18RR, FB15k-237, NELL-995, UMLS, and Alyawarra Kinship.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the proposed method address the problem of inverse relations?",
+    "expected_answer": "The proposed method resolves the problem of inverse relations by creating corresponding subset datasets WN18RR and FB15k-237, which were designed to eliminate reversible relations present in WN18 and FB15K.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the training protocol for the relation prediction task?",
+    "expected_answer": "The training protocol involves creating two sets of invalid triples by replacing either the head or tail entity, sampling equal numbers of invalid triples from both sets, and using TransE embeddings to initialize the model.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c2",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What metrics are reported for evaluating the models in the relation prediction task?",
+    "expected_answer": "The reported metrics include mean reciprocal rank (MRR), mean rank (MR), and the proportion of correct entities in the top N ranks (Hits@N) for N = 1, 3, and 10.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c5"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What optimization method and learning rate were used in the training process?",
+    "expected_answer": "The Adam optimizer was used with an initial learning rate set at 0.001.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What are the statistics of the WN18RR dataset as mentioned in the document?",
+    "expected_answer": "The WN18RR dataset contains 40,943 entities, 11 relations, and a total of 93,003 triples, with a mean in-degree of 2.12 and a median in-degree of 1.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p7_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the performance of the proposed method compare to other models on the WN18RR dataset?",
+    "expected_answer": "The proposed method achieved a mean reciprocal rank (MRR) of 0.440 and Hits@1 of 36.1%, outperforming models like DistMult and TransE.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p7_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the significance of using auxiliary relations in the model?",
+    "expected_answer": "Auxiliary relations are used to aggregate more information about the neighborhood in sparse graphs, enhancing the model's ability to learn from the data.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c3",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the two-step training procedure described in the document?",
+    "expected_answer": "The two-step training procedure involves first training a generalized GAT to encode information about graph entities and relations, followed by training a decoder model like ConvKB for the relation prediction task.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p6_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What are the performance metrics of the proposed model compared to state-of-the-art methods on the FB15k-237 dataset?",
+    "expected_answer": "The proposed model significantly outperforms state-of-the-art results on five metrics for FB15k-237, achieving a mean rank of 965 and a Hits@N of 85.9, 94.1, and 98.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p7_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the attention distribution change during the training process according to the study?",
+    "expected_answer": "Initially, attention is distributed randomly. As training progresses, the model assigns more attention to direct neighbors and less to distant ones, eventually learning to gather multi-hop and clustered relation information.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p7_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What correlation was observed between PageRank values and MRR in the analysis conducted?",
+    "expected_answer": "A strong correlation coefficient of r = 0.808 was observed, indicating that increases in PageRank values correspond to increases in MRR values.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p7_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What anomaly was noted in the correlation between PageRank and MRR for the NELL-995 and WN18RR datasets?",
+    "expected_answer": "An anomaly was observed in the correlation for NELL-995 versus WN18RR, attributed to the highly sparse and hierarchical structure of WN18RR, which challenges the method's ability to capture information effectively.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p7_c5"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What impact does removing relation information have on the model's performance?",
+    "expected_answer": "Removing relation information has a significant negative impact on the results, suggesting that relation embeddings play a pivotal role in relation prediction.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p8_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What does the ablation study reveal about the importance of n-hop information in the model?",
+    "expected_answer": "The ablation study shows that omitting n-hop information leads to a significant drop in performance, indicating its importance in the model's effectiveness.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p8_c2",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p8_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "How does the proposed model's learning process on the FB15K-237 dataset compare to that on the WN18RR dataset?",
+    "expected_answer": "The learning process on FB15K-237 shows a gradual increase in attention values across epochs, while the WN18RR dataset also shows a similar trend but with different attention value ranges.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p8_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p8_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the conclusion regarding the proposed model's performance in relation prediction?",
+    "expected_answer": "The proposed model improves over state-of-the-art models by significant margins and effectively captures both entity and relation features in a multi-hop neighborhood.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p8_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What datasets were used to evaluate the proposed model and its comparison with state-of-the-art methods?",
+    "expected_answer": "The datasets used for evaluation include NELL-995, Kinship, FB15k-237, and WN18RR.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p7_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What future applications are proposed for the model discussed in the document?",
+    "expected_answer": "The model is intended to be extended for tasks such as dialogue generation and question answering, as well as to better perform on hierarchical graphs and capture higher-order relations between entities.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Which specific tasks can the proposed model learn embeddings for?",
+    "expected_answer": "The proposed model can learn embeddings for various tasks using knowledge graphs, including dialogue generation and question answering.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p2_c4",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What kind of support did the research receive, and from whom?",
+    "expected_answer": "The research received support from NVIDIA Corporation, which donated the Titan Xp GPU used for the research.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What are some of the references cited in the document related to semantic parsing?",
+    "expected_answer": "References related to semantic parsing include works by Jonathan Berant et al. from 2013 and 2014, focusing on semantic parsing on Freebase and via paraphrasing.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is one of the goals for the future development of the model?",
+    "expected_answer": "One of the goals is to better perform on hierarchical graphs and capture higher-order relations between entities.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c0"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Which conference proceedings are referenced for the work on question answering services?",
+    "expected_answer": "The work on question answering services is referenced in the proceedings of the Companion of the Web Conference 2018.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What type of analysis is mentioned as providing insight into the method's superiority?",
+    "expected_answer": "An exhaustive empirical analysis is mentioned as providing insight into the method's superiority for relation prediction on knowledge graphs.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p1_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p8_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the significance of the Titan Xp GPU in this research?",
+    "expected_answer": "The Titan Xp GPU was donated by NVIDIA Corporation and was used for the research, indicating the importance of computational resources in the study.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p9_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the main contribution of the paper by Ashish Vaswani et al. in 2017?",
+    "expected_answer": "The paper by Ashish Vaswani et al. in 2017, titled 'Attention is all you need', introduces a novel architecture that relies entirely on attention mechanisms, eliminating the need for recurrent or convolutional networks.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c2"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Which conference did Richard Socher and colleagues present their work on reasoning with neural tensor networks?",
+    "expected_answer": "Richard Socher and colleagues presented their work on reasoning with neural tensor networks at the Advances in Neural Information Processing Systems (NIPS) conference in 2013.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the focus of the research conducted by Yuanzhe Zhang and colleagues in 2016?",
+    "expected_answer": "The research conducted by Yuanzhe Zhang and colleagues in 2016 focuses on question answering over knowledge bases using neural attention that combines global knowledge information.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Compare the contributions of the papers by Théo Trouillon et al. and Bishan Yang et al. regarding link prediction.",
+    "expected_answer": "Théo Trouillon et al. (2016) contributed to link prediction by introducing complex embeddings for simple link prediction, while Bishan Yang et al. (2015) focused on embedding entities and relations for learning and inference in knowledge bases.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What type of networks did Robert West and colleagues explore in their 2014 paper?",
+    "expected_answer": "Robert West and colleagues explored knowledge base completion via search-based question answering in their 2014 paper.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c3"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "Identify the common theme among the works cited in the document regarding neural networks.",
+    "expected_answer": "The common theme among the works cited in the document is the application of neural networks and attention mechanisms for tasks related to knowledge base completion, link prediction, and question answering.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c0",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c1",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c2",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c3",
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c4"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What was the focus of the paper by Jorge Carlos Valverde-Rebaza and Alneu de Andrade Lopes in 2012?",
+    "expected_answer": "The paper by Jorge Carlos Valverde-Rebaza and Alneu de Andrade Lopes in 2012 focused on link prediction in complex networks based on cluster information.",
+    "relevant_chunk_ids": [
+      "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction_p10_c1"
+    ],
+    "source": "034_NLP_Learning_Attention_based_Embeddings_for_Relation_Prediction.pdf"
+  },
+  {
+    "question": "What is the accuracy of the Deep Neural Network model used to predict Chronic Kidney Disease (CKD)?",
+    "expected_answer": "The model produced an accuracy of 98%.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p1_c2",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which two attributes were identified as having the highest influence on CKD prediction?",
+    "expected_answer": "The two attributes identified were Creatinine and Bicarbonate.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p1_c2",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What are the common metrics used for disease detection mentioned in the document?",
+    "expected_answer": "Common metrics include Specificity, Sensitivity, and Accuracy.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the significance of machine learning in the context of kidney disease according to the document?",
+    "expected_answer": "Machine learning helps extract useful information from medical databases and can assist in predicting kidney disease.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p1_c3",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the dataset used for the study, and how many patients were included?",
+    "expected_answer": "The dataset consisted of 400 patients with 10 attributes obtained from Bade General Hospital.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p1_c2",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p5_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "How has the prevalence of kidney disease changed globally from 1990 to 2013?",
+    "expected_answer": "Kidney disease increased globally from 19 million in 1990 to 33 million in 2013.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What are the two methods mentioned for keeping kidneys functioning artificially?",
+    "expected_answer": "The two methods are dialysis and transplant.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the main purpose of the paper as outlined in the introduction?",
+    "expected_answer": "The main purpose is to use a Deep Neural Network model to predict CKD and evaluate its performance.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the relationship between chronic kidney disease and the intake of certain substances?",
+    "expected_answer": "Chronic kidney disease is becoming prevalent due to substances and elements we intake.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p1_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the expected outcome of using machine learning techniques in medical databases?",
+    "expected_answer": "The expected outcome is to draw useful information and extract hidden patterns and relationships from large datasets.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What accuracy did Ayon and Islam achieve for diabetes diagnosis using DNN on the PID dataset?",
+    "expected_answer": "Ayon and Islam achieved an accuracy of 98.35% for diabetes diagnosis using DNN on the PID dataset.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which machine learning algorithm yielded the highest accuracy in Shafi et al.'s study on avoiding cleft in the mother's womb?",
+    "expected_answer": "The Multilayer Perceptron (MLP), which is a Deep Neural Network, yielded the highest accuracy of 92.6%.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What were the accuracy scores for KNN and DNN in Sharma and Parmar's heart disease prediction model?",
+    "expected_answer": "The accuracy for KNN was 90.16% and for DNN with Talos optimization was 90.78%.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What factors were found to have a clear impact on chronic kidney disease patients according to Ahmed and Alshebly?",
+    "expected_answer": "The most important factors that have a clear impact on chronic kidney disease patients are creatinine and urea.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c3"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "How did Kriplani et al.'s deep neural network model perform in predicting chronic kidney disease?",
+    "expected_answer": "Kriplani et al.'s deep neural network model achieved an accuracy of 97% in predicting the presence or absence of chronic kidney disease.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c4"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the accuracy of the Adaptive Neuro Fuzzy Inference System (ANFIS) model presented by Norouzi et al.?",
+    "expected_answer": "The ANFIS model achieved an accuracy of 95%.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p4_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What were the accuracy results for Decision Tree and Naïve Bayes in predicting Chronic Kidney Disease according to Scholar (2018)?",
+    "expected_answer": "Scholar (2018) achieved an accuracy of 99.25% for Decision Tree and 98.75% for Naïve Bayes.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p4_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which study achieved a 100% accuracy in predicting CKD risk using a neuro-fuzzy algorithm?",
+    "expected_answer": "Chimwayi et al. (2017) achieved a 100% accuracy in predicting CKD risk using a neuro-fuzzy algorithm.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c3"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What were the performance metrics for the machine learning algorithms used by Ahmed and Alshebly on CKD patients?",
+    "expected_answer": "Ahmed and Alshebly reported an accuracy of 84.44%, sensitivity of 84.21%, specificity of 84.61%, and AUC of 84.41%.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the accuracy of the DNN model proposed by Kriplani et al. compared to other algorithms?",
+    "expected_answer": "Kriplani et al.'s DNN model showed better accuracy of 97% compared to other available algorithms.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p3_c4"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What dataset was used for predicting chronic kidney disease (CKD) and how many attributes does it contain?",
+    "expected_answer": "The dataset used for predicting CKD was collected from General Hospital in Gashua Local Government Area of Yobe State, containing 400 patient records with 11 attributes.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p5_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which algorithms were compared in the study and which one showed better accuracy for predicting CKD?",
+    "expected_answer": "The algorithms compared in the study were Decision Tree (DT), Naïve Bayes (NB), and Random Forest (RF). Decision Tree showed better accuracy with 99.25% compared to 98.75% for Naïve Bayes.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p4_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What preprocessing steps were taken for the dataset before using it in the model?",
+    "expected_answer": "The preprocessing steps included cleaning the data, replacing missing cells with the mean value of the attribute, and converting the attribute 'Sex' to numeric values for machine processing.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p5_c1",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p6_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the structure of the Deep Neural Network (DNN) model used in the study?",
+    "expected_answer": "The DNN model used has ten inputs, two hidden layers, and one output. The input and hidden layers use 'Relu' as the activation function, while the output layer uses Sigmoid.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p6_c1",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p6_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What performance metrics were used to evaluate the model?",
+    "expected_answer": "The performance metrics used to evaluate the model included accuracy, specificity, sensitivity, kappa statistic, precision, F1 score, ROC score, and recall.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p7_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the main finding regarding the use of DNN models in predicting CKD compared to other AI techniques?",
+    "expected_answer": "The main finding was that less work has been done with DNN models in predicting CKD, suggesting that DNN could achieve better results compared to other AI techniques.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p4_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "How were the attributes in the dataset categorized for the prediction of CKD?",
+    "expected_answer": "The attributes in the dataset were categorized into 11 parameters including Age, Gender, Sodium, Potassium, Chloride, Bicarbonate, Urea, Creatinine, Urea Acid, Albumin, and a classification target variable for CKD and non-CKD.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p5_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the significance of the confusion matrix in evaluating the model's performance?",
+    "expected_answer": "The confusion matrix indicates the statistical suitability of the model and its compatibility with the dataset, providing a visual representation of algorithm performance.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p7_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the accuracy achieved by Random Forest in predicting CKD according to the study?",
+    "expected_answer": "Random Forest achieved an accuracy of 97.5% in predicting CKD.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p4_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What preprocessing challenges were identified in the dataset used for CKD prediction?",
+    "expected_answer": "The preprocessing challenges included missing information, bad formats, and invalid information, which could lead to poor predictions in machine learning.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p5_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the definition of accuracy in the context of prediction models?",
+    "expected_answer": "Accuracy is defined as the number of correctly predicted data points out of all data points, expressed as the number of all correct predictions made divided by the total number of predictions made.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p7_c0",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p7_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "How is sensitivity (or recall) defined, and why is it important in medical diagnosis?",
+    "expected_answer": "Sensitivity, or recall, is defined as the proportion of actual positive cases that got predicted as positive, calculated as the ratio of true positives to the sum of true positives and false negatives. It is important in medical diagnosis because it measures the ability of a test to correctly identify those with the disease.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p8_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What does Cohen's Kappa measure in the context of classifier performance?",
+    "expected_answer": "Cohen's Kappa measures the performance of a classifier by comparing two sets of classified data, with values ranging from 0 to 1, where higher values indicate better agreement between the classifier's predictions and the true labels.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p8_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What are the precision and recall values reported for the DNN model in the study?",
+    "expected_answer": "The DNN model achieved a precision of 100% and a recall of 96%.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the overall prediction accuracy of the DNN model when tested with unseen data?",
+    "expected_answer": "The overall prediction accuracy of the DNN model was 98% when tested with unseen data.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Describe the confusion matrix results for the DNN model as presented in the study.",
+    "expected_answer": "The confusion matrix showed that the DNN model correctly classified 29 samples as non-CKD and 30 samples as CKD, with 1 CKD sample misclassified, totaling 59 correctly classified samples.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p9_c0",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p10_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What does the F1 Score represent in the evaluation of the DNN model?",
+    "expected_answer": "The F1 Score represents the harmonic mean between precision and recall, indicating the model's preciseness and robustness in classifying records.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p8_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What were the results regarding overfitting in the DNN model during training?",
+    "expected_answer": "The results indicated no overfitting, as both training and validation accuracy improved with iterations, showing a decline in loss accuracy at similar levels for both sets.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c0",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which features were identified as having the most influence in CKD prediction?",
+    "expected_answer": "The features identified as having the most influence in CKD prediction were Creatinine and Bicarbonate, followed by Urea, Potassium, Sodium, Urea Acid, Age, Chloride, Gender, and Albumin.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What attributes were found to have the highest influence on Chronic Kidney Disease (CKD) prediction according to the study?",
+    "expected_answer": "The attributes with the highest influence on CKD prediction were Creatinine and Bicarbonate.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "How accurate was the DNN model in predicting the presence of kidney disease?",
+    "expected_answer": "The DNN model achieved an accuracy of 98% in predicting the presence of kidney disease.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p1_c2",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c0",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c3"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the main goal of the research conducted in the paper?",
+    "expected_answer": "The main goal of the research was to use a DNN model for the prediction of kidney disease with a high degree of accuracy.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which two attributes were highlighted as having significant influence on CKD prediction, and how do they compare to previous findings?",
+    "expected_answer": "Creatinine and Bicarbonate were highlighted as having significant influence, contrasting with previous findings by Ahmed and Alshebly (2019), which indicated that Creatinine and Urea had the highest influence.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c0",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What recommendations for further research were suggested in the paper?",
+    "expected_answer": "The paper suggested incorporating more data to create a larger dataset for improved accuracy and efficiency, and to compare the DNN model with other models for better performance.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What metrics were used to evaluate the performance of the DNN model?",
+    "expected_answer": "The performance of the DNN model was evaluated using seven different metrics.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c2",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p7_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the conclusion regarding the efficiency of the DNN model used in the study?",
+    "expected_answer": "The conclusion was that the DNN model proved to be efficient and suitable for the prediction of kidney disease.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which attribute was ranked highest in influence during the prediction with the DNN model?",
+    "expected_answer": "Bicarbonate was ranked highest in influence during the prediction with the DNN model.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What was the overall accuracy achieved when testing the DNN model with a new dataset?",
+    "expected_answer": "The overall accuracy achieved was 98% when the DNN model was tested with a dataset not used during training.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p11_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "How does the study's findings on influential attributes compare to those of Ahmed and Alshebly (2019)?",
+    "expected_answer": "The study found that Creatinine and Bicarbonate were the most influential attributes, whereas Ahmed and Alshebly (2019) found that Creatinine and Urea had the highest influence.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c0",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p12_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What are some machine learning techniques mentioned for predicting chronic kidney disease?",
+    "expected_answer": "The document mentions Logistic Regression, SVM, Random Forest, and Deep Artificial Neural Networks as techniques for predicting chronic kidney disease.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p13_c2",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p13_c3"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which publication discusses the global burden of kidney disease?",
+    "expected_answer": "The publication discussing the global burden of kidney disease is by Luyckx, V. A., Tonelli, M., & Stanifer, J. W. (2018) in the Bulletin of the World Health Organization.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p2_c0",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p14_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the focus of the study by Norouzi et al. (2016)?",
+    "expected_answer": "Norouzi et al. (2016) focused on predicting renal failure progression in chronic kidney disease using an integrated intelligent fuzzy expert system.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p4_c0"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What comparison is made by Sathya and Abraham (2013) in their research?",
+    "expected_answer": "Sathya and Abraham (2013) compare supervised and unsupervised learning algorithms for pattern classification.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p14_c1"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which authors contributed to the prediction of chronic kidney disease using machine learning?",
+    "expected_answer": "Authors such as Kumar, S. (2018) and Kriplani, H., Patel, B., & Roy, S. (2019) contributed to the prediction of chronic kidney disease using machine learning techniques.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p13_c2",
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p13_c3"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the significance of World Kidney Day as mentioned in the document?",
+    "expected_answer": "World Kidney Day is highlighted in the document as an event focused on chronic kidney disease awareness.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p14_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "Which authors discussed diabetes prediction systems in their research?",
+    "expected_answer": "Joshi, T. N., & Chawan, P. M. (2018) discussed diabetes prediction systems using Logistic Regression and SVM.",
+    "relevant_chunk_ids": [
+      "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep_p13_c2"
+    ],
+    "source": "037_Computer_Vision_Prediction_of_Chronic_Kidney_Disease_Using_Deep.pdf"
+  },
+  {
+    "question": "What is the primary goal of ramp metering as discussed in the document?",
+    "expected_answer": "The primary goal of ramp metering is to regulate vehicle flows from on-ramps to the mainline of the freeway to improve vehicle mobility and alleviate the negative impacts of capacity drop resulting from merging behaviors.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p1_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the proposed deep reinforcement learning (DRL) method differ from traditional ramp metering methods?",
+    "expected_answer": "The proposed DRL method differs from traditional methods by using traffic video frames as inputs to learn optimal control strategies directly from high-dimensional visual inputs, rather than relying on predefined traffic measures from point detectors.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p1_c1",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the benefits of using traffic cameras over point detectors for ramp metering?",
+    "expected_answer": "Traffic cameras cover larger areas and provide more detailed traffic information, such as vehicle locations, speeds, and headways, compared to point detectors which only reflect partial information.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p1_c1",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What results were observed in the real-world case study when comparing the DRL method to a state-of-the-practice method?",
+    "expected_answer": "The results showed that the DRL method resulted in lower travel times in the mainline, shorter vehicle queues at the on-ramp, and higher traffic flows downstream of the merging area.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p1_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What types of approaches are classified under responsive ramp metering methods?",
+    "expected_answer": "Responsive ramp metering methods can be classified as rule-based, optimization-based, and RL-based approaches.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c4"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the significance of the large-scale experiment conducted in Minneapolis-Saint Paul regarding ramp metering?",
+    "expected_answer": "The experiment demonstrated that when ramp meters were turned off, freeway capacity decreased by 9%, travel time increased by 22%, and crashes increased by 26%, highlighting the effectiveness of ramp metering.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the proposed DRL method utilize deep learning structures?",
+    "expected_answer": "The proposed DRL method takes advantage of special neural structures in deep learning that are capable of automatically extracting high-level features from raw traffic video data.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the three main outcomes of the proposed DRL method as mentioned in the document?",
+    "expected_answer": "The three main outcomes are lower travel times in the mainline, shorter vehicle queues at the on-ramp, and higher traffic flows downstream of the merging area.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p1_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the structure of the paper as outlined in the introduction?",
+    "expected_answer": "The paper is organized into a brief review of related literature, a description of the methodology, a demonstration in a real-world case study, and a final section summarizing the paper and discussing future research directions.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c3"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the main advantage of the PI-ALINEA over the original ALINEA?",
+    "expected_answer": "The PI-ALINEA performs better than the original ALINEA by considering cases where a bottleneck with a capacity lower than that of the merging area is present further downstream.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p2_c5"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How do optimization-based approaches differ from RL-based approaches in ramp metering?",
+    "expected_answer": "Optimization-based approaches optimize signal timings based on real-time traffic data and often use model predictive control, while RL-based approaches search for a policy that determines signal timings based on the current traffic state.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p3_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p3_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the typical states and actions considered in existing RL-based ramp metering approaches?",
+    "expected_answer": "The states are represented by traffic measures such as traffic density and volume, while the actions usually refer to the metering rate or signal phase selection.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p3_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the proposed method for local ramp metering based on traffic video data?",
+    "expected_answer": "The proposed method adopts a flexible two-phase control scheme where a policy trained from DRL determines whether the phase in the next time step is green or red based on the current traffic state.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p3_c2",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p3_c3"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the interaction process in the RL framework for ramp metering work?",
+    "expected_answer": "In the RL framework, the ramp meter acts as the agent interacting with the traffic system (environment) by taking control actions based on the current state, which leads to state transitions and rewards that quantify the effect of those actions.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p4_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p4_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the goal of the RL method in ramp metering?",
+    "expected_answer": "The goal of the RL method is to train the ramp meter agent to find an optimal policy that maximizes the discounted cumulative reward after a certain time step.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p4_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What challenges do optimization-based approaches face in ramp metering?",
+    "expected_answer": "Optimization-based approaches face challenges due to nonlinear control problems arising from the models used to describe traffic dynamics, making it difficult to find optimal signal timings.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p3_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What distinguishes the elements in the RL framework for ramp metering from those for intersection signal controls?",
+    "expected_answer": "The elements such as action, reward, and state in the RL framework for ramp metering are different from those used in intersection signal controls, despite some studies considering traffic video data as inputs for both.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p3_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the significance of the action-value function Q* in the RL method for ramp metering?",
+    "expected_answer": "The action-value function Q* is significant because it helps in learning the optimal policy by estimating the expected cumulative reward for taking a specific action in a given state.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p4_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the role of the Q-network in the Q-learning process described in the document?",
+    "expected_answer": "The Q-network approximates Q*(s, a) using a deep neural network that consists of several convolutional layers for feature extraction from video frames and fully-connected layers for estimating the Q value.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p4_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How is the traffic state represented in the system, and what does the position matrix contain?",
+    "expected_answer": "The traffic state at time step t is represented by a position matrix mt ∈ ℝX×Y, which includes the positions of vehicles and the signal states, indicating whether the previous action was green or red.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p4_c3",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p5_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What factors are considered in defining the reward for the agent, and how is it calculated?",
+    "expected_answer": "The reward is defined based on the speed in the merging area and the queue length at the on-ramp, calculated using the formula rt = ∑ (μvj + ωqj) / L, where μ > 0 and ω < 0 are weights for speed and queue length, respectively.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p5_c1",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p5_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the two approaches proposed to resolve the instability problem in training the Q-network?",
+    "expected_answer": "The two approaches are experience replay, which stores training data in a replay buffer for uniform sampling, and the target network, which is frozen during training and updated periodically by copying parameters from the Q-network.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "Describe the multi-task learning strategy implemented in the training process.",
+    "expected_answer": "The multi-task learning strategy involves predicting the mean speed in the merging area and the queue length at the on-ramp simultaneously, with the fully-connected layer in the Q-network extended to two layers for this purpose.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c1",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the significance of down-sampling before stacking matrices in the state representation?",
+    "expected_answer": "Down-sampling is introduced to reduce input dimensions while maintaining sufficient information about vehicle positions, which is crucial for efficient computation.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p5_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the position matrix represent the signal states in the traffic system?",
+    "expected_answer": "The position matrix represents the signal states by assigning values U_G or U_R at the position of the signal light based on whether the previous action was green or red.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p5_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the loss function used for training the Q-network, and how is it defined?",
+    "expected_answer": "The loss function is defined as L(wi) = E[(Q*(s, a) - Q(s, a, wi))^2], where Q*(s, a) is approximated by the deep neural network, and wi denotes the weights after the ith update.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the constants μ and ω used for in the reward calculation?",
+    "expected_answer": "The constant μ is a positive weight for the speed in the merging area, while ω is a negative weight for the queue length at the on-ramp, balancing the priorities between improving vehicle mobility and reducing delays.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p5_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "Explain how the Q-network handles large state spaces and the associated challenges.",
+    "expected_answer": "The Q-network can handle large state spaces through its deep learning architecture, but this raises challenges of instability during training, which are addressed by using experience replay and a target network.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the purpose of the ε-greedy strategy in the ramp metering policy?",
+    "expected_answer": "The ε-greedy strategy allows the agent to explore unknown policies that may be better, rather than always adopting the best action derived from the current Q(s, a, w).",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c3"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What parameters are initialized in the deep Q-learning algorithm for ramp metering?",
+    "expected_answer": "The parameters initialized include batch size k, learning rate η, decision step size L, exploration rate ε, freezing interval F, number of training episodes N, and number of training time steps T in one episode.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p7_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the proposed method evaluate the ramp metering policy?",
+    "expected_answer": "The proposed method is evaluated in SUMO, an open-source microscopic traffic simulator, using a freeway connecting Qingdao and Huangdao, with specific simulation parameters and traffic volumes.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p7_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p8_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the speed limits for the mainline and on-ramp in the simulation?",
+    "expected_answer": "The speed limit for the mainline is 80 km/h, while the speed limit at the on-ramp is 40 km/h.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p8_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the structure of the Q-network used for ramp metering?",
+    "expected_answer": "The Q-network is revised to accommodate an input size of 4×512 pixels, representing the traffic state by stacking observations from the previous two steps.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p9_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the maximum travel times recorded for the different scenarios evaluated?",
+    "expected_answer": "The maximum travel times recorded are 4.25 min for the no-control scenario, 3.75 min for the PI-ALINEA method, and 3.4 min for the DRL method.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p9_c2",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p9_c3"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does ramp metering affect vehicle travel times and traffic flow stability?",
+    "expected_answer": "Ramp metering reduces vehicle travel times and improves the stability of traffic flows in the mainline, especially as demand increases.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p9_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the role of the replay buffer in the deep Q-learning algorithm?",
+    "expected_answer": "The replay buffer stores transitions of the form <s, a, r, s'>, allowing the agent to sample past experiences uniformly to update the Q-network.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c1",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p6_c3"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the values of the key parameters in the deep Q-learning for ramp metering?",
+    "expected_answer": "The key parameters include replay buffer size B of 2×10^5, learning rate η of 2.5×10^-4, batch size k of 32, exploration rate ε of 0.1, freeze interval F of 10^4, decision step size L of 4 s, reward weight μ of 0.5, and reward weight ω of -0.1.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p9_c0",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p9_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the performance of the PI-ALINEA method compare to the no-control scenario in terms of vehicle travel time?",
+    "expected_answer": "The PI-ALINEA method does not consistently perform better than the no-control scenario; for instance, it increases vehicle travel time by 10% in the 6th experiment.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p10_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the average reduction in vehicle travel time when using the DRL method compared to the no-control scenario?",
+    "expected_answer": "On average, the DRL method reduces vehicle travel time by 13% compared to the no-control scenario.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p10_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the minimum speeds achieved by the PI-ALINEA and DRL methods compared to the no-control scenario?",
+    "expected_answer": "The minimum speeds resulting from the PI-ALINEA method and the DRL method are 13.3% and 20% higher than the minimum speed in the no-control scenario, respectively.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p10_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How do the queue lengths at the on-ramp compare between the PI-ALINEA method and the DRL method?",
+    "expected_answer": "The queues produced by the DRL method are shorter than those produced by the PI-ALINEA method, with maximum queue lengths of 67 m for DRL and 126 m for PI-ALINEA.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p11_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What correlation is observed between queue length and occupancy when using the PI-ALINEA method?",
+    "expected_answer": "When the PI-ALINEA method is adopted, the queue length and occupancy are highly correlated, leading to long queues at the on-ramp due to a long red phase.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p12_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What does the DRL method utilize in addition to downstream occupancy to manage ramp metering?",
+    "expected_answer": "The DRL method utilizes other information extracted from raw data, not solely relying on downstream occupancy.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p12_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the relationship between queue length and red ratio differ between the PI-ALINEA and DRL methods?",
+    "expected_answer": "The queue length generally increases with the red ratio for both methods, but the queues produced by the DRL method are shorter compared to those produced by the PI-ALINEA method.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p12_c1",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p13_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is observed about traffic flows during peak periods when comparing the DRL method to other scenarios?",
+    "expected_answer": "During peak periods between 8:10-8:35, traffic flows resulting from the DRL method are higher and more stable compared to the other scenarios.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p13_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What happens to traffic flows in the no-control scenario during the period of decreasing traffic demand?",
+    "expected_answer": "Traffic flows in the no-control scenario remain high during 8:45-8:55 because more vehicles are held in the system from previous periods.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p13_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the conclusion regarding the performance of the proposed DRL method compared to the traditional PI-ALINEA method?",
+    "expected_answer": "The proposed DRL method results in lower travel times in the mainline and shorter queues at the on-ramp compared to the traditional PI-ALINEA method.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p13_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the benefits of the proposed DRL method compared to the ALINEA method?",
+    "expected_answer": "The proposed DRL method results in lower travel times on the mainline, shorter vehicle queue lengths at the on-ramp, and better alleviates the negative impacts of capacity drop due to merging behaviors.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p13_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What factors could disturb the accuracy of vehicle location information in the proposed method?",
+    "expected_answer": "Factors such as weather, vehicle sizes, and colors could disturb the accuracy of vehicle location information.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p14_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What additional research areas are suggested for the proposed ramp metering method?",
+    "expected_answer": "Additional research is needed to design a robust ramp metering algorithm that can handle disturbances, adapt to abnormal events like accidents, and extend the method for coordinated ramp metering controls.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p14_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the funding source for the research presented in the document?",
+    "expected_answer": "The research is supported by the National Natural Science Foundation of China with Grant Nos. 71671124 and 71901164.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p14_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the significance of the data availability statement in the document?",
+    "expected_answer": "The data used to support the results of the study is available from the corresponding author upon request, indicating transparency and the possibility for further verification.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p14_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the implications of not considering abnormal events in the study?",
+    "expected_answer": "Not considering abnormal events like accidents limits the applicability of the proposed method in real-world scenarios, as it may not perform well under such conditions.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p14_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "How does the proposed method aim to improve ramp metering controls?",
+    "expected_answer": "The proposed DRL method aims to improve ramp metering controls by extracting useful information from video data to enhance decision-making processes.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p13_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the relationship between the proposed method and the concept of capacity drop?",
+    "expected_answer": "The proposed method is designed to better alleviate the negative impacts of capacity drop that result from massive merging behaviors.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p13_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are the potential future directions for the proposed ramp metering method?",
+    "expected_answer": "Future directions include designing a robust algorithm against disturbances, adapting to abnormal events, and extending the method for coordinated ramp metering controls.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p14_c0"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What does the absence of conflicts of interest indicate about the authors?",
+    "expected_answer": "The absence of conflicts of interest suggests that the authors have no financial or personal interests that could influence the research outcomes, enhancing the credibility of the study.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p14_c1"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What are some key applications of reinforcement learning in ramp metering as discussed in the document?",
+    "expected_answer": "Key applications include ramp metering in real-world conditions, freeway ramp-metering control, and ramp metering control for weaving sections in a connected vehicle environment.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c2",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c3"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "Which conference featured the application of reinforcement learning with continuous state space to ramp metering?",
+    "expected_answer": "The application was featured in the 15th International IEEE Conference on Intelligent Transportation Systems in 2012.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c2"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the focus of the paper by Belletti et al. published in 2018?",
+    "expected_answer": "The paper focuses on expert level control of ramp metering based on multi-task deep reinforcement learning.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c3"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "Identify two reinforcement learning approaches for traffic light control mentioned in the document.",
+    "expected_answer": "Two approaches are 'Intellilight', which is a reinforcement learning approach for intelligent traffic light control, and a deep reinforcement learning network for traffic light cycle control.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c4",
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c5"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What significant contribution to deep reinforcement learning is attributed to Mnih et al. in 2015?",
+    "expected_answer": "Mnih et al. contributed to human-level control through deep reinforcement learning.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c5"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What is the relationship between the works of Sutton and Barto and the field of reinforcement learning?",
+    "expected_answer": "Sutton and Barto's work, 'Reinforcement Learning: An Introduction', is a foundational text in the field of reinforcement learning.",
+    "relevant_chunk_ids": [
+      "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp_p15_c4"
+    ],
+    "source": "038_Computer_Vision_A_Deep_Reinforcement_Learning_Approach_for_Ramp.pdf"
+  },
+  {
+    "question": "What significant changes did Thomas Brennan implement during his management of Sunny Hills Farm?",
+    "expected_answer": "Thomas Brennan expanded the farm from 40 acres to 180 acres, planted an apple orchard in 1984, introduced wheat and sweet corn as field crops, and began rotating fields to maintain soil health.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p4_c0",
+      "sunny_hills_farm_guide_p4_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How did the founding years of Sunny Hills Farm reflect the challenges faced by Walter and Margaret Brennan?",
+    "expected_answer": "The founding years were difficult, highlighted by the collapse of the barn roof in 1956 due to heavy snow, and the couple's struggle to establish the farm with just six dairy cows and a small vegetable plot.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p3_c0",
+      "sunny_hills_farm_guide_p3_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What role did Clara Brennan-Ortiz play in the evolution of Sunny Hills Farm after 2008?",
+    "expected_answer": "Clara Brennan-Ortiz became the manager in 2008 and opened the farm to the public in 2010, allowing families to visit, meet animals, and learn about food production. She also established a proper farm shop and bakery in 2012.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p5_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Compare the initial business model of Sunny Hills Farm with the changes made by Clara Brennan-Ortiz.",
+    "expected_answer": "Initially, the business model relied on selling eggs and butter from a wooden table. Clara transformed this by opening the farm to visitors and establishing a proper farm shop and bakery to sell a variety of products directly to customers.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p3_c0",
+      "sunny_hills_farm_guide_p5_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What were the key agricultural practices introduced by Thomas Brennan to enhance the farm's productivity?",
+    "expected_answer": "Thomas Brennan introduced crop rotation to maintain soil health, kept detailed notebooks of weather and yields, and diversified crops by adding wheat and sweet corn.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p4_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What motivated Clara Brennan-Ortiz to return to Sunny Hills Farm and what changes did she implement?",
+    "expected_answer": "Clara was motivated by her experience in tourism and education to open the farm to the public, leading to the establishment of visitor programs and a dedicated farm shop.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p5_c0",
+      "sunny_hills_farm_guide_p5_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the significance of the apple orchard planted by Thomas Brennan.",
+    "expected_answer": "The apple orchard, planted in 1984, became significant as it eventually produced more apples than could be sold fresh, leading to the production of cider, which became popular in Maplewood.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p4_c0",
+      "sunny_hills_farm_guide_p4_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What was the original purpose of the wooden table at the end of the lane on Sunny Hills Farm?",
+    "expected_answer": "The wooden table was used by Margaret Brennan to sell eggs and butter, marking the beginning of the farm's retail operations.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p3_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What major projects did Clara Brennan-Ortiz undertake at Sunny Hills Farm, and what sustainability initiatives were introduced?",
+    "expected_answer": "Clara's major projects included building a farm shop to sell products directly to visitors and implementing sustainability initiatives such as installing solar panels and starting a composting programme for animal bedding and food waste in 2019.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p5_c1",
+      "sunny_hills_farm_guide_p6_c1",
+      "sunny_hills_farm_guide_p48_c0",
+      "sunny_hills_farm_guide_p49_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How has the ownership and management of Sunny Hills Farm evolved since its founding?",
+    "expected_answer": "Sunny Hills Farm was founded in 1952 by Walter and Margaret Brennan and is still owned and run by the Brennan family. Clara Brennan-Ortiz became the farm manager in 2008, and the farm now has a team of permanent staff organized into five departments.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p3_c0",
+      "sunny_hills_farm_guide_p6_c0",
+      "sunny_hills_farm_guide_p6_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What types of animals are kept at Sunny Hills Farm, and how are they cared for?",
+    "expected_answer": "Sunny Hills Farm keeps seven groups of animals: dairy cows, goats, sheep, chickens, ducks, horses, and rabbits. They are cared for by the Animal Care department, which checks them twice a day and has a veterinarian visit monthly.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p7_c0",
+      "sunny_hills_farm_guide_p7_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the dairy cows at Sunny Hills Farm, including their breed and milking process.",
+    "expected_answer": "The dairy herd consists of 48 Jersey cows, known for their rich cream milk. Milking occurs twice a day, and visitors can watch the afternoon milking from a viewing gallery, where a member of the Animal Care team explains the process.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p8_c0",
+      "sunny_hills_farm_guide_p8_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What unique characteristics do Nubian goats have, and why were they introduced to the farm?",
+    "expected_answer": "Nubian goats are recognized by their long, floppy ears and cheerful voices. They were introduced in 2011 to provide a safe animal for children to interact with, as Clara Brennan-Ortiz wanted a friendly animal for younger visitors.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p9_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the significance of the farm's motto, and how does it reflect the farm's operations?",
+    "expected_answer": "The farm's motto, 'Grow well, share more,' reflects its commitment to sustainable practices and community engagement, emphasizing the importance of quality farming and sharing its products with visitors.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p6_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does Sunny Hills Farm ensure the welfare of its animals during visitor interactions?",
+    "expected_answer": "The farm prioritizes animal welfare by moving tired, unwell, or stressed animals away from public areas and ensuring that visitors follow guidelines, such as washing hands after touching animals and only feeding them approved feed.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p7_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What facilities and features are available for visitors at Sunny Hills Farm?",
+    "expected_answer": "Visitors can enjoy a farm shop, bakery, and viewing gallery for milking. The goat yard features climbing platforms and wooden bridges, making it a popular spot for families, especially children.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p5_c1",
+      "sunny_hills_farm_guide_p9_c0",
+      "sunny_hills_farm_guide_p8_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What types of sheep are found at Sunny Hills Farm, and what is their significance?",
+    "expected_answer": "The sheep flock at Sunny Hills Farm consists mainly of Romney and Corriedale breeds, valued for their soft, long wool and calm nature.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p10_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does the farm manage its chicken population and what is the purpose of moving their hen houses?",
+    "expected_answer": "Sunny Hills Farm keeps 220 laying hens in four mobile hen houses that are moved around the pasture weekly to provide fresh grass and insects for the hens and to evenly distribute their natural fertilizer.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p11_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the role of ducks on the farm and how they contribute to crop protection.",
+    "expected_answer": "Ducks at Sunny Hills Farm eat slugs and snails in the vegetable garden and orchard, helping to protect crops without chemical sprays.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p12_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What activities are available for children at Sunny Hills Farm, specifically related to chickens and horses?",
+    "expected_answer": "Children can join the 10 o'clock egg collection with a staff member on weekday mornings and can also enjoy pony rides every afternoon from April to October.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p11_c1",
+      "sunny_hills_farm_guide_p13_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the significance of the Spring Lambing Weekend at Sunny Hills Farm?",
+    "expected_answer": "The Spring Lambing Weekend in April celebrates the birth of lambs and allows visitors to see newborn lambs and learn about caring for ewes during lambing.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p10_c0",
+      "sunny_hills_farm_guide_p30_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does the farm ensure the safety of its hens at night?",
+    "expected_answer": "At night, the hens are shut inside their mobile hen houses to protect them from foxes.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p11_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What types of products are made from the sheep's wool at Sunny Hills Farm?",
+    "expected_answer": "The sheep's wool is cleaned, sorted, and sent to a mill where it is spun into yarn, which is then sold in the farm shop either natural or dyed with plant colors.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p10_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What precautions should visitors take when feeding the goats at Sunny Hills Farm?",
+    "expected_answer": "Visitors should hold their hand flat when feeding the goats, keep paper maps and hats out of reach, and never climb into the goat yard.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p9_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What types of rabbits are housed in the petting barn at Sunny Hills Farm, and how are they cared for during petting sessions?",
+    "expected_answer": "The petting barn is home to 25 rabbits, including Dutch, Lionhead, and Mini Lop breeds. They are calm, well handled, and used to gentle visitors. Petting sessions occur every hour and last fifteen minutes, with a maximum of twelve children at a time to prevent stress on the rabbits.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p14_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does Sunny Hills Farm ensure the health of its soil for crop production?",
+    "expected_answer": "Sunny Hills Farm follows a crop rotation plan introduced by Thomas Brennan in the 1980s to prevent soil exhaustion. They also use composted animal bedding as their main fertilizer.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p16_c0",
+      "sunny_hills_farm_guide_p16_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the significance of honey bees at Sunny Hills Farm, and what products are derived from them?",
+    "expected_answer": "Honey bees at Sunny Hills Farm pollinate the apple orchard and strawberry field, which is crucial for the harvest. Honey is harvested twice a year and sold in the farm shop, while beeswax is made into candles and lip balm.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p15_c0",
+      "sunny_hills_farm_guide_p15_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the activities available for visitors in Field A during the summer.",
+    "expected_answer": "In Field A, visitors can purchase fresh sweet corn from the farm shop, which is harvested from late July until early September. Additionally, in August, a section of the field is transformed into the Sunny Hills Corn Maze, where visitors can collect stamps for a prize.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p17_c0",
+      "sunny_hills_farm_guide_p17_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What precautions should visitors take when interacting with the rabbits in the petting barn?",
+    "expected_answer": "Visitors should always hold rabbits close to their body and support them underneath. They should never pick up a rabbit by its ears.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p14_c0",
+      "sunny_hills_farm_guide_p14_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the main features of the crop fields at Sunny Hills Farm, and how are they managed?",
+    "expected_answer": "The crop fields are labeled A to F and are managed by the Crop and Orchard department. They are maintained using crop rotation and composted animal bedding as fertilizer, with hedges and wildflower strips for wildlife shelter.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p16_c0",
+      "sunny_hills_farm_guide_p16_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "When do the hay wagon rides occur at Sunny Hills Farm, and what is their duration?",
+    "expected_answer": "The hay wagon rides occur on weekends and during all major seasonal events, lasting for 20 minutes.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p13_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the role of the beekeeper at Sunny Hills Farm, and when does she give talks?",
+    "expected_answer": "The beekeeper, Lucy Tran, gives a short talk at the observation hive inside the shop on Sunday mornings.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p15_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What types of apples are grown in Field C, and what is unique about the Brennan Red variety?",
+    "expected_answer": "Field C grows three varieties of apples: Honeycrisp, Gala, and Brennan Red. The Brennan Red variety is unique because it was developed on the farm by Thomas Brennan and is a sweet, deep-red apple found nowhere else.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p19_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does the farm utilize strawberries that are not sold fresh?",
+    "expected_answer": "Strawberries that are not sold fresh are made into jam in the farm bakery kitchen, which is one of the shop's best-selling products.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p18_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the process and timeline for growing wheat in Field E.",
+    "expected_answer": "Wheat in Field E is sown in October and harvested the following July. When ripe, the field turns golden, and visitors often take photographs from a nearby hill.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p21_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What activities do school groups participate in at Field F, and how does this relate to the vegetable garden's purpose?",
+    "expected_answer": "School groups visit Field F to plant seeds, pull weeds, and dig potatoes, learning how vegetables grow. Each spring, a group plants something that a later group will harvest in autumn, making the garden an outdoor classroom.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p22_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the significance of the pumpkin harvest in Field D, and what happens to pumpkins that are not sold?",
+    "expected_answer": "The pumpkin harvest in Field D is significant as it becomes the Pumpkin Patch in October where visitors can choose and cut their own pumpkins. Pumpkins that are not sold are either fed to pigs of a neighboring farm or added to the compost heap.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p20_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the main uses of wheat harvested from Field E?",
+    "expected_answer": "The wheat harvested from Field E is partly milled into flour at a small stone mill for baking bread sold in the farm shop, while the rest is sold to a cooperative in the valley.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p21_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does the farm ensure the cleanliness of strawberries in Field B?",
+    "expected_answer": "To keep the strawberries clean and dry, straw is laid between the rows in Field B.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p18_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What role do the farm's honey bees play in the apple orchard?",
+    "expected_answer": "The farm's honey bees pollinate the apple trees in Field C, which is essential for the apple harvest.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p15_c0",
+      "sunny_hills_farm_guide_p19_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Who manages Sunny Hills Farm and what is the structure of the staff?",
+    "expected_answer": "Sunny Hills Farm is managed by Clara Brennan-Ortiz, representing the third generation of the Brennan family. The farm has a team of permanent staff organized into five departments: Animal Care, Crop and Orchard, Farm Shop and Bakery, Visitor Services and Education, and Maintenance and Administration.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p23_c0",
+      "sunny_hills_farm_guide_p23_c1",
+      "sunny_hills_farm_guide_p6_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the responsibilities of the Animal Care department?",
+    "expected_answer": "The Animal Care department, led by Samuel Okafor, is responsible for looking after all the farm's animals, leading public animal activities, and maintaining health records for every animal.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p24_c0",
+      "sunny_hills_farm_guide_p24_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How many permanent staff are in the Crop and Orchard department and what are their main tasks?",
+    "expected_answer": "The Crop and Orchard department has 12 permanent staff. Their main tasks include planting, tending, and harvesting crops, managing crop rotation, and operating the tractors and stone mill.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p25_c0",
+      "sunny_hills_farm_guide_p25_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What unique product does the Farm Shop and Bakery department offer, and who is responsible for it?",
+    "expected_answer": "The Farm Shop and Bakery department offers the Brennan Red apple pie, created by Henry Liu, who is the department leader and a baker.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p26_c0",
+      "sunny_hills_farm_guide_p39_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the role of the Visitor Services and Education department.",
+    "expected_answer": "The Visitor Services and Education department, led by Amina Hassan, welcomes visitors, sells tickets, runs the information desk, plans seasonal events, and manages the school trip program.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p27_c0",
+      "sunny_hills_farm_guide_p27_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the significance of seasonal workers and volunteers at Sunny Hills Farm?",
+    "expected_answer": "Seasonal workers and volunteers are significant as they help during busy periods like the strawberry season and apple harvest, but they are not counted among the permanent staff.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p23_c0",
+      "sunny_hills_farm_guide_p23_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does the Crop and Orchard department contribute to the farm's operations beyond crop management?",
+    "expected_answer": "In addition to crop management, the Crop and Orchard department operates the tractors and runs the stone mill that grinds wheat into flour.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p25_c0",
+      "sunny_hills_farm_guide_p25_c1"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What training does the Visitor Services and Education department provide?",
+    "expected_answer": "The Visitor Services and Education department trains volunteers who assist during busy events, such as the Apple Festival and Winter Lights.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p27_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Who leads the Maintenance and Administration Department at Sunny Hills Farm, and what are some of their responsibilities?",
+    "expected_answer": "The Maintenance and Administration Department is led by Peter Novak, who has been responsible for the farm's buildings and machinery since 2006. His team repairs fences, gates, buildings, and machinery, maintains solar panels and the water system, and keeps paths and the car park in good condition.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p28_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What seasonal events does Sunny Hills Farm host in April and June, and what activities are associated with each?",
+    "expected_answer": "In April, the Spring Lambing Weekend celebrates the arrival of new lambs, allowing visitors to watch lambs in the lambing shed and participate in activities like bottle-feeding calves. In June, Strawberry Days occur, featuring pick-your-own strawberries, a jam-making workshop, and a competition for the largest strawberry picked.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p29_c0",
+      "sunny_hills_farm_guide_p30_c0",
+      "sunny_hills_farm_guide_p31_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the Summer Night Market at Sunny Hills Farm, including its schedule and features.",
+    "expected_answer": "The Summer Night Market takes place every Friday evening in July from 6 PM to 10 PM. Entry to the market area is free, and it features local food producers, artists, and craftspeople, along with live music and wood-fired pizza served at the cafe. The animal areas and fields are closed during the event.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p32_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the significance of the Apple Festival at Sunny Hills Farm, and what special offers are available during this event?",
+    "expected_answer": "The Apple Festival is the biggest event of the year at Sunny Hills Farm, taking place on the last weekend of September during the apple harvest. Activities include apple picking, cider pressing demonstrations, and an apple pie baking contest. During the festival, admission tickets are 25 percent cheaper, and each adult visitor receives a free cup of fresh apple cider.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p33_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the responsibilities of the administration staff in the Maintenance and Administration Department?",
+    "expected_answer": "The administration staff handle payroll, bookings, accounts, and manage the farm's website.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p28_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does the Spring Lambing Weekend engage children, and what demonstrations are included?",
+    "expected_answer": "During the Spring Lambing Weekend, children can help bottle-feed calves under staff supervision. The event also includes spinning demonstrations showing how wool becomes yarn and a sheepdog display by Biscuit the collie.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p30_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What activities are planned for the Apple Festival, and who judges the apple pie baking contest?",
+    "expected_answer": "Activities at the Apple Festival include apple picking, cider pressing demonstrations, hay wagon rides, and live folk music. The apple pie baking contest is judged by Henry Liu.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p33_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What should visitors know about the car park during the Apple Festival?",
+    "expected_answer": "Visitors are advised to arrive early during the Apple Festival because the car park often fills by 11 in the morning due to the event's popularity.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p33_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What activities are available for visitors at the Pumpkin Patch during October?",
+    "expected_answer": "Visitors can choose and cut their own pumpkins, participate in pumpkin carving workshops, join a scarecrow-making competition, and follow a harvest trail with clues. On the last day of October, there is a lantern walk through the orchard.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p34_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the main themes of the school trip programmes offered at Sunny Hills Farm?",
+    "expected_answer": "The main themes are 'From Field to Fork', which covers wheat to bread; 'Animal Lives', focusing on animal care; and 'Busy Bees', which explains pollination using bees and the apple orchard.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p36_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How does the pricing of dairy products at Sunny Hills Farm compare to orchard products?",
+    "expected_answer": "Dairy products include fresh Jersey milk at $3.50 per litre and natural yogurt at $3.00 per pot, while orchard products include fresh apples at $3.00 per kilogram and Sunny Hills apple cider at $6.00 per bottle.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p38_c0",
+      "sunny_hills_farm_guide_p39_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What special event occurs during Winter Lights at Sunny Hills Farm?",
+    "expected_answer": "During Winter Lights, the farm is decorated with thousands of lights, and visitors can enjoy hot apple cider, roast chestnuts, carol singing, and a visit to the animals. The final weekend features a winter gathering hosted by the Brennan family.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p35_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the operating hours of the Sunny Hills farm shop, and do visitors need an admission ticket to enter?",
+    "expected_answer": "The farm shop is open every day from 9 AM to 5:30 PM, and visitors do not need an admission ticket to visit the shop or the cafe.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p37_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What types of bread are available at the Sunny Hills bakery, and what is unique about the honey and oat loaf?",
+    "expected_answer": "The bakery offers farmhouse white loaf, wholemeal loaf, honey and oat loaf, and cinnamon rolls. The honey and oat loaf is sweetened with honey from the farm's beehives.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p40_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "Describe the honey products available at Sunny Hills Farm and how they differ based on harvest month.",
+    "expected_answer": "The farm sells wildflower honey, honeycomb, beeswax candles, and beeswax lip balm. Honey from the July harvest is light and floral, while honey from the September harvest is darker and stronger in flavor.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p41_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the process for booking a school trip to Sunny Hills Farm, and what is the adult-to-child ratio required?",
+    "expected_answer": "School trips must be booked at least three weeks in advance through the farm office, and one adult must accompany every eight children.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p36_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What handmade items are sold in the crafts section of Sunny Hills Farm, and what are their prices?",
+    "expected_answer": "The crafts section sells wool yarn (natural for $8.00 per skein and plant-dyed for $10.00 per skein), goat milk soap (honey, lavender, or plain for $5.00 per bar), and wooden toy animals made by Daniel Ortiz (starting from $15.00).",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p42_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the opening hours for Sunny Hills Farm from March to December?",
+    "expected_answer": "From March to October, the farm is open daily from 9:30 AM to 5:00 PM. In November and December, it is open daily from 10:00 AM to 4:00 PM, with the last entry one hour before closing.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p43_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the admission prices for different age groups at Sunny Hills Farm?",
+    "expected_answer": "The admission prices are: Adults (13 to 64 years) - $14.00, Children (3 to 12 years) - $8.00, Children under 3 years - free, Seniors (65 years and over) - $10.00, and a Family pass (2 adults and 2 children aged 3 to 12) - $40.00.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p44_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What rules must visitors follow for safety at Sunny Hills Farm?",
+    "expected_answer": "Visitors must wash hands after touching animals, only feed animals with approved feed, keep children under 12 with an adult, close gates behind them, and not enter closed fields. Dogs are allowed only in designated areas, and smoking and drones are prohibited.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p45_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What accessibility features are available at Sunny Hills Farm?",
+    "expected_answer": "Sunny Hills Farm has flat paths suitable for wheelchairs and pushchairs, offers free borrowing of wheelchairs and an electric mobility scooter, has accessible toilets, baby-changing rooms, a covered picnic area, and free drinking water fountains.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p46_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "How can visitors reach Sunny Hills Farm, and what parking facilities are available?",
+    "expected_answer": "Visitors can reach the farm by car, bus (number 7 from Maplewood station), or bicycle. The main car park has 300 spaces, including 12 accessible spaces, and parking is free.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p47_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What sustainability practices does Sunny Hills Farm implement regarding water and compost?",
+    "expected_answer": "Sunny Hills Farm collects rainwater from barn roofs into underground tanks for animal and garden use, providing about half of its water needs. It also composts animal bedding, crop waste, and food waste, which is used as natural fertilizer after six months.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p49_c0",
+      "sunny_hills_farm_guide_p48_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What renewable energy initiative has Sunny Hills Farm undertaken, and what are its benefits?",
+    "expected_answer": "In 2019, Sunny Hills Farm installed 420 solar panels that produce about 60% of the farm's yearly electricity. A battery system stores surplus energy for use in the milking parlour and decorations during Winter Lights.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p48_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What is the history of the Brennan family at Sunny Hills Farm?",
+    "expected_answer": "The Brennan family has worked the land for more than seventy years, spanning three generations.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p50_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What activities does Sunny Hills Farm offer to visitors?",
+    "expected_answer": "Visitors can meet animals, walk the fields, taste food, and learn about its origins.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p50_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What are the contact details for Sunny Hills Farm?",
+    "expected_answer": "The address is 1 Brennan Lane, Maplewood. The farm office is open Monday to Friday, 9:00 to 4:00, and school trip and group bookings can be made through the farm office.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p50_c0",
+      "sunny_hills_farm_guide_p43_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  },
+  {
+    "question": "What invitation does the farm extend to its visitors regarding seasonal changes?",
+    "expected_answer": "The farm invites visitors to return in different seasons, as it changes with every month of the year.",
+    "relevant_chunk_ids": [
+      "sunny_hills_farm_guide_p50_c0"
+    ],
+    "source": "sunny_hills_farm_guide.pdf"
+  }
+]

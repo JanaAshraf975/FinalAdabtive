@@ -1,0 +1,449 @@
+[
+  {
+    "question": "How much had China invested in new solar PV supply capacity since 2011, and how many manufacturing jobs had this created?",
+    "expected_answer": "China had invested over USD 50 billion, about ten times more than Europe, and created as many as 300,000 solar PV manufacturing jobs since 2011.",
+    "relevant_chunk_ids": [
+      "RAG2_p7_c0"
+    ]
+  },
+  {
+    "question": "How did China's share of solar panel manufacturing compare with its share of global PV demand?",
+    "expected_answer": "China's share exceeded 80% at every manufacturing stage and was more than double its share of global PV demand.",
+    "relevant_chunk_ids": [
+      "RAG2_p7_c0"
+    ]
+  },
+  {
+    "question": "What was the value of China's solar PV exports in 2021, and how large was that relative to its trade surplus?",
+    "expected_answer": "China's solar PV exports exceeded USD 30 billion in 2021, almost 7% of China's trade surplus over the preceding five years.",
+    "relevant_chunk_ids": [
+      "RAG2_p8_c0"
+    ]
+  },
+  {
+    "question": "How much did global trade in PV-related products exceed in 2021, and how did it change from 2020?",
+    "expected_answer": "Global trade in polysilicon, wafers, cells, and modules exceeded USD 40 billion in 2021, an increase of more than 70% from 2020.",
+    "relevant_chunk_ids": [
+      "RAG2_p8_c0"
+    ]
+  },
+  {
+    "question": "How long must a solar panel operate to offset its manufacturing emissions?",
+    "expected_answer": "A panel needs to operate for 4-8 months to offset its manufacturing emissions.",
+    "relevant_chunk_ids": [
+      "RAG2_p8_c1"
+    ]
+  },
+  {
+    "question": "What share of energy used in solar PV manufacturing came from electricity, and which stages consumed most of it?",
+    "expected_answer": "Electricity supplied 80% of the total energy used in solar PV manufacturing. Polysilicon, ingot, and wafer production consumed most of it because they require high and precise heat.",
+    "relevant_chunk_ids": [
+      "RAG2_p8_c1"
+    ]
+  },
+  {
+    "question": "How did solar PV manufacturing emissions intensity and total emissions change worldwide since 2011?",
+    "expected_answer": "Manufacturing emissions intensity was halved through efficiency improvements and greater low-carbon electricity generation, while absolute manufacturing CO2 emissions almost quadrupled as production expanded in China.",
+    "relevant_chunk_ids": [
+      "RAG2_p8_c2"
+    ]
+  },
+  {
+    "question": "What annual PV capacity additions are needed by 2030, and how much must global manufacturing capacity expand?",
+    "expected_answer": "Annual additions need to reach 630 GW by 2030, more than quadrupling, while global production capacity for the main supply-chain stages needs to more than double from the report's then-current levels.",
+    "relevant_chunk_ids": [
+      "RAG2_p8_c3",
+      "RAG2_p8_c4"
+    ]
+  },
+  {
+    "question": "What concentration of upstream PV supply did the report project for China, and what roles did Xinjiang and a single factory play?",
+    "expected_answer": "Based on capacity under construction, China's share of global polysilicon, ingot, and wafer production was expected to approach 95% by 2025. Xinjiang accounted for 40% of global polysilicon manufacturing, and one factory produced one out of every seven panels worldwide.",
+    "relevant_chunk_ids": [
+      "RAG2_p9_c0",
+      "RAG2_p9_c1"
+    ]
+  },
+  {
+    "question": "How was solar PV's projected silver demand in 2030 expected to compare with current demand and global production in 2020?",
+    "expected_answer": "In the IEA net-zero pathway, solar PV silver demand in 2030 could exceed 30% of total global silver production in 2020, up from about 10% of production today.",
+    "relevant_chunk_ids": [
+      "RAG2_p9_c2"
+    ]
+  },
+  {
+    "question": "How did the number of trade duties on the solar PV supply chain change after 2011, and how much demand did the measures cover?",
+    "expected_answer": "The number increased from one import tax in 2011 to 16 duties and import taxes, with eight additional policies under consideration; the measures covered 15% of global demand outside China.",
+    "relevant_chunk_ids": [
+      "RAG2_p9_c3",
+      "RAG2_p9_c4"
+    ]
+  },
+  {
+    "question": "How many manufacturing jobs could one gigawatt of PV production capacity create, and how many direct manufacturing jobs could the sector reach by 2030?",
+    "expected_answer": "The sector could create about 1,300 manufacturing jobs per gigawatt of capacity and could double direct manufacturing employment to 1 million jobs by 2030.",
+    "relevant_chunk_ids": [
+      "RAG2_p10_c1"
+    ]
+  },
+  {
+    "question": "Which cost factors did the report identify as explaining China's cost competitiveness in solar PV manufacturing?",
+    "expected_answer": "Large differences in energy, labour, investment, and overhead costs explained China's cost competitiveness.",
+    "relevant_chunk_ids": [
+      "RAG2_p10_c3"
+    ]
+  },
+  {
+    "question": "What share of production costs did electricity represent for polysilicon versus ingot and wafer manufacturing, and what was the average Chinese price cited?",
+    "expected_answer": "Electricity accounted for over 40% of polysilicon production costs and nearly 20% of ingot and wafer costs. About 80% of electricity used for polysilicon production was consumed in Chinese provinces at an average price of about USD 75/MWh, almost 30% below the global industrial average.",
+    "relevant_chunk_ids": [
+      "RAG2_p11_c0"
+    ]
+  },
+  {
+    "question": "If end-of-life panels were systematically collected, how much material demand could recycling supply between 2040 and 2050?",
+    "expected_answer": "Under the IEA net-zero roadmap, recycling could meet over 20% of demand for aluminium, copper, glass, and silicon, and almost 70% of demand for silver between 2040 and 2050.",
+    "relevant_chunk_ids": [
+      "RAG2_p11_c2"
+    ]
+  },
+  {
+    "question": "Which two PV technologies dominated global production, and what share did crystalline silicon modules account for?",
+    "expected_answer": "Crystalline silicon (c-Si) and cadmium telluride (CdTe) thin-film PV dominated; c-Si modules accounted for over 95% of global production.",
+    "relevant_chunk_ids": [
+      "RAG2_p13_c0"
+    ]
+  },
+  {
+    "question": "How does the report describe the main c-Si manufacturing path from purified silicon to a finished module?",
+    "expected_answer": "Solar-grade silicon is crystallised into ingots, sliced and cleaned into wafers, and processed into cells. The cells are arranged on a backsheet, connected, and laminated with encapsulant; modules are then completed with glass, a junction box, and an aluminium frame.",
+    "relevant_chunk_ids": [
+      "RAG2_p13_c1",
+      "RAG2_p13_c2",
+      "RAG2_p14_c0"
+    ]
+  },
+  {
+    "question": "Which five manufacturing segments does the report cover, and why does it focus primarily on crystalline silicon?",
+    "expected_answer": "The report covers polysilicon, ingots, wafers, cells, and modules. It focuses on c-Si because of its high current market share and expected dominance through 2030.",
+    "relevant_chunk_ids": [
+      "RAG2_p14_c2"
+    ]
+  },
+  {
+    "question": "How can a small material weight translate into a large share of c-Si module material costs?",
+    "expected_answer": "Raw materials accounted for an estimated 35-50% of total module cost. Silver and polysilicon together made up less than 5% of a c-Si module's weight, yet the monocrystalline silicon wafer and silver paste represented nearly two-thirds of its material costs.",
+    "relevant_chunk_ids": [
+      "RAG2_p19_c1",
+      "RAG2_p19_c2"
+    ]
+  },
+  {
+    "question": "How did polysilicon use per watt in c-Si cells change from 2004 to 2020, and what improvements contributed?",
+    "expected_answer": "Polysilicon intensity in c-Si cells fell by more than sixfold, supported by cell-efficiency improvements, thinner diamond-wire-sawn wafers, and larger ingots.",
+    "relevant_chunk_ids": [
+      "RAG2_p21_c2"
+    ]
+  },
+  {
+    "question": "How did global wafer manufacturing capacity compare with estimated demand in 2021, and how did utilization change from its 2016 peak?",
+    "expected_answer": "Global wafer capacity exceeded 360 GW, almost twice estimated demand. Capacity utilization fell from a 2016 peak of 85% to 50% in 2021.",
+    "relevant_chunk_ids": [
+      "RAG2_p23_c1",
+      "RAG2_p23_c2"
+    ]
+  },
+  {
+    "question": "How much did average polysilicon use per watt of finished cell decline between 2010 and 2021?",
+    "expected_answer": "It decreased by almost 60%, aided by larger wafers and improvements in material and energy efficiency.",
+    "relevant_chunk_ids": [
+      "RAG2_p23_c2",
+      "RAG2_p23_c3"
+    ]
+  },
+  {
+    "question": "What operating efficiency had advanced cell designs achieved, and what efficiency could tandem designs potentially reach?",
+    "expected_answer": "Modules using advanced designs such as HJT, TOPCon, or back-contact cells reached 22% efficiency under real-life operating conditions, about one-fifth above standard modules installed 4-5 years earlier. Tandem designs could exceed 30% efficiency at competitive production costs.",
+    "relevant_chunk_ids": [
+      "RAG2_p25_c1",
+      "RAG2_p25_c2"
+    ]
+  },
+  {
+    "question": "How did China's share of global solar cell production change between 2010 and 2021?",
+    "expected_answer": "China's share rose from 60% in 2010 to almost 80% in 2021.",
+    "relevant_chunk_ids": [
+      "RAG2_p26_c0"
+    ]
+  },
+  {
+    "question": "How large was global solar PV module production capacity in 2021, and how many countries had module-assembly capability?",
+    "expected_answer": "Module production capacity reached 460 GW in 2021, and 38 countries had module-assembly capability.",
+    "relevant_chunk_ids": [
+      "RAG2_p26_c2",
+      "RAG2_p26_c3"
+    ]
+  },
+  {
+    "question": "What proportion of the European Union's installed solar PV modules had been imported over the preceding five years?",
+    "expected_answer": "The European Union had imported 84% of its installed solar PV modules over the preceding five years.",
+    "relevant_chunk_ids": [
+      "RAG2_p29_c1"
+    ]
+  },
+  {
+    "question": "How much energy did the main PV manufacturing stages consume globally in 2021, and which segment used the largest share?",
+    "expected_answer": "Producing polysilicon, ingots, wafers, cells, and modules consumed 364 PJ in 2021, less than 0.2% of global industry energy use. Polysilicon production accounted for 40%, the largest share among the segments.",
+    "relevant_chunk_ids": [
+      "RAG2_p36_c1"
+    ]
+  },
+  {
+    "question": "How did PV module production and manufacturing energy consumption change over the decade after 2011?",
+    "expected_answer": "Module production grew more than sixfold, from about 30 GW to 185 GW, while energy consumption increased only fourfold, partly because of energy savings in polysilicon production.",
+    "relevant_chunk_ids": [
+      "RAG2_p38_c2"
+    ]
+  },
+  {
+    "question": "What were global CO2 emissions from PV manufacturing in 2021, and what share of energy-related global emissions did they represent?",
+    "expected_answer": "They exceeded 51,900 kt CO2 and accounted for about 0.15% of total energy-related global emissions in 2021.",
+    "relevant_chunk_ids": [
+      "RAG2_p40_c0"
+    ]
+  },
+  {
+    "question": "What factors explained the roughly 45% reduction in PV manufacturing emissions intensity, and how much did polysilicon energy efficiency reduce emissions?",
+    "expected_answer": "Material and energy efficiency improvements and a shift to lower-carbon electricity reduced emissions intensity by almost 45% since 2011. Improved material efficiency in polysilicon manufacturing contributed almost two-thirds of the overall CO2 emissions reductions; polysilicon energy-efficiency improvements reduced emissions by 9,500 kt, and increased low-carbon electricity contributed 20% of the reduction.",
+    "relevant_chunk_ids": [
+      "RAG2_p42_c0",
+      "RAG2_p42_c1"
+    ]
+  },
+  {
+    "question": "How much did transport contribute to PV manufacturing emissions, and which products accounted for most transport-related emissions?",
+    "expected_answer": "Transport accounted for only 3% of total PV manufacturing CO2 emissions. Assembled modules accounted for an estimated 95% of PV transport-related emissions in 2021.",
+    "relevant_chunk_ids": [
+      "RAG2_p43_c0"
+    ]
+  },
+  {
+    "question": "Where were most of the world's polysilicon manufacturing jobs located in 2021?",
+    "expected_answer": "Nearly 85% of the world's polysilicon manufacturing jobs were in China.",
+    "relevant_chunk_ids": [
+      "RAG2_p46_c2"
+    ]
+  },
+  {
+    "question": "How did cumulative investment in PV manufacturing facilities change over the decade leading to 2021, and which segments accounted for most of it?",
+    "expected_answer": "Cumulative investment more than doubled to almost USD 100 billion in 2021. Polysilicon and ingot/wafer manufacturing together accounted for almost 70% of the investment.",
+    "relevant_chunk_ids": [
+      "RAG2_p47_c1"
+    ]
+  },
+  {
+    "question": "What peak spot price did polysilicon reach during the 2008-2011 shortage, and what happened after investment created overcapacity?",
+    "expected_answer": "The spot price reached almost USD 400/kg. After investment peaked in 2011, 50% overcapacity contributed to a price decline below the historical low of about USD 10/kg.",
+    "relevant_chunk_ids": [
+      "RAG2_p48_c0"
+    ]
+  },
+  {
+    "question": "What share of global electricity generation was solar PV expected to provide by 2050 in the IEA Net Zero Scenario, compared with 2021?",
+    "expected_answer": "Solar PV was expected to provide one-third of global electricity generation by 2050, up from 3% in 2021.",
+    "relevant_chunk_ids": [
+      "RAG2_p54_c2"
+    ]
+  },
+  {
+    "question": "How concentrated was polysilicon manufacturing in China and Xinjiang in 2021, including at the largest plant?",
+    "expected_answer": "China held 79% of global polysilicon capacity, 42% of it in Xinjiang. The province's largest plant alone represented 14% of global production capacity.",
+    "relevant_chunk_ids": [
+      "RAG2_p58_c1",
+      "RAG2_p58_c2"
+    ]
+  },
+  {
+    "question": "How did China's concentration in wafer and cell manufacturing compare in 2021?",
+    "expected_answer": "China accounted for 97% of global wafer capacity and 85% of cell production. The largest single wafer facility represented 14% of global capacity, compared with 8% for the largest cell facility.",
+    "relevant_chunk_ids": [
+      "RAG2_p58_c2",
+      "RAG2_p58_c3"
+    ]
+  },
+  {
+    "question": "How concentrated was module manufacturing in China, and what shares were held by the largest module plant and by Viet Nam, Malaysia, Korea, and India together?",
+    "expected_answer": "China held 75% of global module-making capacity, with 30% in Jiangsu. The largest plant held 4%, while Viet Nam, Malaysia, Korea, and India together held 12% of global capacity.",
+    "relevant_chunk_ids": [
+      "RAG2_p59_c1"
+    ]
+  },
+  {
+    "question": "How concentrated was production of key PV raw materials, and what share of 2021 consumption did solar PV represent for silicon, silver, and tellurium?",
+    "expected_answer": "For each cited raw material, the top three producing countries supplied at least 50% of global supply. Solar PV represented 6% of global silicon consumption, 11% of silver consumption, and 47% of tellurium consumption in 2021.",
+    "relevant_chunk_ids": [
+      "RAG2_p59_c1",
+      "RAG2_p59_c2"
+    ]
+  },
+  {
+    "question": "How concentrated was wafer manufacturing among companies, and what share did the largest producer hold?",
+    "expected_answer": "The top five wafer manufacturers accounted for over 75% of manufacturing, and the largest producer accounted for 29% of global output.",
+    "relevant_chunk_ids": [
+      "RAG2_p61_c1"
+    ]
+  },
+  {
+    "question": "What changes in silver use per solar cell and per kilowatt were included in the report's material-efficiency assumptions?",
+    "expected_answer": "Silver content per cell had decreased by one-third from 2009 to 2018, and the report assumed silver intensity per kilowatt would decline by a further one-quarter through 2030.",
+    "relevant_chunk_ids": [
+      "RAG2_p63_c2"
+    ]
+  },
+  {
+    "question": "What construction-labour difficulty did US solar project developers report?",
+    "expected_answer": "In the United States, 92% of project developers reported difficulty finding qualified construction labour.",
+    "relevant_chunk_ids": [
+      "RAG2_p68_c3"
+    ]
+  },
+  {
+    "question": "What effect did the 2021 US Withhold Release Order on some Xinjiang polysilicon shipments have on solar panel imports?",
+    "expected_answer": "It led to 7 GW fewer panel imports: 4.5 GW were never produced and 2.5 GW were redirected to other markets.",
+    "relevant_chunk_ids": [
+      "RAG2_p72_c1"
+    ]
+  },
+  {
+    "question": "How did the report characterize bankruptcy risk across PV production capacity and within polysilicon in 2021?",
+    "expected_answer": "One-third of PV production capacity was at medium or high bankruptcy risk. Within polysilicon, 49% of global capacity was at medium risk and 11% at high risk.",
+    "relevant_chunk_ids": [
+      "RAG2_p69_c0",
+      "RAG2_p69_c1",
+      "RAG2_p69_c2"
+    ]
+  },
+  {
+    "question": "What was the largest source of solar PV industry emissions in 2021?",
+    "expected_answer": "Indirect emissions from electricity consumed in manufacturing were the largest source, accounting for 89% of global PV industry emissions.",
+    "relevant_chunk_ids": [
+      "RAG2_p77_c3"
+    ]
+  },
+  {
+    "question": "How did the report compare manufacturing emissions intensity among Shaanxi, Qinghai, and Sichuan?",
+    "expected_answer": "Shaanxi emitted almost 360 kg CO2/kW produced, while Qinghai and Sichuan were around 105 kg CO2/kW because hydropower supplied most of their electricity.",
+    "relevant_chunk_ids": [
+      "RAG2_p80_c1"
+    ]
+  },
+  {
+    "question": "What were the average manufacturing emissions intensities for wafers and polysilicon, and how many countries were below the report's emissions threshold?",
+    "expected_answer": "Wafer manufacturing averaged about 82 kg CO2/kW and polysilicon production about 109 kg CO2/kW; more than 100 countries were below the emissions-intensity threshold.",
+    "relevant_chunk_ids": [
+      "RAG2_p81_c1"
+    ]
+  },
+  {
+    "question": "What electricity cost can large captive renewable plants achieve, and what operating constraint affects polysilicon and ingot production?",
+    "expected_answer": "Large captive solar and wind plants can produce electricity at USD 30-50/MWh. Polysilicon and ingot production usually require a constant load for more than 24 hours, so viability may depend on storage and how long that load is needed.",
+    "relevant_chunk_ids": [
+      "RAG2_p84_c2"
+    ]
+  },
+  {
+    "question": "What makes greenfield polysilicon plants difficult to finance, and how large were recent Chinese plants and their investment costs?",
+    "expected_answer": "They required USD 200-400 million in infrastructure investment and were generally not bankable below 10,000 tonnes (about 3 GW). Recent Chinese plants ranged from 40,000 to 100,000 tonnes, with investment costs around USD 60 million per gigawatt.",
+    "relevant_chunk_ids": [
+      "RAG2_p85_c1",
+      "RAG2_p85_c2"
+    ]
+  },
+  {
+    "question": "How many integrated solar PV manufacturers were identified, and how many were based in China?",
+    "expected_answer": "The report identified 62 integrated solar PV companies, 49 of them in China.",
+    "relevant_chunk_ids": [
+      "RAG2_p92_c1"
+    ]
+  },
+  {
+    "question": "How did polysilicon market prices change from 2019 to 2022?",
+    "expected_answer": "The price quadrupled from its 2019 level to USD 35/kg in 2022 amid tight supply.",
+    "relevant_chunk_ids": [
+      "RAG2_p88_c3"
+    ]
+  },
+  {
+    "question": "How much could domestic modules increase total PV system costs in the United States, Europe, and Japan, compared with India and ASEAN?",
+    "expected_answer": "Although modules made in the United States, Europe, or Japan could cost 20-35% more than Chinese modules, total investment costs would rise by only 5-11% for utility-scale projects and 2-7% for distributed projects. In India and ASEAN, utility-scale system costs would rise by 1-4%.",
+    "relevant_chunk_ids": [
+      "RAG2_p93_c1",
+      "RAG2_p93_c2"
+    ]
+  },
+  {
+    "question": "What end-of-life PV capacity did the report project for 2030 and 2040, and what was the expected module lifetime?",
+    "expected_answer": "Solar PV modules had an estimated service life of 25-30 years. Cumulative decommissioned capacity was projected at about 7 GW by 2030 and over 200 GW by 2040.",
+    "relevant_chunk_ids": [
+      "RAG2_p96_c2",
+      "RAG2_p96_c3"
+    ]
+  },
+  {
+    "question": "In established Chinese and Southeast Asian PV manufacturing markets, how many jobs were associated with each gigawatt, and which two segments were most job-intensive?",
+    "expected_answer": "The established markets had about 1,000-1,100 jobs per gigawatt across polysilicon, ingots, wafers, cells, and modules. Module production required about 600-900 jobs and cell manufacturing 450-650 jobs.",
+    "relevant_chunk_ids": [
+      "RAG2_p95_c1"
+    ]
+  },
+  {
+    "question": "What did China's Golden Sun programme provide, and how did module prices change as manufacturing capacity expanded from 2005 to 2011?",
+    "expected_answer": "Introduced in 2009, Golden Sun provided grants for 650 MW and required efficient, proven technologies. From 2005 to 2011, module prices fell from USD 4.5/W to about USD 1.5/W as incentives supported manufacturing expansion.",
+    "relevant_chunk_ids": [
+      "RAG2_p108_c1",
+      "RAG2_p108_c2"
+    ]
+  },
+  {
+    "question": "What share of global cadmium telluride thin-film manufacturing capacity did US companies hold?",
+    "expected_answer": "US companies held nearly 80% of global cadmium telluride thin-film technology capacity.",
+    "relevant_chunk_ids": [
+      "RAG2_p111_c1"
+    ]
+  },
+  {
+    "question": "How did the 2017 Turkish manufacturing-linked solar tender compare with India's 2021 tender?",
+    "expected_answer": "Türkiye tendered a 1,000-MW solar plant in 2017 and required an integrated factory making components from wafers through modules. India held a similar 12,000-MW tender in 2021, the largest of its kind globally.",
+    "relevant_chunk_ids": [
+      "RAG2_p113_c2"
+    ]
+  },
+  {
+    "question": "How did end-of-life PV module recycling rates in the United States and European Union compare?",
+    "expected_answer": "Less than 10% of end-of-life modules were recycled in the United States, compared with nearly 95% in the European Union, where national policies mandate recycling.",
+    "relevant_chunk_ids": [
+      "RAG2_p115_c1"
+    ]
+  },
+  {
+    "question": "Why did the report recommend prioritizing polysilicon and ingot/wafer manufacturing in diversification policies?",
+    "expected_answer": "These segments had the highest market concentration, required the largest initial capital investments, and needed low electricity prices to be cost-competitive.",
+    "relevant_chunk_ids": [
+      "RAG2_p119_c0"
+    ]
+  },
+  {
+    "question": "How did solar PV module lifecycle emissions compare with coal, and how much more energy could a module generate over its lifetime than fossil energy used in its manufacture?",
+    "expected_answer": "Average lifecycle greenhouse-gas emissions from solar PV modules were twenty times lower than those from coal-fired power plants. A module could generate 20-30 times more renewable energy over its lifetime than the fossil-fuel energy consumed in manufacturing it.",
+    "relevant_chunk_ids": [
+      "RAG2_p120_c1"
+    ]
+  },
+  {
+    "question": "How had solar PV cell efficiency and generation costs changed since 2010?",
+    "expected_answer": "Solar PV cells had become nearly 60% more efficient, while generation costs had fallen by almost 80%.",
+    "relevant_chunk_ids": [
+      "RAG2_p121_c2"
+    ]
+  }
+]
