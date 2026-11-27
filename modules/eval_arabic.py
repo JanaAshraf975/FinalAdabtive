@@ -1,5 +1,7 @@
 
 from vectoredb import search
+import json
+from statistics import mean
 
 
 DATASET_FILE = "../evaluation/Arabic evaluation dataset.json"

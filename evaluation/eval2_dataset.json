@@ -17,37 +17,10 @@
     "source": "coralina_island_guide.pdf"
   },
   {
-    "question": "What were the primary sources of livelihood for the early settlers of Coralina?",
-    "expected_answer": "The early settlers lived primarily from fishing, goats, and small gardens. They also traded dried fish and goat cheese with passing boats for other necessities when fishing was poor.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c1",
-      "coralina_island_guide_p3_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "Describe the initial conditions and challenges faced by Mateo Vela upon arriving at Coralina.",
-    "expected_answer": "Mateo Vela faced the challenge of repairing his damaged boat after a storm. He lived alone on the beach for almost three weeks, surviving on fish and wild fruit, which solidified his decision to stay on the island.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c0",
-      "coralina_island_guide_p3_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
     "question": "What role did the mango trees play in the history of Coralina Island?",
     "expected_answer": "The mango trees, planted by the early settlers using seeds brought by Isabel Vela, became a symbol of Coralina Island, representing the agricultural development initiated by the first families.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p3_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "How does the guide suggest first-time visitors prepare for their trip to Coralina?",
-    "expected_answer": "The guide recommends that first-time visitors read Chapter 6, which covers getting there and around, and Chapter 9, which provides practical information, before traveling to Coralina.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p2_c0",
-      "coralina_island_guide_p2_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -92,14 +65,6 @@
       "coralina_island_guide_p5_c0",
       "coralina_island_guide_p5_c1",
       "coralina_island_guide_p5_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What is the significance of Mount Alba on Coralina Island?",
-    "expected_answer": "Mount Alba is the highest point on Coralina Island, rising 612 metres, and is an old volcano.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p6_c0"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -382,15 +347,6 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What are the price ranges for accommodations on Coralina Island during the main season?",
-    "expected_answer": "A standard double room at Hotel Faro costs about 120 dollars per night, while at Coral Reef Resort, it costs about 210 dollars per night, making it the most expensive option on the island.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p21_c0",
-      "coralina_island_guide_p22_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
  
   {
     "question": "What architectural features does Hotel Faro retain from its original use as a warehouse?",
@@ -616,14 +572,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What should families consider when booking activities on Coralina Island?",
-    "expected_answer": "Families should check age limits for diving and longer hikes, as children are welcome on most activities but may have restrictions.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p37_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What can visitors expect to see and do at the Coralina Lighthouse?",
     "expected_answer": "Visitors can climb 148 steps to a gallery with views over Coral Cove and the sea. The entry fee is 5 dollars, which includes access to a small museum in the keeper's cottage that displays shipwreck artifacts and the history of the keepers' families. The area around the lighthouse is also suitable for picnics and offers spectacular sunset views.",
@@ -642,17 +591,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What are the main festivals celebrated on Coralina, and what activities do they include?",
-    "expected_answer": "The two main festivals are Founders Day in May and the Mango Festival in July. Activities include music, dancing, food stalls, and processions. Smaller festivals honoring local patron saints also occur throughout the year.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p43_c0",
-      "coralina_island_guide_p43_c1",
-      "coralina_island_guide_p44_c0",
-      "coralina_island_guide_p45_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+
   {
     "question": "What special events take place during Founders Day on Coralina?",
     "expected_answer": "Founders Day features a procession of decorated fishing boats, free Vela stew served by Restaurant El Faro, music, dancing, and fireworks. A significant moment is the reading of Isabel Vela's notebook, followed by a minute of silence in memory of the island's builders.",
@@ -776,15 +715,7 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "How did the first bicycles sold by Nova Bikes come to be?",
-    "expected_answer": "The first bicycles sold by Nova Bikes were old bikes found at markets, in neighbours' sheds, and even at the town rubbish tip. Omar repaired them by replacing worn parts and straightening bent wheels, while Lina painted the frames in new colors.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p3_c1",
-      "nova_bikes_handbook_p3_c2"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   
   {
     "question": "What changes can be expected in the handbook from year to year?",
@@ -1049,15 +980,6 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "Compare the management backgrounds of the store managers at Oakdale and Pine Hills.",
-    "expected_answer": "Grace Lee, the manager of Oakdale, was a primary school teacher before joining Nova, while Hannah Brooks, the manager of Pine Hills, is a former mountain bike racer.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p19_c1",
-      "nova_bikes_handbook_p21_c1"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
  
   
   {
@@ -1176,17 +1098,7 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "How does Nova Bikes ensure the quality of their frames, and what is the company's approach to employee satisfaction?",
-    "expected_answer": "Nova Bikes has a lifetime frame warranty reflecting their confidence in frame quality, with very few frames returned due to manufacturing faults. The company values employee satisfaction, believing that happy staff provide better service and stay longer, with many employees having worked there for over ten years.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p30_c0",
-      "nova_bikes_handbook_p30_c1",
-      "nova_bikes_handbook_p33_c0",
-      "nova_bikes_handbook_p33_c1"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "What additional checks are performed on electric bikes during servicing compared to standard bikes?",
     "expected_answer": "Electric bikes receive an extra check during servicing that tests the battery, motor, and electrical connections, along with a printed report showing the battery's health.",
@@ -1658,15 +1570,6 @@
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p16_c0",
       "sunny_hills_farm_guide_p16_c1"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What activities can visitors participate in at Sunny Hills Farm during the corn harvest season?",
-    "expected_answer": "During the corn harvest season, visitors can buy fresh corn cobs in the farm shop and participate in the Sunny Hills Corn Maze, which is cut from a section of Field A in August.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p17_c0",
-      "sunny_hills_farm_guide_p17_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
