@@ -1,0 +1,586 @@
+[
+  {
+    "question": "What is the main concept behind Dates & Beans?",
+    "expected_answer": "Dates & Beans combines modern specialty coffee with traditional Arab flavors such as dates, cardamom, saffron, and rose water.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p1_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "متى بدأت قصة تمُر و بُن؟",
+    "expected_answer": "بدأت قصة تمُر و بُن في عام 2009.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p3_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "Who were the founders of Dates & Beans?",
+    "expected_answer": "The founders of Dates & Beans are Rami Haddad and Nour Al-Huda Suleiman.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p3_c0",
+      "dates_and_beans_mixed_p3_c1",
+      "dates_and_beans_mixed_p6_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي الأطعمة التي كانت تُقدّم مع القهوة في البداية؟",
+    "expected_answer": "كانت تُقدّم كعك التمر مع القهوة.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p3_c0",
+      "dates_and_beans_mixed_p3_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What does the guide mention about the prices in 2026?",
+    "expected_answer": "جميع الأسعار في هذا الدليل بالجنيه، وهي أسعار عام 2026.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p2_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What did Nour keep in her notebook at the Old Port Cafe?",
+    "expected_answer": "Nour kept a small notebook in which she wrote down what every regular customer liked to drink.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p3_c2"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "متى افتتح رامي ونور أول مقهى لهما؟",
+    "expected_answer": "افتتح رامي ونور أول مقهى لهما في عام 2012.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p4_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What significant change did the company make in 2014?",
+    "expected_answer": "In 2014 the company opened its own roastery in an industrial unit behind the port.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p4_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي التحديات التي واجهها المقهى الأول في أشهره الأولى؟",
+    "expected_answer": "واجه المقهى الأول صعوبات بسبب غمر مياه البحر أراضيه مرتين في عواصف الشتاء.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p4_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What did Rami and Nour do during the pandemic to keep the company afloat?",
+    "expected_answer": "They survived by selling roasted beans online and delivering coffee to homes on bicycles.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p5_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "Who is responsible for choosing the beans and training the baristas at Dates & Beans?",
+    "expected_answer": "Rami Haddad is the Head of Coffee, responsible for everything from choosing the beans to training the baristas.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p6_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هو شعار الشركة الذي يُكتب على جدران كل مقهى؟",
+    "expected_answer": "شعار الشركة هو: القهوة الطيبة مثل الجار الطيب، قريبة من البيت.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p6_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the price of a regular size Date Latte at Dates & Beans?",
+    "expected_answer": "The regular size costs 65 pounds.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p8_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "كيف يتم تحضير شراب التمر في Dates & Beans؟",
+    "expected_answer": "يُصنع شراب التمر في المحمصة كل يوم من تمر المجدول، ويُرسل إلى الفروع في قوارير زجاجية.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p8_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What special event does the team at Dates & Beans celebrate every year?",
+    "expected_answer": "The team celebrates the company's founding day on March 15 every year.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p6_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the price of the Cardamom Cappuccino?",
+    "expected_answer": "The Cardamom Cappuccino costs 55 pounds for a regular size.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p9_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي المكونات الرئيسية لشاي الورد المثلج؟",
+    "expected_answer": "مكونات شاي الورد المثلج تشمل الشاي الأسود الخفيف، ماء الورد، شرائح الليمون، والنعناع الطازج.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p11_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the most popular drink on hot summer afternoons at the Corniche branch?",
+    "expected_answer": "The Rose Iced Tea is the most popular drink on hot summer afternoons, especially at the Corniche branch.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p11_c0",
+      "dates_and_beans_mixed_p20_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "كم يكلف الإسپريسو الكلاسيكي؟",
+    "expected_answer": "الإسپريسو الكلاسيكي يكلف 35 جنيهًا.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p10_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What blend is used for the Classic Espresso?",
+    "expected_answer": "The Classic Espresso uses the Harbour Blend, which combines beans from Ethiopia and Brazil.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p10_c0",
+      "dates_and_beans_mixed_p24_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the cost of the Saffron Hot Chocolate and when was it added to the menu?",
+    "expected_answer": "The Saffron Hot Chocolate costs 60 pounds and was added to the menu in 2017.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p12_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي المكونات الرئيسية لفرابيه الفستق؟",
+    "expected_answer": "المكونات الرئيسية لفرابيه الفستق هي الإسبريسو، الحليب، الثلج، وكريمة الفستق.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p14_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the price of the kids' version of the Pistachio Frappe?",
+    "expected_answer": "The kids' version of the Pistachio Frappe, called the Little Pistachio, is available for 45 pounds.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p14_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the price of Arabic Coffee and how many cups does it serve?",
+    "expected_answer": "Arabic Coffee costs 30 pounds and serves two cups.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p15_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي الأطعمة الأكثر مبيعًا في الغداء؟",
+    "expected_answer": "ساندويتش الحلوم هو أكثر الأطعمة مبيعًا في الغداء.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p16_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What unique feature does the Old Port Cafe have?",
+    "expected_answer": "The Old Port Cafe still has its rowing-boat counter and the original coffee cart from 2009.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p18_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the opening time for all cafes except the Airport kiosk?",
+    "expected_answer": "All cafes are open every day from 7 in the morning until 11 at night.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p17_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "كم عدد الفروع التي تمتلكها تمر وبن في مدينة الميناء؟",
+    "expected_answer": "تمتلك تمر وبن خمسة فروع في مدينة الميناء.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p17_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What year did the University Cafe open and who manages it?",
+    "expected_answer": "The University Cafe opened in 2016 and is managed by Omar Khalil.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p19_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي الميزة الفريدة لمقهى Corniche Cafe خلال فصل الصيف؟",
+    "expected_answer": "مقهى Corniche Cafe هو الفرع الأكثر ازدحامًا في الصيف، حيث يتجول العائلات على الواجهة البحرية في المساء.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p20_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "How many permanent staff does the Business District Cafe have?",
+    "expected_answer": "The Business District Cafe has 7 permanent staff.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p21_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هو السعر الخاص الذي يقدمه فرع الجامعة للطلاب؟",
+    "expected_answer": "يقدم فرع الجامعة سعر خاص للتمور للحاضرين.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p19_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What special service does the Business District Cafe provide for morning customers?",
+    "expected_answer": "The Business District Cafe has a special window for taking pre-orders without waiting in line.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p21_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "متى افتُتِح كشك المطار؟",
+    "expected_answer": "افتُتِح كشك المطار عام 2022.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p22_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the house blend used for all espresso drinks at Dates & Beans?",
+    "expected_answer": "The house blend, Harbour Blend, is made from Ethiopian and Brazilian beans.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p24_c0",
+      "dates_and_beans_mixed_p24_c1",
+      "dates_and_beans_mixed_p10_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي سياسة Dates & Beans في شراء حبوب القهوة؟",
+    "expected_answer": "تشتري Dates & Beans القهوة مباشرة من المزارعين بأسعار أعلى من أسعار السوق للحصول على دخل عادل.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p24_c0",
+      "dates_and_beans_mixed_p24_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What does the Airport Kiosk focus on selling?",
+    "expected_answer": "The Airport Kiosk serves a shorter menu, focused on drinks that can be carried onto a plane, and sells bags of roasted beans and boxes of date cakes as gifts for travellers.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p22_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "كيف يتم تحضير القهوة في Dates & Beans؟",
+    "expected_answer": "كل حبة قهوة تُقدَّم في المقاهي تُحمص في المحمصة، حيث تُعد المأكولات وتُحضَّر الشراب.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p4_c0",
+      "dates_and_beans_mixed_p4_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "How often is coffee roasted at the roastery?",
+    "expected_answer": "Coffee is roasted four days a week.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p25_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي المدة التي تستغرقها كل دفعة من القهوة أثناء التحميص؟",
+    "expected_answer": "Each batch takes between twelve and fifteen minutes.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p25_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the purpose of the cupping sessions held every Tuesday morning?",
+    "expected_answer": "The purpose is to taste samples of every coffee roasted that week and score its aroma, sweetness, acidity, and body.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p27_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "Who runs The Barista Academy and what is her achievement?",
+    "expected_answer": "The Academy is run by Dana Saleh, a two-time national latte art champion.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p28_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي تكلفة الدورة الواحدة في أكاديمية الباريستا؟",
+    "expected_answer": "سعر الدورة الواحدة 400 جنيه.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p28_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What discount do students receive at the University Cafe?",
+    "expected_answer": "Students with a valid university or school card receive a 15 percent discount on all drinks and food at the University Cafe.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p32_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "متى تم إطلاق خصم الطلاب في أكاديمية الباريستا؟",
+    "expected_answer": "أُطلق خصم الطلاب عام 2016.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p32_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the reward for collecting nine stamps on the Beans Card?",
+    "expected_answer": "When a customer collects nine stamps, the tenth drink is free, regardless of its type and size.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p31_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What special offer do university students receive at the University Cafe?",
+    "expected_answer": "University students receive a voucher for one free Date Latte at the University Cafe.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p32_c0",
+      "dates_and_beans_mixed_p32_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "متى تُقام بطولة فن اللاتيه في Dates & Beans؟",
+    "expected_answer": "تُقام بطولة فن اللاتيه كل عام في السبت الثاني من شهر مارس.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p34_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is included in the special Iftar Box offered during Ramadan?",
+    "expected_answer": "The special Iftar Box includes Arabic coffee, three dates, a date cake, and a bottle of Rose Iced Tea for 90 pounds.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p35_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What happens during the last ten nights of Ramadan at the Old Port Cafe?",
+    "expected_answer": "The Old Port Cafe hosts a storytelling evening for children after the Taraweeh prayer, with hot saffron chocolate for every child.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p35_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What do baristas serve with every drink during Iftar?",
+    "expected_answer": "Baristas serve dates and water with every drink ordered at Iftar.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p35_c0",
+      "dates_and_beans_mixed_p35_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What special offer is available on World Coffee Day at Dates & Beans?",
+    "expected_answer": "On World Coffee Day, all espresso drinks are sold at half their usual price in all branches, excluding tea, hot chocolate, and Arabic coffee.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p36_c0",
+      "dates_and_beans_mixed_p36_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "متى يتم الاحتفال بيوم القهوة العالمي؟",
+    "expected_answer": "يتم الاحتفال بيوم القهوة العالمي في 1 أكتوبر.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p36_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the duration of the Music Nights at the Corniche Cafe?",
+    "expected_answer": "Music Nights are held every Friday evening from June to September, from 8 to 10 in the evening.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p37_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the policy regarding annual leave for employees at Dates & Beans?",
+    "expected_answer": "Every employee receives one paid day off on the anniversary of their joining the company, in addition to 21 official holidays.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p39_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What should employees avoid when taking leave according to the company's policy?",
+    "expected_answer": "Employees are required not to take leave on World Coffee Day and during the last week of Ramadan unless in emergencies, as these are the busiest days of the year.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p35_c0",
+      "dates_and_beans_mixed_p36_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي المزايا التي يحصل عليها الموظفون في Dates & Beans؟",
+    "expected_answer": "كل موظف يحصل على مشروب مجاني من اختياره خلال كل وردية، وخصم 30% على جميع المشروبات والطعام وحبوب القهوة عندما لا يكونون في العمل.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p41_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What must every barista do every six months?",
+    "expected_answer": "Every barista must pass a short tasting and preparation test every six months, to make sure that every drink tastes the same in every cafe.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p40_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "كيف يمكن للزبائن تقديم الشكاوى في Dates & Beans؟",
+    "expected_answer": "يمكن تقديم الشكاوى في أي مقهى، من خلال التطبيق أو عبر البريد الإلكتروني. سيقوم مدير المقهى أو المكتب الرئيسي بالرد خلال يومي عمل.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p43_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What happens if a customer is not happy with their drink?",
+    "expected_answer": "If a customer is not happy with their drink, the barista will remake it or prepare a different drink free of charge, without asking any questions.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p43_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ما هي سياسة الشركة بشأن الحساسية الغذائية؟",
+    "expected_answer": "يجب على الزبائن الذين يعانون من الحساسية إخبار الباريستا قبل الطلب. لأن جميع المنتجات تُعد في نفس المطبخ، لا يمكن ضمان خلو أي منتج من آثار المكسرات أو الغلوتين.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p42_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What accessibility features are available at the Old Port, Corniche, and Business District cafes?",
+    "expected_answer": "These cafes have accessible toilets.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p44_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "ماذا تفعل شركة Dates & Beans مع بقايا القهوة المستخدمة؟",
+    "expected_answer": "تجمع الشركة بقايا القهوة وتقدمها مجانًا لحديقة مجتمعية وللمزارعين المحليين لاستخدامها كسماد.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p45_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the price of the reusable Dates & Beans cup?",
+    "expected_answer": "The reusable Dates & Beans cup is sold for 150 pounds.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p46_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "How does Dates & Beans support the community during Ramadan?",
+    "expected_answer": "The company supports a community iftar programme by serving free coffee, dates, and date cakes to hundreds of people every evening.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p35_c0",
+      "dates_and_beans_mixed_p35_c1",
+      "dates_and_beans_mixed_p47_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What initiative is Dates & Beans taking to reduce the use of paper cups?",
+    "expected_answer": "Since the reusable cup offer started in 2020, the number of paper cups used by the company has fallen noticeably every year.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p46_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What are the plans for Dates & Beans in 2027?",
+    "expected_answer": "Dates & Beans plans to open its sixth cafe in 2027 in the Old Market, a historic neighbourhood of Port City.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p48_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "هل يمكن حجز طاولة في جميع الفروع؟",
+    "expected_answer": "لا، يمكن حجز الطاولات عبر التطبيق في فرعي الكورنيش والجامعة فقط.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p49_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What is the size of the coffee bean bags sold at Dates & Beans?",
+    "expected_answer": "Bags of roasted beans are sold in every cafe and through the app, in 250 gram and one kilogram sizes.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p49_c0"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What options do you have for children at Dates & Beans?",
+    "expected_answer": "Children can order the Little Pistachio, the Saffron Hot Chocolate or a glass of milk with date syrup.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p49_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  },
+  {
+    "question": "What year did Dates & Beans start as a coffee cart?",
+    "expected_answer": "Dates & Beans began in 2009 as a coffee cart on a cold harbour quay.",
+    "relevant_chunk_ids": [
+      "dates_and_beans_mixed_p3_c0",
+      "dates_and_beans_mixed_p3_c1"
+    ],
+    "source": "dates_and_beans_mixed.pdf"
+  }
+]
