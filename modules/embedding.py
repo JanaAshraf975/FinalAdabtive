@@ -39,24 +39,23 @@
 #         normalize_embeddings=True,
 #     ).tolist()
 
-
 import os
 import tiktoken
 
-from openai import OpenAI
 from dotenv import load_dotenv
+from langchain_openai import OpenAIEmbeddings
 
 
-# Load environment variables
 load_dotenv()
 
 
 # OpenRouter embedding model
 MODEL_NAME = "qwen/qwen3-embedding-8b"
 
+# OpenRouter configuration
+BASE_URL = "https://openrouter.ai/api/v1"
+
 # Tokenizer settings
-# Used for approximate token statistics.
-# Qwen uses its own tokenizer, so tiktoken counts are estimates.
 TOKENIZER_MODEL = "cl100k_base"
 MAX_INPUT_TOKENS = 32768
 
@@ -73,7 +72,7 @@ _tokenizer = None
 
 
 def load_model():
-    """Initialize OpenRouter client once and reuse it."""
+    """Initialize LangChain embeddings once and reuse them."""
 
     global _model
 
@@ -85,9 +84,16 @@ def load_model():
                 "OPENROUTER_API_KEY not found in environment variables."
             )
 
-        _model = OpenAI(
-            base_url="https://openrouter.ai/api/v1",
-            api_key=api_key
+        _model = OpenAIEmbeddings(
+            model=MODEL_NAME,
+            base_url=BASE_URL,
+            api_key=api_key,
+            chunk_size=BATCH_SIZE,
+            max_retries=3,
+            check_embedding_ctx_length=False,
+            model_kwargs={
+                "encoding_format": "float"
+            }
         )
 
     return _model
@@ -154,7 +160,7 @@ def count_tokens(texts):
 
 def embed_documents(texts, batch_size=BATCH_SIZE):
     """
-    Generate document embeddings using Qwen3 through OpenRouter.
+    Generate document embeddings using Qwen3 through LangChain.
 
     Documents are processed in batches.
     The original order of embeddings is preserved.
@@ -163,7 +169,7 @@ def embed_documents(texts, batch_size=BATCH_SIZE):
     if not texts:
         return []
 
-    client = load_model()
+    embeddings_model = load_model()
 
     # Count tokens before embedding
     usage = count_tokens(texts)
@@ -183,7 +189,7 @@ def embed_documents(texts, batch_size=BATCH_SIZE):
 
     if usage["chunks_over_limit"]:
         raise ValueError(
-            f"Some chunks exceed the configured token limit. "
+            "Some chunks exceed the configured token limit. "
             f"Chunk indexes: {usage['chunks_over_limit'][:10]}"
         )
 
@@ -195,21 +201,9 @@ def embed_documents(texts, batch_size=BATCH_SIZE):
         end = min(start + batch_size, len(texts))
         batch = texts[start:end]
 
-        response = client.embeddings.create(
-            model=MODEL_NAME,
-            input=batch,
-            encoding_format="float"
-        )
+        batch_embeddings = embeddings_model.embed_documents(batch)
 
-        # Preserve original order
-        batch_embeddings = sorted(
-            response.data,
-            key=lambda item: item.index
-        )
-
-        all_embeddings.extend([
-            item.embedding for item in batch_embeddings
-        ])
+        all_embeddings.extend(batch_embeddings)
 
         print(f"Embedded {end}/{len(texts)}")
 
@@ -223,7 +217,7 @@ def embed_question(question):
     Adds a retrieval instruction to the question.
     """
 
-    client = load_model()
+    embeddings_model = load_model()
 
     formatted_question = QUERY_INSTRUCTION + question
 
@@ -234,14 +228,8 @@ def embed_question(question):
 
     if query_tokens > MAX_INPUT_TOKENS:
         raise ValueError(
-            f"Question exceeds the configured token limit. "
+            "Question exceeds the configured token limit. "
             f"Approximate tokens: {query_tokens}"
         )
 
-    response = client.embeddings.create(
-        model=MODEL_NAME,
-        input=formatted_question,
-        encoding_format="float"
-    )
-
-    return response.data[0].embedding
+    return embeddings_model.embed_query(formatted_question)

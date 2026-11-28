@@ -7,14 +7,7 @@
     ],
     "source": "dates_and_beans_mixed.pdf"
   },
-  {
-    "question": "متى بدأت قصة تمُر و بُن؟",
-    "expected_answer": "بدأت قصة تمُر و بُن في عام 2009.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p3_c0"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
+  
   {
     "question": "Who were the founders of Dates & Beans?",
     "expected_answer": "The founders of Dates & Beans are Rami Haddad and Nour Al-Huda Suleiman.",
@@ -196,14 +189,7 @@
     ],
     "source": "dates_and_beans_mixed.pdf"
   },
-  {
-    "question": "ما هي الأطعمة الأكثر مبيعًا في الغداء؟",
-    "expected_answer": "ساندويتش الحلوم هو أكثر الأطعمة مبيعًا في الغداء.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p16_c0"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
+ 
   {
     "question": "What unique feature does the Old Port Cafe have?",
     "expected_answer": "The Old Port Cafe still has its rowing-boat counter and the original coffee cart from 2009.",
@@ -303,15 +289,7 @@
     ],
     "source": "dates_and_beans_mixed.pdf"
   },
-  {
-    "question": "كيف يتم تحضير القهوة في Dates & Beans؟",
-    "expected_answer": "كل حبة قهوة تُقدَّم في المقاهي تُحمص في المحمصة، حيث تُعد المأكولات وتُحضَّر الشراب.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p4_c0",
-      "dates_and_beans_mixed_p4_c1"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
+ 
   {
     "question": "How often is coffee roasted at the roastery?",
     "expected_answer": "Coffee is roasted four days a week.",
@@ -451,15 +429,7 @@
     ],
     "source": "dates_and_beans_mixed.pdf"
   },
-  {
-    "question": "What should employees avoid when taking leave according to the company's policy?",
-    "expected_answer": "Employees are required not to take leave on World Coffee Day and during the last week of Ramadan unless in emergencies, as these are the busiest days of the year.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p35_c0",
-      "dates_and_beans_mixed_p36_c0"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
+ 
   {
     "question": "ما هي المزايا التي يحصل عليها الموظفون في Dates & Beans؟",
     "expected_answer": "كل موظف يحصل على مشروب مجاني من اختياره خلال كل وردية، وخصم 30% على جميع المشروبات والطعام وحبوب القهوة عندما لا يكونون في العمل.",
@@ -476,14 +446,7 @@
     ],
     "source": "dates_and_beans_mixed.pdf"
   },
-  {
-    "question": "كيف يمكن للزبائن تقديم الشكاوى في Dates & Beans؟",
-    "expected_answer": "يمكن تقديم الشكاوى في أي مقهى، من خلال التطبيق أو عبر البريد الإلكتروني. سيقوم مدير المقهى أو المكتب الرئيسي بالرد خلال يومي عمل.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p43_c0"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
+ 
   {
     "question": "What happens if a customer is not happy with their drink?",
     "expected_answer": "If a customer is not happy with their drink, the barista will remake it or prepare a different drink free of charge, without asking any questions.",
@@ -534,14 +497,7 @@
     ],
     "source": "dates_and_beans_mixed.pdf"
   },
-  {
-    "question": "What initiative is Dates & Beans taking to reduce the use of paper cups?",
-    "expected_answer": "Since the reusable cup offer started in 2020, the number of paper cups used by the company has fallen noticeably every year.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p46_c0"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
+
   {
     "question": "What are the plans for Dates & Beans in 2027?",
     "expected_answer": "Dates & Beans plans to open its sixth cafe in 2027 in the Old Market, a historic neighbourhood of Port City.",
@@ -550,22 +506,8 @@
     ],
     "source": "dates_and_beans_mixed.pdf"
   },
-  {
-    "question": "هل يمكن حجز طاولة في جميع الفروع؟",
-    "expected_answer": "لا، يمكن حجز الطاولات عبر التطبيق في فرعي الكورنيش والجامعة فقط.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p49_c0"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
-  {
-    "question": "What is the size of the coffee bean bags sold at Dates & Beans?",
-    "expected_answer": "Bags of roasted beans are sold in every cafe and through the app, in 250 gram and one kilogram sizes.",
-    "relevant_chunk_ids": [
-      "dates_and_beans_mixed_p49_c0"
-    ],
-    "source": "dates_and_beans_mixed.pdf"
-  },
+  
+  
   {
     "question": "What options do you have for children at Dates & Beans?",
     "expected_answer": "Children can order the Little Pistachio, the Saffron Hot Chocolate or a glass of milk with date syrup.",

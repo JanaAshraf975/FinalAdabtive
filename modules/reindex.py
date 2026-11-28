@@ -1,45 +1,44 @@
 
-from vectoredb import get_all_chunks, index_chunks, count
-
-OLD_COLLECTION = "docs"
-NEW_COLLECTION = "docs_ip"
-
-print("Reading existing chunks...")
-
-# Get all chunks from the old collection
-chunks = get_all_chunks(
-    collection_name=OLD_COLLECTION
+from vectoredb import (
+    get_collection,
+    count,
+    search,
+    get_all_chunks
 )
 
-print(f"Found {len(chunks)} chunks in {OLD_COLLECTION}")
+print("\n========== TEST 1: CONNECT TO CHROMA ==========")
 
-if not chunks:
-    raise ValueError("No chunks found in the old collection!")
+collection = get_collection()
+print("Collection connected successfully!")
 
-# Re-index chunks into the new collection
-# reset=True deletes only docs_ip before indexing
-index_chunks(
-    chunks=chunks,
-    reset=True,
-    batch=256,
-    collection_name=NEW_COLLECTION
+print("\n========== TEST 2: COUNT ==========")
+
+total = count()
+print("Total chunks:", total)
+
+print("\n========== TEST 3: GET ALL CHUNKS ==========")
+
+chunks = get_all_chunks(batch_size=10)
+print("Retrieved chunks:", len(chunks))
+
+if chunks:
+    print("First chunk:", chunks[0])
+
+print("\n========== TEST 4: SEARCH ==========")
+
+results = search(
+    question="What is the main topic of the documents?",
+    k=3,
+    threshold=0.0
 )
 
-# Verify indexing
-new_count = count() if NEW_COLLECTION == "docs" else None
+print("Number of results:", len(results))
 
-from vectoredb import get_collection
+for i, result in enumerate(results, 1):
+    print(f"\nResult {i}")
+    print("ID:", result["id"])
+    print("Source:", result["source"])
+    print("Score:", result["score"])
+    print("Text:", result["text"][:200])
 
-new_collection = get_collection(NEW_COLLECTION)
-
-print("\n========== RE-INDEX REPORT ==========")
-print(f"Old collection: {OLD_COLLECTION}")
-print(f"Old chunks: {len(chunks)}")
-print(f"New collection: {NEW_COLLECTION}")
-print(f"New chunks: {new_collection.count()}")
-
-assert new_collection.count() == len(chunks), (
-    "Re-indexing verification failed!"
-)
-
-print("Re-indexing completed successfully!")
+print("\n========== ALL TESTS COMPLETED ==========")

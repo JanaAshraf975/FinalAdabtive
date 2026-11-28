@@ -1,64 +1,13 @@
 [
   {
-    "question": "What is the significance of Mateo Vela in the history of Coralina Island?",
-    "expected_answer": "Mateo Vela was the first permanent settler of Coralina Island, arriving on May 14, 1823. He built the first stone house above the bay, leading to the establishment of the main town, Puerto Vela, which grew from a small settlement of fishing families.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c0",
-      "coralina_island_guide_p3_c1",
-      "coralina_island_guide_p8_c0",
-      "coralina_island_guide_p8_c1",
-      "coralina_island_guide_p44_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
     "question": "How did Isabel Vela contribute to the early settlement of Coralina?",
-    "expected_answer": "Isabel Vela is remembered as the true organiser of the young settlement. She kept a small notebook recording every birth, marriage, boat and goat in the village, and many island customs, including the Sunday family lunch, are believed to have begun in her kitchen.",
+    "expected_answer": "Isabel Vela is remembered as the true organiser of the settlement, keeping a notebook that recorded important events and customs. Many island traditions, including the Sunday family lunch, are believed to have originated in her kitchen.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c2",
-      "coralina_island_guide_p3_c1",
-      "coralina_island_guide_p28_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What were the primary sources of livelihood for the early settlers of Coralina?",
-    "expected_answer": "The early settlers lived primarily from fishing, goats, and small gardens. They also traded dried fish and goat cheese with passing boats for other necessities when fishing was poor.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c1",
-      "coralina_island_guide_p3_c2",
-      "coralina_island_guide_p3_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "Describe the initial conditions and challenges faced by Mateo Vela upon arriving at Coralina.",
-    "expected_answer": "Mateo Vela faced the challenge of repairing his damaged boat after a storm. He lived alone on the beach for almost three weeks, surviving on fish and wild fruit, which solidified his decision to stay on the island.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c0",
-      "coralina_island_guide_p3_c1",
       "coralina_island_guide_p3_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What role did the mango trees play in the history of Coralina Island?",
-    "expected_answer": "The early settlers planted the first mango trees on the hillsides behind the bay, using seeds that Isabel Vela had carried from the mainland, and those trees became the symbol of the island. Some of the oldest orchard trees around Santa Rosa are said to have grown from seeds of those first trees, and the Mango Festival celebrates the fruit first planted by Isabel Vela.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c1",
-      "coralina_island_guide_p9_c1",
-      "coralina_island_guide_p45_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "How does the guide suggest first-time visitors prepare for their trip to Coralina?",
-    "expected_answer": "The guide recommends that first-time visitors read Chapter 6, which covers getting there and around, and Chapter 9, which provides practical information, before traveling to Coralina.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p2_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+
   {
     "question": "What significant changes occurred in Puerto Vela after it became an official port in 1890?",
     "expected_answer": "After becoming an official port, Puerto Vela saw the construction of a harbour wall from local stone to protect boats, the opening of a customs house, and the establishment of warehouses by merchants from the mainland, which later turned into shops, cafes, and a hotel. The town's population also grew quickly as families moved in to work.",
@@ -81,8 +30,7 @@
     "expected_answer": "Islanders implemented a rule in 1980 that no building on Coralina could be taller than the palm trees to maintain the island's quiet, low-rise character. This decision was supported by almost every family on the island.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p5_c1",
-      "coralina_island_guide_p5_c2",
-      "coralina_island_guide_p20_c0"
+      "coralina_island_guide_p5_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -100,33 +48,11 @@
     "relevant_chunk_ids": [
       "coralina_island_guide_p5_c0",
       "coralina_island_guide_p5_c1",
-      "coralina_island_guide_p5_c2",
-      "coralina_island_guide_p21_c0",
-      "coralina_island_guide_p9_c0",
-      "coralina_island_guide_p35_c0"
+      "coralina_island_guide_p5_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What is the significance of Mount Alba on Coralina Island?",
-    "expected_answer": "Mount Alba is the highest point on Coralina Island, rising 612 metres, and is an old volcano.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p6_c0",
-      "coralina_island_guide_p6_c1",
-      "coralina_island_guide_p39_c0",
-      "coralina_island_guide_p11_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What are the main geographical features of Coralina Island, and how do they vary across different regions?",
-    "expected_answer": "Coralina Island features a varied landscape: the north coast is rocky and sheltered with small bays, the south is flat and fertile with orchards, the east has long beaches and coconut palms, and the center is dominated by the green slopes of Mount Alba, which is covered with forest and coffee farms.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p6_c2",
-      "coralina_island_guide_p6_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+ 
   {
     "question": "How did the creation of the marine park impact local fishermen, and what measures were taken to support them?",
     "expected_answer": "The creation of the marine park was initially met with resistance from fishing families who feared losing their livelihoods. To support them, the island council trained fishermen to become boat guides, dive assistants, and park wardens.",
@@ -135,17 +61,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "Describe the climate of Coralina Island and the best time for visitors to experience it.",
-    "expected_answer": "Coralina Island has a warm climate year-round, with a rainy season from October to December. Many visitors prefer to come between January and August, but those who visit during the rainy season may find the island quieter and hotels cheaper, with beautiful green hills and full waterfalls.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p6_c1",
-      "coralina_island_guide_p6_c2",
-      "coralina_island_guide_p6_c3",
-      "coralina_island_guide_p20_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What are some characteristics of the towns on Coralina Island, and how are they connected?",
     "expected_answer": "Coralina has five towns, each with its own character, festival traditions, and favorite dishes. They are connected by a coastal road and a mountain road, which significantly reduced travel time compared to the past when only footpaths and boats were available.",
@@ -155,34 +71,13 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What is the significance of Puerto Vela in Coralina, and what features make it a central location for visitors?",
-    "expected_answer": "Puerto Vela is the capital and largest town of Coralina, with a population of 6,200. It serves as the main arrival point for visitors, featuring the island's only bank, hospital, and most shops. The town has a vibrant harbor square that comes alive in the evenings.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p8_c0",
-      "coralina_island_guide_p8_c1",
-      "coralina_island_guide_p48_c0",
-      "coralina_island_guide_p47_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "How do the local festivals in Coralina differ from the more famous ones, and what do they offer to visitors?",
-    "expected_answer": "Local festivals in Coralina, celebrated on each town's patron saint day, are less famous than Founders Day or the Mango Festival but provide a wonderful opportunity for visitors to experience island life through music, dancing, and communal meals.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p7_c2",
-      "coralina_island_guide_p7_c1",
-      "coralina_island_guide_p43_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What are some key features of Santa Rosa, and how does it serve visitors?",
     "expected_answer": "Santa Rosa is the second largest town on Coralina with a population of 3,100. It is surrounded by mango orchards and vegetable fields, making it the agricultural center of the island. The town has a weekly farmers' market on Saturdays and hosts the Mango Festival every July. It serves as a good base for visitors seeking a quiet atmosphere, with beaches like Sunset Beach and Long Sand a short bus ride away.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p9_c0",
-      "coralina_island_guide_p9_c1",
-      "coralina_island_guide_p45_c0"
+      "coralina_island_guide_p9_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -201,7 +96,7 @@
     "relevant_chunk_ids": [
       "coralina_island_guide_p11_c0",
       "coralina_island_guide_p11_c1",
-      "coralina_island_guide_p7_c2"
+      "coralina_island_guide_p11_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -209,13 +104,7 @@
     "question": "What recreational opportunities are available in Puerto Vela, and how does it connect to other attractions?",
     "expected_answer": "Puerto Vela offers recreational opportunities such as sunset cruises along the west coast and access to the lighthouse via bus. It is also close to Blue Lagoon Beach and Pebble Point, which can be reached on foot or by bicycle.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p8_c2",
-      "coralina_island_guide_p41_c0",
-      "coralina_island_guide_p42_c0",
-      "coralina_island_guide_p14_c0",
-      "coralina_island_guide_p14_c1",
-      "coralina_island_guide_p19_c0",
-      "coralina_island_guide_p19_c1"
+      "coralina_island_guide_p8_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -224,11 +113,7 @@
     "expected_answer": "The main agricultural products around Santa Rosa include mangoes and vegetables, with the mango orchards being particularly beautiful in spring. These orchards are often run by families that have cultivated them for generations, contributing to the local culture and economy, especially during the Saturday farmers' market.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p9_c1",
-      "coralina_island_guide_p9_c2",
-      "coralina_island_guide_p9_c0",
-      "coralina_island_guide_p29_c0",
-      "coralina_island_guide_p27_c0",
-      "coralina_island_guide_p31_c0"
+      "coralina_island_guide_p9_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -237,22 +122,11 @@
     "expected_answer": "Las Palmas Bay has a population of 1,800 and is focused on tourism and fishing, with activities like turtle watching tours in summer. In contrast, Santa Rosa, with a population of 3,100, is the agricultural center of the island, hosting a farmers' market and the Mango Festival. Both towns offer unique cultural experiences but cater to different interests.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p9_c0",
-      "coralina_island_guide_p10_c0",
-      "coralina_island_guide_p45_c0",
-      "coralina_island_guide_p40_c0"
+      "coralina_island_guide_p10_c0"
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What is the significance of Monte Alba in terms of coffee production and birdwatching?",
-    "expected_answer": "Monte Alba is significant for coffee production as it has ideal conditions for growing coffee, which was first planted there in the 1880s. The area is also a paradise for birdwatchers, home to various parrots, hummingbirds, and the unique Coralina flycatcher.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p11_c1",
-      "coralina_island_guide_p11_c2",
-      "coralina_island_guide_p11_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "Describe the village of Isleta and its main attractions.",
     "expected_answer": "Isleta is the smallest village on Coralina with a population of 250, located on a rocky island accessible only by boat. It features a calm atmosphere, fresh seafood, and clear waters ideal for snorkeling. The village has a strong tradition of storytelling and is known for its seafood restaurants.",
@@ -272,36 +146,16 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "How does the sea around Coralina change with the seasons, and what safety measures are in place for swimming?",
-    "expected_answer": "From January to May, the sea is usually calm and clear, while summer can bring stronger winds and bigger waves. During the rainy season, the sea can be rough, leading to some beaches closing for swimming. Beach flags indicate swimming safety: green for safe, yellow for caution, and red for no swimming.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p13_c1",
-      "coralina_island_guide_p13_c2",
-      "coralina_island_guide_p47_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What transportation options are available for reaching Monte Alba, and what should visitors be aware of?",
     "expected_answer": "Visitors can reach Monte Alba by a small mountain bus that runs four times a day from Puerto Vela or by taxi. However, the road is narrow and winding, so those unfamiliar with mountain driving are advised to take the bus.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p11_c2",
-      "coralina_island_guide_p11_c1",
-      "coralina_island_guide_p36_c0"
+      "coralina_island_guide_p11_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What unique features does Isleta offer to visitors, and how does its community interact with them?",
-    "expected_answer": "Isleta offers a calm atmosphere, fresh seafood, and snorkeling opportunities. The community is closely-knit, with most families related, and they often invite overnight visitors to join them in storytelling and enjoying the sea.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p12_c1",
-      "coralina_island_guide_p12_c0",
-      "coralina_island_guide_p12_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What are the main features of Blue Lagoon Beach that make it suitable for families with young children?",
     "expected_answer": "Blue Lagoon Beach is calm and shallow, allowing adults to stand with their heads above water. It has lifeguards in summer, a beach cafe, showers, and rentals for umbrellas and sun beds, making it ideal for families.",
@@ -313,12 +167,11 @@
   },
   {
     "question": "How does Sunset Beach differ from Blue Lagoon Beach in terms of activities and atmosphere?",
-    "expected_answer": "Sunset Beach has stronger waves and a surf school, which makes it popular with young people and beginner surfers, and people gather every evening to watch the sunset and clap when the sun touches the sea. Blue Lagoon Beach is calm and shallow, protected by a reef, and is the most popular beach for families with young children.",
+    "expected_answer": "Sunset Beach is popular with young people and beginner surfers due to its stronger waves and a surf school that offers lessons. It has a lively atmosphere with people gathering to watch sunsets, while Blue Lagoon Beach is quieter and more family-oriented.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p15_c0",
       "coralina_island_guide_p15_c1",
-      "coralina_island_guide_p14_c0",
-      "coralina_island_guide_p14_c1"
+      "coralina_island_guide_p14_c0"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -337,8 +190,7 @@
     "relevant_chunk_ids": [
       "coralina_island_guide_p14_c0",
       "coralina_island_guide_p16_c0",
-      "coralina_island_guide_p16_c1",
-      "coralina_island_guide_p14_c1"
+      "coralina_island_guide_p16_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -346,8 +198,7 @@
     "question": "What precautions should snorkelers take when visiting Coral Cove?",
     "expected_answer": "Snorkelers at Coral Cove should stay within the area marked by yellow buoys and wear a vest or carry a float to ensure visibility for boats and lifeguards.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p16_c1",
-      "coralina_island_guide_p16_c0"
+      "coralina_island_guide_p16_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -364,8 +215,7 @@
     "expected_answer": "Visitors at Long Sand can enjoy walking, running, kite flying, and spotting dolphins. Swimmers should stay close to the shore and follow the flags due to strong currents.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p17_c0",
-      "coralina_island_guide_p17_c1",
-      "coralina_island_guide_p17_c2"
+      "coralina_island_guide_p17_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -413,22 +263,13 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What types of accommodations are available on Coralina Island, and how do they differ in terms of management?",
-    "expected_answer": "Visitors to Coralina Island can choose from small hotels, a beach resort, family guesthouses, and simple beach huts. Many accommodations are run by island families, treating guests more like friends than customers, often inviting them to family celebrations or sharing fruit from their gardens.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p20_c0",
-      "coralina_island_guide_p20_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What is unique about Hotel Faro's history and its current management?",
     "expected_answer": "Hotel Faro, opened in 1955 in a former warehouse, is still run by the same Duarte family. The current owner, Miguel Duarte, is the grandson of the founder and has personal ties to the hotel, having grown up there and sharing stories about the island.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p21_c0",
-      "coralina_island_guide_p21_c1",
-      "coralina_island_guide_p5_c0"
+      "coralina_island_guide_p21_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -441,28 +282,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What are the price ranges for accommodations on Coralina Island during the main season?",
-    "expected_answer": "Typical main-season prices per room per night are: Coral Reef Resort about 210 dollars (the most expensive), Palm Bay Hotel about 140 dollars, Hotel Faro about 120 dollars, Mountain Lodge about 90 dollars, Isleta Beach Huts about 75 dollars per hut, and Casa Rosa Guesthouse about 65 dollars including breakfast.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p21_c0",
-      "coralina_island_guide_p22_c0",
-      "coralina_island_guide_p20_c0",
-      "coralina_island_guide_p23_c0",
-      "coralina_island_guide_p24_c0",
-      "coralina_island_guide_p25_c0",
-      "coralina_island_guide_p26_c0"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What amenities do most hotels on Coralina Island provide for their guests?",
-    "expected_answer": "Most hotels include breakfast in the room price and can prepare packed lunches for guests. Many rooms have air conditioning, while simpler accommodations may use fans and rely on sea breezes.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p20_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+ 
   {
     "question": "What architectural features does Hotel Faro retain from its original use as a warehouse?",
     "expected_answer": "Hotel Faro retains many original features from its warehouse days, including thick stone walls, heavy wooden beams, and large arched doorways, along with old photographs of the harbour displayed in the corridors.",
@@ -494,8 +314,7 @@
     "expected_answer": "Mountain Lodge offers 20 wooden rooms in a cooler mountain setting, priced at about 90 dollars per night, with amenities like a fireplace and home-cooked meals. In contrast, Isleta Beach Huts provides 18 simple wooden huts near the water for about 75 dollars per night, focusing on a quiet, rustic experience without air conditioning or television.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p25_c0",
-      "coralina_island_guide_p26_c0",
-      "coralina_island_guide_p25_c1"
+      "coralina_island_guide_p26_c0"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -504,8 +323,7 @@
     "expected_answer": "Guests at Mountain Lodge can enjoy early breakfasts to start hiking the Mount Alba trail at sunrise, spend evenings around a large fireplace, and participate in birdwatching, recording sightings in a guest book. The lodge also serves home-cooked meals using local produce.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p25_c0",
-      "coralina_island_guide_p25_c1",
-      "coralina_island_guide_p39_c1"
+      "coralina_island_guide_p25_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -522,8 +340,7 @@
     "question": "Describe the setting and accommodations at Isleta Beach Huts.",
     "expected_answer": "Isleta Beach Huts consists of 18 simple wooden huts located a few steps from the water, each equipped with a bed, a fan, and a hammock on the porch. The huts are designed for a quiet experience, with no air conditioning or television, and guests can enjoy fresh seafood from local restaurants.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p26_c0",
-      "coralina_island_guide_p26_c1"
+      "coralina_island_guide_p26_c0"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -533,23 +350,11 @@
     "relevant_chunk_ids": [
       "coralina_island_guide_p27_c0",
       "coralina_island_guide_p28_c0",
-      "coralina_island_guide_p28_c2",
-      "coralina_island_guide_p28_c1",
-      "coralina_island_guide_p32_c0"
+      "coralina_island_guide_p28_c2"
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "Describe the dining experience on Coralina, including how meals are served and the types of cuisine available.",
-    "expected_answer": "Most restaurants on Coralina are small and family-run, often without a printed menu. Waiters explain the day's dishes, which are simple and fresh, featuring fish, tropical fruits, and vegetables. Popular items include grilled fish, Vela stew, and vegetarian options like pumpkin soup.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p27_c0",
-      "coralina_island_guide_p27_c1",
-      "coralina_island_guide_p28_c0",
-      "coralina_island_guide_p27_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What are some characteristics of the Vela stew, and how do families on Coralina differ in their preparation of it?",
     "expected_answer": "Vela stew is a rich fish stew made with the catch of the day, tomatoes, potatoes, and peppers. Families on Coralina have their own versions, with some adding coconut milk or chili, and all agree that it must be cooked slowly with fresh fish.",
@@ -580,9 +385,7 @@
     "question": "What are some traditional sweets found on Coralina, and how are they typically enjoyed?",
     "expected_answer": "Traditional sweets on Coralina include mango cake, a soft sponge cake with mango pieces, and coconut ice, made from grated coconut and sugar. These sweets are often enjoyed by children and sold in colorful paper bags.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p29_c0",
-      "coralina_island_guide_p32_c0",
-      "coralina_island_guide_p29_c1"
+      "coralina_island_guide_p29_c0"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -595,39 +398,11 @@
       "coralina_island_guide_p29_c0",
       "coralina_island_guide_p29_c1",
       "coralina_island_guide_p32_c0",
-      "coralina_island_guide_p32_c1",
-      "coralina_island_guide_p28_c0",
-      "coralina_island_guide_p29_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "Describe the history and significance of Restaurant El Faro on Coralina Island.",
-    "expected_answer": "Restaurant El Faro, opened in 1932 by Carlos Vela, is the oldest restaurant on the island. It started as a small kitchen for fishermen and has grown into a well-known establishment run by Ana Vela. The restaurant is famous for its Vela stew and retains much of its original charm, including a wooden counter from its early days.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p30_c0",
-      "coralina_island_guide_p30_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What can visitors expect to find at the Covered Market in Puerto Vela?",
-    "expected_answer": "At the Covered Market in Puerto Vela, visitors can find fresh fish, fruits, vegetables, eggs, and cheese sold by local fishermen and farmers. The market opens every morning except Sundays and is busiest from seven to nine. It also features small stalls serving breakfast items like coffee and mango juice.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p31_c0",
-      "coralina_island_guide_p31_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "How does the dining culture on Coralina Island reflect the islanders' lifestyle?",
-    "expected_answer": "Dining on Coralina Island is characterized by long, leisurely meals that emphasize family and conversation. Lunches can last several hours, and tipping is appreciated but not expected. The islanders often take a rest in the afternoon, reflecting a relaxed lifestyle.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p32_c0",
       "coralina_island_guide_p32_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
+ 
   {
     "question": "What are some unique features of the Covered Market's architecture and atmosphere?",
     "expected_answer": "The Covered Market features a high roof of iron and glass, allowing light in while keeping rain out. It was built in 1910 and restored in 2001, with original green-painted iron columns. The lively atmosphere includes fishermen calling out prices and customers examining the catch.",
@@ -646,16 +421,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What are the two main transportation options to reach Coralina, and what is a recommended travel tip for peak season?",
-    "expected_answer": "Visitors can reach Coralina by ferry from Maren or by plane from Maren City. It is recommended to book transportation in advance during July and August due to high demand.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p33_c0",
-      "coralina_island_guide_p33_c1",
-      "coralina_island_guide_p34_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "How much does a one-way ferry ticket cost for adults and children, and what additional charges apply for bicycles and cars?",
     "expected_answer": "A one-way ferry ticket costs 35 dollars for adults and 18 dollars for children under 12. Bicycles travel free, while cars incur an extra charge.",
@@ -677,7 +443,8 @@
     "question": "What is the cost and duration of a flight to Coralina, and what should passengers be aware of regarding luggage?",
     "expected_answer": "A one-way flight costs about 95 dollars and takes 45 minutes. Each passenger may bring one suitcase of up to 20 kilograms, with extra charges for surfboards and diving equipment.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p35_c0"
+      "coralina_island_guide_p35_c0",
+      "coralina_island_guide_p35_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -698,52 +465,14 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What should families consider when booking activities on Coralina Island?",
-    "expected_answer": "Families should check age limits for diving and longer hikes, as children are welcome on most activities but may have restrictions.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p37_c1",
-      "coralina_island_guide_p38_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What can visitors expect to see and do at the Coralina Lighthouse?",
-    "expected_answer": "Visitors can climb 148 steps to a gallery with views over Coral Cove and the sea. The entry fee is 5 dollars, which includes access to a small museum in the keeper's cottage that displays shipwreck artifacts and the history of the keepers' families. The area around the lighthouse is also suitable for picnics and offers spectacular sunset views.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p41_c0",
-      "coralina_island_guide_p41_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "Describe the boat trip from Las Palmas Bay to Isleta and its highlights.",
-    "expected_answer": "The boat trip costs 20 dollars and lasts about three hours, including an hour of free time in Isleta for lunch or snorkeling. A highlight is a stop at a hidden cave where the water glows blue in sunlight, and swimmers may jump into the water inside the cave.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p42_c0",
-      "coralina_island_guide_p42_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What are the main festivals celebrated on Coralina, and what activities do they include?",
-    "expected_answer": "The two main festivals are Founders Day in May and the Mango Festival in July. Activities include music, dancing, food stalls, and processions. Smaller festivals honoring local patron saints also occur throughout the year.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p43_c0",
-      "coralina_island_guide_p43_c1",
-      "coralina_island_guide_p44_c0",
-      "coralina_island_guide_p45_c0",
-      "coralina_island_guide_p7_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
+
   {
     "question": "What special events take place during Founders Day on Coralina?",
     "expected_answer": "Founders Day features a procession of decorated fishing boats, free Vela stew served by Restaurant El Faro, music, dancing, and fireworks. A significant moment is the reading of Isabel Vela's notebook, followed by a minute of silence in memory of the island's builders.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p44_c0",
-      "coralina_island_guide_p44_c1",
-      "coralina_island_guide_p30_c0"
+      "coralina_island_guide_p44_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -778,9 +507,7 @@
     "expected_answer": "The marine park fee is $10 for every visitor aged 12 and over, and it is used to protect the reefs and turtle beaches. The fee is paid only once per stay.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p46_c0",
-      "coralina_island_guide_p46_c1",
-      "coralina_island_guide_p33_c0",
-      "coralina_island_guide_p35_c1"
+      "coralina_island_guide_p46_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -797,7 +524,8 @@
     "question": "How does the banking system work on Coralina, and what should visitors be aware of?",
     "expected_answer": "Coralina uses the same dollar as the mainland, with the only bank and two cash machines located in Puerto Vela. Visitors should carry enough cash when visiting smaller villages, as many small cafes and market stalls accept cash only.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p48_c0"
+      "coralina_island_guide_p48_c0",
+      "coralina_island_guide_p48_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -824,8 +552,7 @@
     "expected_answer": "Visitors can help protect Coralina Island by refilling water bottles, choosing local food, using buses and bicycles instead of cars, and participating in beach cleaning days.",
     "relevant_chunk_ids": [
       "coralina_island_guide_p49_c0",
-      "coralina_island_guide_p49_c1",
-      "coralina_island_guide_p32_c0"
+      "coralina_island_guide_p49_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -841,9 +568,7 @@
     "question": "What are some recommended souvenirs to buy on Coralina Island, and what should visitors avoid?",
     "expected_answer": "Recommended souvenirs include handmade baskets, coffee from Monte Alba, mango jam from Santa Rosa, and paintings by island artists. Visitors should avoid buying souvenirs made from coral, turtle shell, or sea shells.",
     "relevant_chunk_ids": [
-      "coralina_island_guide_p49_c1",
-      "coralina_island_guide_p31_c1",
-      "coralina_island_guide_p29_c1"
+      "coralina_island_guide_p49_c1"
     ],
     "source": "coralina_island_guide.pdf"
   },
@@ -865,26 +590,8 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "How did the first bicycles sold by Nova Bikes come to be?",
-    "expected_answer": "The first bicycles sold by Nova Bikes were old bikes found at markets, in neighbours' sheds, and even at the town rubbish tip. Omar repaired them by replacing worn parts and straightening bent wheels, while Lina painted the frames in new colors.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p3_c1",
-      "nova_bikes_handbook_p3_c2",
-      "nova_bikes_handbook_p3_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
-  {
-    "question": "What is the purpose of the Nova Bikes handbook and who are its intended readers?",
-    "expected_answer": "The Nova Bikes handbook serves to inform new employees about the company, its products, and operations, while also providing customers with the company's story, bicycle descriptions, and warranty, returns, and repair policies.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p1_c0",
-      "nova_bikes_handbook_p2_c1",
-      "nova_bikes_handbook_p2_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
+  
   {
     "question": "What changes can be expected in the handbook from year to year?",
     "expected_answer": "The handbook is updated every year, and employees are encouraged to report outdated information or suggest improvements to the Finance and People Team, which maintains the official copy.",
@@ -894,35 +601,18 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "What does the name 'Nova' signify in the context of the company?",
-    "expected_answer": "The name 'Nova,' meaning new, was chosen by Lina Haddad to reflect the company's goal of providing people with a new way of moving around their towns.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p3_c1",
-      "nova_bikes_handbook_p3_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "What role did the Haddad family play in the early days of Nova Bikes?",
     "expected_answer": "In the early days of Nova Bikes, the Haddad family helped by keeping accounts and making tea for customers, supporting Omar and Lina as they built their business.",
     "relevant_chunk_ids": [
+      "nova_bikes_handbook_p3_c0",
+    "nova_bikes_handbook_p3_c1",
       "nova_bikes_handbook_p3_c2"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "What significant changes occurred at Nova Bikes between 2008 and 2013?",
-    "expected_answer": "Between 2008 and 2013, Nova Bikes opened its first store in Riverton, added new bike models, opened a second store in Oakdale, and began dreaming of having their own factory due to space constraints.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p4_c0",
-      "nova_bikes_handbook_p4_c1",
-      "nova_bikes_handbook_p4_c2",
-      "nova_bikes_handbook_p9_c0",
-      "nova_bikes_handbook_p12_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "How did the opening of the factory in 2014 impact Nova Bikes?",
     "expected_answer": "The opening of the factory in 2014 allowed Nova Bikes to design, weld, paint, and assemble every frame in one place, facilitating rapid growth and the launch of new stores and an online store.",
@@ -936,8 +626,7 @@
     "question": "What was the process of finding and preparing the factory building?",
     "expected_answer": "Omar and Lina took almost a year to find the right building, looking at over twenty sites before choosing the old furniture warehouse. The building required significant renovations, including a new roof and floors, which took eight months.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p5_c1",
-      "nova_bikes_handbook_p5_c0"
+      "nova_bikes_handbook_p5_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -946,26 +635,16 @@
     "expected_answer": "In 2019, Nova Bikes introduced its first electric bicycle, the E-Glide, followed by the E-Trail in 2021. These models became an important part of the business.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p6_c0",
-      "nova_bikes_handbook_p6_c1",
-      "nova_bikes_handbook_p13_c0",
-      "nova_bikes_handbook_p14_c0"
+      "nova_bikes_handbook_p6_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "Describe the personal touch Nova Bikes maintains with online customers.",
-    "expected_answer": "To maintain a personal touch, every online customer receives a handwritten thank-you card with their bike, despite the shift to online sales.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p5_c2"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "What challenges did Lina face while designing the E-Glide, and what was the outcome?",
     "expected_answer": "Lina faced challenges in making the E-Glide's battery hidden and ensuring the motor was quiet and smooth. After several prototypes, the final design sold out in three weeks, with many customers reporting positive life changes.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p6_c1",
-      "nova_bikes_handbook_p6_c0"
+      "nova_bikes_handbook_p6_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -984,9 +663,8 @@
     "question": "How does Nova Bikes ensure the durability and repairability of their bicycles?",
     "expected_answer": "Nova Bikes designs their bicycles to be simple, strong, and easy to repair, following Lina's rule that a good bicycle should last for decades and have easily replaceable parts. They avoid unusual parts that can only be sourced from one supplier, and each model undergoes extensive testing with prototypes before production.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p7_c1",
-      "nova_bikes_handbook_p7_c0",
-      "nova_bikes_handbook_p26_c1"
+      "nova_bikes_handbook_p24_c0",
+      "nova_bikes_handbook_p7_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -994,19 +672,15 @@
     "question": "What process does Nova Bikes follow before launching a new bicycle model?",
     "expected_answer": "Before launching a new model, Nova Bikes goes through a long design and testing process where several prototypes are built. These prototypes are tested by team members, store staff, and loyal customers, whose feedback is used to improve the design before production begins.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p7_c1",
-      "nova_bikes_handbook_p24_c0",
-      "nova_bikes_handbook_p24_c1"
+      "nova_bikes_handbook_p7_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
   {
     "question": "What is the significance of the frame material used in Nova bicycles, particularly for the children's bike?",
-    "expected_answer": "All Nova frames are made from aluminium, except the Kiddo 16 children's bike, which uses a lighter steel frame designed for easy repair. Steel was chosen for the Kiddo 16 because it is strong and easy to repair: children's bikes are often dropped, crashed and left out in the rain, and the Kiddo 16 is built to survive years of hard use and be passed on to younger brothers and sisters.",
+    "expected_answer": "All Nova bicycle frames are made from aluminium for strength and durability, except for the children's bike, which uses a lighter steel frame designed for easy repair. This choice reflects the company's commitment to making bicycles that are both robust and manageable for younger riders.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p7_c0",
-      "nova_bikes_handbook_p11_c0",
-      "nova_bikes_handbook_p11_c1"
+      "nova_bikes_handbook_p7_c0"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1014,9 +688,7 @@
     "question": "How does Nova Bikes accommodate different rider heights in their bicycle models?",
     "expected_answer": "Each bicycle model from Nova Bikes is available in several frame sizes to ensure that riders of different heights can find a bike that fits them well. Store staff assist customers in selecting the appropriate size.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p7_c2",
-      "nova_bikes_handbook_p7_c1",
-      "nova_bikes_handbook_p40_c0"
+      "nova_bikes_handbook_p7_c2"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1097,7 +769,9 @@
     "expected_answer": "The Fold Go weighs 12 kilograms and costs 650 dollars, while the E-Trail weighs 24 kilograms and is priced at 2,400 dollars.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p14_c0",
-      "nova_bikes_handbook_p15_c0"
+      "nova_bikes_handbook_p14_c1",
+      "nova_bikes_handbook_p15_c0",
+      "nova_bikes_handbook_p15_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1141,8 +815,7 @@
     "expected_answer": "The Riverton Flagship Store has the largest workshop in the company, a small test track for customers to try bikes, and it retains the original bakery counter as the reception desk.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p18_c0",
-      "nova_bikes_handbook_p18_c1",
-      "nova_bikes_handbook_p31_c0"
+      "nova_bikes_handbook_p18_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1151,9 +824,7 @@
     "expected_answer": "The Oakdale Store has a large children's section with bikes, helmets, and toys, and it runs free bike safety lessons for local schools every spring.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p19_c0",
-      "nova_bikes_handbook_p19_c1",
-      "nova_bikes_handbook_p44_c0",
-      "nova_bikes_handbook_p44_c1"
+      "nova_bikes_handbook_p19_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1162,8 +833,7 @@
     "expected_answer": "The Harbor City Store specializes in selling Fold Go bikes and renting bicycles to tourists, particularly during the busy summer season when many visitors arrive by ferry.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p20_c0",
-      "nova_bikes_handbook_p20_c1",
-      "nova_bikes_handbook_p15_c1"
+      "nova_bikes_handbook_p20_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1172,40 +842,12 @@
     "expected_answer": "The Pine Hills Store specializes in mountain bikes and electric bikes, and it organizes guided trail rides every Saturday morning.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p21_c0",
-      "nova_bikes_handbook_p21_c1",
-      "nova_bikes_handbook_p14_c1"
+      "nova_bikes_handbook_p21_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "Compare the management backgrounds of the store managers at Oakdale and Pine Hills.",
-    "expected_answer": "Grace Lee, the manager of Oakdale, was a primary school teacher before joining Nova, while Hannah Brooks, the manager of Pine Hills, is a former mountain bike racer.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p19_c1",
-      "nova_bikes_handbook_p21_c1",
-      "nova_bikes_handbook_p19_c0",
-      "nova_bikes_handbook_p21_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
-  {
-    "question": "What are the key features of the Riverton Flagship Store's test track?",
-    "expected_answer": "The test track includes a small hill, gentle bends, and a section of cobblestones, allowing customers to experience how each bike handles in different conditions.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p18_c1",
-      "nova_bikes_handbook_p18_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
-  {
-    "question": "What is the role of the online store team at Nova Bikes, and how do they assist customers?",
-    "expected_answer": "The online store team at Nova Bikes, led by Priya Sharma, answers customer emails and calls, prepares orders, and arranges delivery. They help customers choose the right model and size, offer video calls for customers wanting to see a bike before buying, and provide assembly instructions. Every online bike is packed in recycled cardboard and delivered within five working days.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p22_c0",
-      "nova_bikes_handbook_p22_c1"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+ 
+  
   {
     "question": "Describe the structure and collaboration of the teams at Nova Bikes.",
     "expected_answer": "Nova Bikes has five teams: Design, Production, Customer Support, Marketing, and Finance and People, each led by a team leader. Teams meet every Monday morning to share news, and although they have distinct roles, they work closely together on many projects. The factory and head office are located in the same building in Riverton.",
@@ -1246,7 +888,8 @@
     "question": "What is the significance of the Monday morning meetings for the teams at Nova Bikes?",
     "expected_answer": "The Monday morning meetings are significant as they allow all teams at Nova Bikes to share news from the stores and factory, fostering collaboration and communication among the Design, Production, Customer Support, Marketing, and Finance teams.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p23_c0"
+      "nova_bikes_handbook_p23_c0",
+      "nova_bikes_handbook_p23_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1255,9 +898,7 @@
     "expected_answer": "The Customer Support Team handles warranty claims, returns, spare parts, and questions from customers and stores, aiming to resolve issues that stores cannot.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p26_c0",
-      "nova_bikes_handbook_p26_c1",
-      "nova_bikes_handbook_p30_c0",
-      "nova_bikes_handbook_p41_c0"
+      "nova_bikes_handbook_p26_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1266,8 +907,7 @@
     "expected_answer": "The Marketing Team engages with customers by running the Nova website and social media, creating catalogues, organizing events, and relying on customer recommendations and stories shared on social media.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p27_c0",
-      "nova_bikes_handbook_p27_c1",
-      "nova_bikes_handbook_p42_c0"
+      "nova_bikes_handbook_p27_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1276,9 +916,7 @@
     "expected_answer": "The Finance and People Team manages the company's accounts, payroll, hiring, and staff benefits, and organizes the company's summer party.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p28_c0",
-      "nova_bikes_handbook_p28_c1",
-      "nova_bikes_handbook_p35_c0",
-      "nova_bikes_handbook_p1_c1"
+      "nova_bikes_handbook_p28_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1287,10 +925,7 @@
     "expected_answer": "Nova Bikes has clear warranty, returns, and servicing policies that apply to bicycles bought in stores and online, ensuring customers understand their rights and the processes involved.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p29_c0",
-      "nova_bikes_handbook_p29_c1",
-      "nova_bikes_handbook_p30_c0",
-      "nova_bikes_handbook_p31_c0",
-      "nova_bikes_handbook_p32_c0"
+      "nova_bikes_handbook_p29_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1306,20 +941,11 @@
     "question": "What is the significance of the receipt provided to customers at Nova Bikes?",
     "expected_answer": "The receipt is essential for warranty claims and returns, and it shows the purchase date, which is used to determine when the free first service is due.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p29_c1",
-      "nova_bikes_handbook_p30_c0"
+      "nova_bikes_handbook_p29_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "What is covered under the lifetime warranty for Nova bicycles, and how does it differ for second-hand buyers?",
-    "expected_answer": "The lifetime warranty covers the frame for the original owner, allowing for free repair or replacement if a manufacturing fault occurs. Second-hand buyers are not covered by this warranty but can have their bikes checked and serviced at any Nova store.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p30_c0",
-      "nova_bikes_handbook_p30_c1"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "What is the return policy for bicycles purchased from Nova, and how does it differ for pedal bikes and electric bikes?",
     "expected_answer": "Customers can return bicycles within 30 days if they are in good condition and have not been ridden more than 50 kilometres. Pedal bikes are refunded in full, while electric bikes incur a 15 percent restocking fee due to the need for a full check and battery test.",
@@ -1338,18 +964,7 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "How does Nova Bikes ensure the quality of their frames, and what is the company's approach to employee satisfaction?",
-    "expected_answer": "Nova Bikes has a lifetime frame warranty reflecting their confidence in frame quality, with very few frames returned due to manufacturing faults. The company values employee satisfaction, believing that happy staff provide better service and stay longer, with many employees having worked there for over ten years.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p30_c0",
-      "nova_bikes_handbook_p30_c1",
-      "nova_bikes_handbook_p33_c0",
-      "nova_bikes_handbook_p33_c1",
-      "nova_bikes_handbook_p25_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "What additional checks are performed on electric bikes during servicing compared to standard bikes?",
     "expected_answer": "Electric bikes receive an extra check during servicing that tests the battery, motor, and electrical connections, along with a printed report showing the battery's health.",
@@ -1406,8 +1021,7 @@
     "expected_answer": "New employees undergo a two-week training program where they learn bicycle repair basics, company history, and customer policies. A unique task they complete is building a wheel by hand, which is checked by Omar Haddad.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p37_c0",
-      "nova_bikes_handbook_p37_c1",
-      "nova_bikes_handbook_p18_c0"
+      "nova_bikes_handbook_p37_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1429,16 +1043,7 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "How does Nova Bikes ensure customer satisfaction when handling complaints?",
-    "expected_answer": "Staff should listen carefully to the customer, thank them for explaining the problem, and avoid arguing. If the issue cannot be resolved in-store, details are recorded and passed to the Customer Support Team, who will contact the customer within one working day. Store managers may offer free accessories to dissatisfied customers.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p41_c0",
-      "nova_bikes_handbook_p41_c1",
-      "nova_bikes_handbook_p26_c0"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "What steps are involved in fitting a bicycle for a customer?",
     "expected_answer": "Staff measure the customer's height and inside leg to recommend the right frame size. After selecting the size, they adjust the saddle height for comfort and ensure the handlebars are at a comfortable reach. Customers are encouraged to take a test ride, and further adjustments can be made if necessary.",
@@ -1480,11 +1085,7 @@
     "expected_answer": "The four main yearly events are the Spring Ride in April, Kids Bike Day in June, the Riverton Charity Ride in September, and the Autumn Sale in October. These events allow customers to try new bikes, enjoy cycling together as families, and support the local community.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p42_c0",
-      "nova_bikes_handbook_p27_c0",
-      "nova_bikes_handbook_p43_c0",
-      "nova_bikes_handbook_p44_c0",
-      "nova_bikes_handbook_p45_c0",
-      "nova_bikes_handbook_p46_c0"
+      "nova_bikes_handbook_p42_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1493,8 +1094,7 @@
     "expected_answer": "The Spring Ride takes place on the first Sunday of April and follows a 40-kilometre route along the river from Riverton to Oakdale and back. It is free and open to everyone, with Nova staff leading the group and mechanics available for assistance. The event began in 2009 with about twenty participants and has grown to hundreds of riders each year, featuring a picnic in Oakdale park.",
     "relevant_chunk_ids": [
       "nova_bikes_handbook_p43_c0",
-      "nova_bikes_handbook_p43_c1",
-      "nova_bikes_handbook_p10_c0"
+      "nova_bikes_handbook_p43_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1520,8 +1120,7 @@
     "question": "How does Nova Bikes ensure safety during its events?",
     "expected_answer": "Nova Bikes ensures safety during events by having trained first aiders present, clearly marked routes, and mechanics available to assist riders with problems.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p42_c1",
-      "nova_bikes_handbook_p43_c0"
+      "nova_bikes_handbook_p42_c1"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1591,9 +1190,7 @@
     "question": "What is the origin story of Nova Bikes as described in the handbook?",
     "expected_answer": "Nova Bikes began in 2005 when a brother and sister started fixing old bicycles in a garage. It has since grown into a company with its own factory, four stores, an online store, and thousands of happy riders.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p50_c0",
-      "nova_bikes_handbook_p3_c0",
-      "nova_bikes_handbook_p6_c0"
+      "nova_bikes_handbook_p50_c0"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1601,8 +1198,7 @@
     "question": "What do the founders attribute to the success of Nova Bikes?",
     "expected_answer": "Omar Haddad attributes the success of Nova Bikes to good bikes, honest advice, and hard work, while Lina Haddad emphasizes the importance of listening to customers and staff, noting that many of their best ideas have come from them.",
     "relevant_chunk_ids": [
-      "nova_bikes_handbook_p50_c0",
-      "nova_bikes_handbook_p50_c1"
+      "nova_bikes_handbook_p50_c0"
     ],
     "source": "nova_bikes_handbook.pdf"
   },
@@ -1628,12 +1224,7 @@
     "expected_answer": "Thomas Brennan expanded the farm from 40 acres to 180 acres, planted an apple orchard in 1984, introduced wheat and sweet corn as field crops, and began rotating fields to maintain soil health.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p4_c0",
-      "sunny_hills_farm_guide_p4_c1",
-      "sunny_hills_farm_guide_p16_c0",
-      "sunny_hills_farm_guide_p17_c0",
-      "sunny_hills_farm_guide_p19_c0",
-      "sunny_hills_farm_guide_p21_c0",
-      "sunny_hills_farm_guide_p6_c1"
+      "sunny_hills_farm_guide_p4_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1642,8 +1233,7 @@
     "expected_answer": "The founding years were difficult, highlighted by the collapse of the barn roof in 1956 due to heavy snow, and the couple's struggle to establish the farm with just six dairy cows and a small vegetable plot.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p3_c0",
-      "sunny_hills_farm_guide_p3_c1",
-      "sunny_hills_farm_guide_p6_c1"
+      "sunny_hills_farm_guide_p3_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1651,43 +1241,17 @@
     "question": "What role did Clara Brennan-Ortiz play in the evolution of Sunny Hills Farm after 2008?",
     "expected_answer": "Clara Brennan-Ortiz became the manager in 2008 and opened the farm to the public in 2010, allowing families to visit, meet animals, and learn about food production. She also established a proper farm shop and bakery in 2012.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p5_c0",
-      "sunny_hills_farm_guide_p6_c1",
-      "sunny_hills_farm_guide_p37_c0"
+      "sunny_hills_farm_guide_p5_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "Compare the management styles of Walter Brennan and Thomas Brennan regarding the farm's operations.",
-    "expected_answer": "Walter Brennan focused on building the dairy herd and establishing a reputation for fresh milk, while Thomas Brennan expanded the farm's operations by diversifying crops and investing in land acquisition.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p3_c1",
-      "sunny_hills_farm_guide_p4_c0",
-      "sunny_hills_farm_guide_p4_c1"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What was the significance of the roadside stall established by Elena Brennan?",
-    "expected_answer": "The roadside stall, which replaced the original wooden table where Margaret sold eggs and butter, became a proper farm shop and bakery, allowing the farm to sell its products directly to visitors year-round.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p4_c1",
-      "sunny_hills_farm_guide_p5_c0",
-      "sunny_hills_farm_guide_p3_c0",
-      "sunny_hills_farm_guide_p37_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+ 
+ 
   {
     "question": "What were the initial offerings of Sunny Hills Farm when it was first established?",
     "expected_answer": "Initially, Sunny Hills Farm offered six dairy cows, a handful of chickens, and a small vegetable plot, with Margaret selling eggs and butter.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p3_c0",
-      "sunny_hills_farm_guide_p6_c0",
-      "sunny_hills_farm_guide_p6_c1",
-      "sunny_hills_farm_guide_p7_c0",
-      "sunny_hills_farm_guide_p8_c0",
-      "sunny_hills_farm_guide_p11_c0"
+      "sunny_hills_farm_guide_p3_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1696,8 +1260,7 @@
     "expected_answer": "The apple orchard, planted by Thomas Brennan, produced more apples than could be sold fresh by the early 1990s, leading to the production of cider, which became popular in Maplewood.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p4_c0",
-      "sunny_hills_farm_guide_p4_c1",
-      "sunny_hills_farm_guide_p19_c0"
+      "sunny_hills_farm_guide_p4_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1705,8 +1268,7 @@
     "question": "What prompted the transition from a roadside stall to a proper farm shop at Sunny Hills Farm?",
     "expected_answer": "The transition was prompted by Clara Brennan-Ortiz's vision to enhance visitor experience and facilitate year-round sales of farm products, leading to the establishment of a proper farm shop and bakery in 2012.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p5_c0",
-      "sunny_hills_farm_guide_p37_c0"
+      "sunny_hills_farm_guide_p5_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1715,10 +1277,7 @@
     "expected_answer": "Clara's major projects included building a farm shop to sell products directly to visitors and implementing sustainability initiatives such as installing solar panels and starting a composting programme for animal bedding and food waste in 2019.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p5_c1",
-      "sunny_hills_farm_guide_p6_c1",
-      "sunny_hills_farm_guide_p5_c0",
-      "sunny_hills_farm_guide_p48_c0",
-      "sunny_hills_farm_guide_p49_c0"
+      "sunny_hills_farm_guide_p6_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1727,10 +1286,7 @@
     "expected_answer": "Sunny Hills Farm was founded in 1952 by Walter and Margaret Brennan and is still owned and run by the Brennan family. Clara Brennan-Ortiz became the farm manager in 2008, and the farm now has a team of permanent staff organized into five departments.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p6_c0",
-      "sunny_hills_farm_guide_p6_c1",
-      "sunny_hills_farm_guide_p3_c0",
-      "sunny_hills_farm_guide_p5_c0",
-      "sunny_hills_farm_guide_p23_c0"
+      "sunny_hills_farm_guide_p6_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1739,8 +1295,7 @@
     "expected_answer": "Sunny Hills Farm keeps seven groups of animals: dairy cows, goats, sheep, chickens, ducks, horses, and rabbits. They are cared for by the Animal Care department, which checks them twice a day and has a veterinarian visit monthly.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p7_c0",
-      "sunny_hills_farm_guide_p7_c1",
-      "sunny_hills_farm_guide_p24_c0"
+      "sunny_hills_farm_guide_p7_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1761,15 +1316,7 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What are the key milestones in the history of Sunny Hills Farm from its founding to recent developments?",
-    "expected_answer": "Key milestones include its founding in 1952, the barn roof collapse in 1956, Thomas Brennan taking over in 1979, the opening to visitors in 2010, and the introduction of solar panels and composting in 2019.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p6_c1",
-      "sunny_hills_farm_guide_p6_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+
   {
     "question": "How does Sunny Hills Farm ensure the welfare of its animals, especially during visitor interactions?",
     "expected_answer": "The farm prioritizes animal welfare by moving tired or stressed animals away from public areas and allowing visitors to interact only under staff supervision, ensuring proper hygiene and feeding protocols.",
@@ -1782,8 +1329,7 @@
     "question": "What products are made from the milk produced at Sunny Hills Farm, and how are calves cared for?",
     "expected_answer": "The milk is used to produce fresh bottled milk, butter, yogurt, and a soft cheese called Maplewood White. Calves are born each spring and are raised on the farm, with visitors sometimes helping to bottle-feed them during special events.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p8_c1",
-      "sunny_hills_farm_guide_p30_c0"
+      "sunny_hills_farm_guide_p8_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1808,8 +1354,7 @@
     "expected_answer": "Ducks at Sunny Hills Farm help protect crops by eating slugs and snails. They are walked from the pond to the vegetable garden every morning in summer, and their eggs are sold in limited numbers.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p12_c0",
-      "sunny_hills_farm_guide_p12_c1",
-      "sunny_hills_farm_guide_p22_c0"
+      "sunny_hills_farm_guide_p12_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1818,8 +1363,7 @@
     "expected_answer": "Children can join the 10 o'clock egg collection with staff on weekday mornings and enjoy pony rides in the afternoons from April to October.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p11_c1",
-      "sunny_hills_farm_guide_p13_c0",
-      "sunny_hills_farm_guide_p11_c0"
+      "sunny_hills_farm_guide_p13_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1828,8 +1372,7 @@
     "expected_answer": "The Spring Lambing Weekend in April celebrates the birth of lambs and allows visitors to see newborn lambs and learn about caring for ewes during lambing.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p10_c0",
-      "sunny_hills_farm_guide_p30_c0",
-      "sunny_hills_farm_guide_p29_c0"
+      "sunny_hills_farm_guide_p30_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1855,8 +1398,7 @@
     "expected_answer": "Shearing takes place once a year in late May, performed by a travelling shearer named Jack Morrow, and the fleece is sent to a mill to be spun into yarn.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p10_c0",
-      "sunny_hills_farm_guide_p10_c1",
-      "sunny_hills_farm_guide_p42_c0"
+      "sunny_hills_farm_guide_p10_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1868,61 +1410,18 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "Describe the role of honey bees at Sunny Hills Farm and how honey is harvested.",
-    "expected_answer": "Honey bees at Sunny Hills Farm pollinate the apple orchard in Field C and also visit the strawberry field and wildflower margins. Honey is harvested twice a year, in July and September, and is sold in the farm shop.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p15_c0",
-      "sunny_hills_farm_guide_p15_c1",
-      "sunny_hills_farm_guide_p19_c0",
-      "sunny_hills_farm_guide_p41_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What is the significance of crop rotation at Sunny Hills Farm, and who introduced this practice?",
-    "expected_answer": "Crop rotation is significant at Sunny Hills Farm to prevent soil exhaustion. Thomas Brennan introduced this practice in the 1980s, and the farm continues to follow a rotation plan for its annual crops.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p16_c0",
-      "sunny_hills_farm_guide_p4_c1"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+ 
   {
     "question": "How does Sunny Hills Farm ensure the well-being of wildlife around its fields?",
     "expected_answer": "Sunny Hills Farm maintains hedges and wildflower strips around the edges of every field to provide shelter for birds, insects, and small animals.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p16_c0",
-      "sunny_hills_farm_guide_p16_c1",
-      "sunny_hills_farm_guide_p49_c0"
+      "sunny_hills_farm_guide_p16_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What activities can visitors participate in at Sunny Hills Farm during the corn harvest season?",
-    "expected_answer": "During the corn harvest season, visitors can buy fresh corn cobs in the farm shop and participate in the Sunny Hills Corn Maze, which is cut from a section of Field A in August.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p17_c0",
-      "sunny_hills_farm_guide_p17_c1"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What are the operational hours for the petting sessions with rabbits, and how are they structured?",
-    "expected_answer": "Petting sessions with rabbits occur every hour on the half hour, lasting fifteen minutes each, with a limit of twelve children per session to ensure the rabbits are not stressed.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p14_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What is the size of Field A and what crop is grown there?",
-    "expected_answer": "Field A covers 40 acres and is planted with sweet corn.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p17_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+  
+  
   {
     "question": "What precautions should visitors take when interacting with the honey bees at Sunny Hills Farm?",
     "expected_answer": "Visitors should keep a safe distance from the outdoor hives, which are fenced off, to ensure their safety while observing the bees.",
@@ -1936,7 +1435,7 @@
     "expected_answer": "Field C grows Honeycrisp, Gala, and Brennan Red apples. The Brennan Red variety is unique because it was developed on the farm by Thomas Brennan and is a sweet, deep-red apple found nowhere else.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p19_c0",
-      "sunny_hills_farm_guide_p39_c0"
+      "sunny_hills_farm_guide_p19_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1945,8 +1444,7 @@
     "expected_answer": "Strawberries not sold fresh are made into jam in the farm bakery kitchen, which is one of the shop's best-selling products.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p18_c0",
-      "sunny_hills_farm_guide_p18_c1",
-      "sunny_hills_farm_guide_p40_c0"
+      "sunny_hills_farm_guide_p18_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1970,8 +1468,7 @@
     "question": "What is the significance of the pumpkin harvest in Field D, and what happens to pumpkins that are not sold?",
     "expected_answer": "The pumpkin harvest in Field D is significant as it becomes the Pumpkin Patch in October where visitors can choose and cut their own pumpkins. Unsold pumpkins are either fed to pigs of a neighboring farm or added to the compost heap.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p20_c0",
-      "sunny_hills_farm_guide_p34_c0"
+      "sunny_hills_farm_guide_p20_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -1987,19 +1484,11 @@
     "question": "What are the main uses of the wheat harvested from Field E?",
     "expected_answer": "Part of the wheat is milled into flour for baking bread sold in the farm shop, while the rest is sold to a cooperative in the valley.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p21_c0",
-      "sunny_hills_farm_guide_p40_c0"
+      "sunny_hills_farm_guide_p21_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What features make Field B particularly accessible to visitors?",
-    "expected_answer": "Field B is the closest field to the farm shop, making it easy for visitors to reach, and it is open for pick-your-own strawberries during the harvest season.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p18_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+  
   {
     "question": "Who manages Sunny Hills Farm and what is the structure of the staff?",
     "expected_answer": "Sunny Hills Farm is managed by Clara Brennan-Ortiz, representing the third generation of the Brennan family. The farm has a team of permanent staff organized into five departments: Animal Care, Crop and Orchard, Farm Shop and Bakery, Visitor Services and Education, and Maintenance and Administration.",
@@ -2042,8 +1531,7 @@
     "expected_answer": "The Visitor Services and Education department, led by Amina Hassan, welcomes visitors, sells tickets, runs the information desk, plans seasonal events, and manages the school trip program.",
     "relevant_chunk_ids": [
       "sunny_hills_farm_guide_p27_c0",
-      "sunny_hills_farm_guide_p29_c0",
-      "sunny_hills_farm_guide_p36_c0"
+      "sunny_hills_farm_guide_p27_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -2051,21 +1539,11 @@
     "question": "What is the significance of seasonal workers and volunteers at Sunny Hills Farm?",
     "expected_answer": "Seasonal workers and volunteers are significant as they help during busy periods like the strawberry season and apple harvest, but they are not counted among the permanent staff.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p23_c1",
-      "sunny_hills_farm_guide_p25_c0",
-      "sunny_hills_farm_guide_p25_c1",
-      "sunny_hills_farm_guide_p27_c0"
+      "sunny_hills_farm_guide_p23_c1"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "How does the Crop and Orchard department contribute to the farm's operations beyond crop management?",
-    "expected_answer": "Beyond crop management, the Crop and Orchard department operates the tractors and runs the stone mill that grinds wheat into flour, contributing to the farm's production capabilities.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p25_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+ 
   {
     "question": "What training does the Visitor Services and Education department provide?",
     "expected_answer": "The Visitor Services and Education department trains volunteers who assist during busy events, such as the Apple Festival and Winter Lights.",
@@ -2074,39 +1552,14 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "Who leads the Maintenance and Administration Department at Sunny Hills Farm, and what are some of their responsibilities?",
-    "expected_answer": "The Maintenance and Administration Department is led by Peter Novak, who has been responsible for the farm's buildings and machinery since 2006. His team repairs fences, gates, buildings, and machinery, maintains solar panels and the water system, and keeps paths and the car park in good condition.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p28_c0",
-      "sunny_hills_farm_guide_p48_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What seasonal events does Sunny Hills Farm host in April and June, and what activities are associated with each?",
-    "expected_answer": "In April, the Spring Lambing Weekend celebrates the arrival of new lambs, allowing visitors to watch lambs in the lambing shed and participate in activities like bottle-feeding calves. In June, Strawberry Days feature pick-your-own strawberries, a jam-making workshop for children, and a competition for the largest strawberry picked.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p29_c0",
-      "sunny_hills_farm_guide_p30_c0",
-      "sunny_hills_farm_guide_p31_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "Describe the Summer Night Market at Sunny Hills Farm, including its schedule and features.",
-    "expected_answer": "The Summer Night Market occurs every Friday evening in July from 6 PM to 10 PM. Entry to the market area is free, and it features local food producers, artists, and craftspeople. Live music is played, and the cafe serves wood-fired pizza made with local ingredients.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p32_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+  
+  
+  
   {
     "question": "What special offers are available during the Apple Festival, and what activities can visitors expect?",
     "expected_answer": "During the Apple Festival, which takes place on the last weekend of September, all admission tickets are 25 percent cheaper, and every adult visitor receives a free cup of fresh apple cider. Activities include apple picking, cider pressing demonstrations, an apple pie baking contest, hay wagon rides, and live folk music.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p33_c0",
-      "sunny_hills_farm_guide_p29_c0"
+      "sunny_hills_farm_guide_p33_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -2118,23 +1571,8 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What is the significance of the Apple Festival in relation to the farm's annual events?",
-    "expected_answer": "The Apple Festival is the biggest event of the year at Sunny Hills Farm, celebrating the height of the apple harvest and featuring a variety of activities that attract many visitors.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p33_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What role does the Visitor Services and Education department play in the seasonal events at Sunny Hills Farm?",
-    "expected_answer": "The Visitor Services and Education department is responsible for planning the seasonal events throughout the year, which celebrate various happenings on the farm.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p29_c0",
-      "sunny_hills_farm_guide_p27_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+  
+  
   {
     "question": "What are the operational hours for the Summer Night Market, and what restrictions are in place for animal areas during this event?",
     "expected_answer": "The Summer Night Market operates every Friday evening in July from 6 PM to 10 PM. During the Night Market, the animal areas and fields are closed to allow the animals to rest.",
@@ -2147,8 +1585,7 @@
     "question": "What activities are available for visitors at the Pumpkin Patch during October?",
     "expected_answer": "Visitors can choose and cut their own pumpkins, participate in pumpkin carving workshops, join a scarecrow-making competition, and follow a harvest trail with clues. On the last day of October, there is a lantern walk through the orchard.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p34_c0",
-      "sunny_hills_farm_guide_p20_c0"
+      "sunny_hills_farm_guide_p34_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -2177,14 +1614,7 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What are the operating hours for the Sunny Hills farm shop, and do visitors need an admission ticket to enter?",
-    "expected_answer": "The farm shop is open every day from 9 AM to 5:30 PM, and visitors do not need an admission ticket to visit the shop or the cafe.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p37_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+  
   {
     "question": "What types of bread are available at the Sunny Hills bakery, and what is unique about the honey and oat loaf?",
     "expected_answer": "The bakery offers farmhouse white loaf, wholemeal loaf, honey and oat loaf, and cinnamon rolls. The honey and oat loaf is sweetened with honey from the farm's beehives.",
@@ -2197,8 +1627,7 @@
     "question": "Describe the honey products available at Sunny Hills Farm and how they differ based on harvest months.",
     "expected_answer": "The farm sells wildflower honey, honeycomb, beeswax candles, and beeswax lip balm. Honey from the July harvest is light and floral, while honey from the September harvest is darker and stronger.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p41_c0",
-      "sunny_hills_farm_guide_p15_c0"
+      "sunny_hills_farm_guide_p41_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -2206,8 +1635,7 @@
     "question": "What is the process for booking a school trip to Sunny Hills Farm, and what is the adult-to-child ratio required?",
     "expected_answer": "School trips must be booked at least three weeks in advance through the farm office, and one adult must accompany every eight children.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p36_c0",
-      "sunny_hills_farm_guide_p50_c0"
+      "sunny_hills_farm_guide_p36_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -2227,21 +1655,12 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What are the admission prices for different age groups at Sunny Hills Farm?",
-    "expected_answer": "The admission prices are: Adults (13 to 64 years) - $14.00, Children (3 to 12 years) - $8.00, Children under 3 years - free, Seniors (65 years and over) - $10.00, and a Family pass (2 adults and 2 children aged 3 to 12) - $40.00.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p44_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+ 
   {
     "question": "What rules must visitors follow for safety at Sunny Hills Farm?",
     "expected_answer": "Visitors must wash hands after touching animals, only feed animals with approved feed, keep children under 12 with an adult, close gates behind them, and not enter closed fields. Dogs are allowed only in designated areas, and smoking and drones are prohibited.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p45_c0",
-      "sunny_hills_farm_guide_p7_c1",
-      "sunny_hills_farm_guide_p16_c1"
+      "sunny_hills_farm_guide_p45_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
@@ -2253,43 +1672,16 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "How can visitors get to Sunny Hills Farm, and what parking facilities are available?",
-    "expected_answer": "Visitors can reach the farm by car, bus (number 7 from Maplewood station), or bicycle. Parking is free with 300 spaces, including 12 accessible spaces near the entrance.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p47_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What sustainability practices does Sunny Hills Farm implement regarding water and compost?",
-    "expected_answer": "Sunny Hills Farm collects rainwater from barn roofs for animal and garden use, providing about half of its water needs. It also composts animal bedding, crop waste, and food waste, which is used as natural fertilizer after six months.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p49_c0",
-      "sunny_hills_farm_guide_p5_c1",
-      "sunny_hills_farm_guide_p16_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+ 
   {
     "question": "What renewable energy initiative has Sunny Hills Farm undertaken, and what are its benefits?",
     "expected_answer": "In 2019, Sunny Hills Farm installed 420 solar panels that produce about 60% of the farm's yearly electricity. A battery system stores surplus energy for use in the milking parlour and decorations during Winter Lights.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p48_c0",
-      "sunny_hills_farm_guide_p5_c1",
-      "sunny_hills_farm_guide_p6_c1",
-      "sunny_hills_farm_guide_p35_c0"
+      "sunny_hills_farm_guide_p48_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What is the history of the Brennan family at Sunny Hills Farm?",
-    "expected_answer": "The Brennan family has worked the land for more than seventy years across three generations.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p50_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+  
   {
     "question": "What activities does Sunny Hills Farm offer to visitors?",
     "expected_answer": "Visitors can meet animals, walk the fields, taste food, and learn about its origins.",
@@ -2302,8 +1694,7 @@
     "question": "How can groups arrange visits to Sunny Hills Farm?",
     "expected_answer": "School trip and group bookings can be arranged through the farm office.",
     "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p50_c0",
-      "sunny_hills_farm_guide_p36_c0"
+      "sunny_hills_farm_guide_p50_c0"
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },

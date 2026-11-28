@@ -1,13 +1,13 @@
 
 import os
 import time
+
 from dotenv import load_dotenv
-from openai import OpenAI
+from langchain_openrouter import ChatOpenRouter
 
 load_dotenv()
 
-# Model names live here so you can swap them without touching other files.
-# Check openrouter.ai/models for current names and prices.
+# Model names
 ROUTER_MODEL = "openai/gpt-4o-mini"
 GENERATOR_MODEL = "openai/gpt-4o-mini"
 JUDGE_MODEL = "openai/gpt-4o-mini"
@@ -16,7 +16,8 @@ JUDGE_MODEL = "openai/gpt-4o-mini"
 INPUT_PRICE_PER_MILLION = 0.15
 OUTPUT_PRICE_PER_MILLION = 0.60
 
-_client = None
+# Cache model instances
+_models = {}
 
 
 # ==============================
@@ -59,26 +60,56 @@ def get_usage_totals():
 
 
 # ==============================
-# OpenRouter Client
+# LangChain OpenRouter Model
 # ==============================
 
-def _get_client():
-    global _client
+def _get_chat_model(
+    model,
+    temperature,
+    max_tokens,
+    json_mode
+):
+    """
+    Create or return a cached LangChain ChatOpenRouter model.
+    """
 
-    if _client is None:
-        api_key = os.getenv("OPENROUTER_API_KEY")
+    api_key = os.getenv("OPENROUTER_API_KEY")
 
-        if not api_key:
-            raise RuntimeError(
-                "OPENROUTER_API_KEY is missing. Add it to your .env file."
-            )
-
-        _client = OpenAI(
-            base_url="https://openrouter.ai/api/v1",
-            api_key=api_key,
+    if not api_key:
+        raise RuntimeError(
+            "OPENROUTER_API_KEY is missing. "
+            "Add it to your .env file."
         )
 
-    return _client
+    cache_key = (
+        model,
+        temperature,
+        max_tokens,
+        json_mode
+    )
+
+    if cache_key not in _models:
+
+        model_kwargs = {}
+
+        if json_mode:
+            model_kwargs["response_format"] = {
+                "type": "json_object"
+            }
+
+        _models[cache_key] = ChatOpenRouter(
+            model=model,
+            api_key=api_key,
+            temperature=temperature,
+            max_tokens=max_tokens,
+
+            # We keep retry handling in ask_llm()
+            max_retries=0,
+
+            model_kwargs=model_kwargs
+        )
+
+    return _models[cache_key]
 
 
 # ==============================
@@ -118,6 +149,70 @@ def calculate_token_cost(prompt_tokens, completion_tokens):
 
 
 # ==============================
+# Response Helpers
+# ==============================
+
+def _extract_response_text(content):
+    """Convert LangChain message content into plain text."""
+
+    if isinstance(content, str):
+        return content
+
+    if isinstance(content, list):
+        parts = []
+
+        for block in content:
+            if isinstance(block, dict):
+                if block.get("type") == "text":
+                    parts.append(block.get("text", ""))
+
+        return "\n".join(parts)
+
+    return str(content or "")
+
+
+def _extract_usage(response):
+    """
+    Extract token usage from a LangChain AIMessage.
+
+    Supports LangChain usage_metadata and provider token_usage metadata.
+    """
+
+    usage = getattr(response, "usage_metadata", None) or {}
+
+    prompt_tokens = usage.get("input_tokens")
+    completion_tokens = usage.get("output_tokens")
+    total_tokens = usage.get("total_tokens")
+
+    # Fallback to provider response metadata if needed
+    if not usage:
+        response_metadata = getattr(
+            response,
+            "response_metadata",
+            {}
+        ) or {}
+
+        usage = response_metadata.get("token_usage", {}) or {}
+
+        prompt_tokens = usage.get("prompt_tokens")
+        completion_tokens = usage.get("completion_tokens")
+        total_tokens = usage.get("total_tokens")
+
+    if (
+        total_tokens is None
+        and prompt_tokens is not None
+        and completion_tokens is not None
+    ):
+        total_tokens = prompt_tokens + completion_tokens
+
+    return (
+        prompt_tokens,
+        completion_tokens,
+        total_tokens
+    )
+
+
+# ==============================
 # LLM Request
 # ==============================
 
@@ -135,7 +230,7 @@ def ask_llm(
     return_meta=False
 ):
     """
-    Sends a prompt to OpenRouter and returns the answer text.
+    Sends a prompt to OpenRouter through LangChain.
 
     If return_meta=True:
         Returns (text, meta).
@@ -146,78 +241,50 @@ def ask_llm(
 
     global _usage_totals
 
+    if retries < 1:
+        raise ValueError("retries must be at least 1.")
+
+    # Get LangChain model
+    chat_model = _get_chat_model(
+        model=model,
+        temperature=temperature,
+        max_tokens=max_tokens,
+        json_mode=json_mode
+    )
+
+    # Prepare messages
     messages = []
 
     if system:
-        messages.append({
-            "role": "system",
-            "content": system
-        })
+        messages.append(("system", system))
 
-    messages.append({
-        "role": "user",
-        "content": prompt
-    })
-
-    kwargs = dict(
-        model=model,
-        messages=messages,
-        temperature=temperature,
-        max_tokens=max_tokens,
-    )
-
-    if json_mode:
-        kwargs["response_format"] = {
-            "type": "json_object"
-        }
+    messages.append(("human", prompt))
 
     last_error = None
 
     for attempt in range(retries):
+
         try:
             start = time.time()
 
-            resp = _get_client().chat.completions.create(**kwargs)
+            # LangChain model invocation
+            response = chat_model.invoke(messages)
 
             latency = time.time() - start
 
-            text = resp.choices[0].message.content or ""
-
-            # ==============================
-            # Extract Token Usage
-            # ==============================
-
-            usage = resp.usage
-
-            prompt_tokens = getattr(
-                usage,
-                "prompt_tokens",
-                None
+            # Extract generated text
+            text = _extract_response_text(
+                response.content
             )
 
-            completion_tokens = getattr(
-                usage,
-                "completion_tokens",
-                None
-            )
+            # Extract token usage
+            (
+                prompt_tokens,
+                completion_tokens,
+                total_tokens
+            ) = _extract_usage(response)
 
-            total_tokens = getattr(
-                usage,
-                "total_tokens",
-                None
-            )
-
-            if (
-                total_tokens is None
-                and prompt_tokens is not None
-                and completion_tokens is not None
-            ):
-                total_tokens = prompt_tokens + completion_tokens
-
-            # ==============================
-            # Update Global Usage Totals
-            # ==============================
-
+            # Update global usage totals
             _usage_totals["calls"] += 1
 
             if prompt_tokens is not None:
@@ -229,24 +296,16 @@ def ask_llm(
             if total_tokens is not None:
                 _usage_totals["total_tokens"] += total_tokens
 
-            # ==============================
-            # Calculate Cost
-            # ==============================
-
+            # Calculate request cost
             costs = calculate_token_cost(
                 prompt_tokens,
                 completion_tokens
             )
 
-            # Return text only when metadata is not requested.
-            # Usage has already been recorded above.
             if not return_meta:
                 return text
 
-            # ==============================
-            # Metadata
-            # ==============================
-
+            # Request metadata
             meta = {
                 "model": model,
                 "latency": round(latency, 3),
@@ -259,6 +318,7 @@ def ask_llm(
             return text, meta
 
         except Exception as e:
+
             last_error = e
 
             if attempt < retries - 1:
@@ -276,6 +336,7 @@ def ask_llm(
 if __name__ == "__main__":
 
     while True:
+
         question = input(
             "Enter your question (or 'q' to quit): "
         ).strip()
@@ -302,13 +363,24 @@ if __name__ == "__main__":
         print("Total Tokens:", meta["total_tokens"])
 
         print("\n--- REQUEST COST ---")
-        print("Input Cost: ${:.10f}".format(meta["input_cost_usd"]))
-        print("Output Cost: ${:.10f}".format(meta["output_cost_usd"]))
-        print("Total Cost: ${:.10f}".format(meta["total_cost_usd"]))
+
+        for key in (
+            "input_cost_usd",
+            "output_cost_usd",
+            "total_cost_usd"
+        ):
+            value = meta[key]
+
+            if value is None:
+                print(f"{key}: Not available")
+            else:
+                print(f"{key}: ${value:.10f}")
 
         totals = get_usage_totals()
 
         print("\n--- TOTAL USAGE ---")
         print("LLM Calls:", totals["calls"])
         print("Total Tokens:", totals["total_tokens"])
-        print("Total Cost: ${:.10f}".format(totals["total_cost_usd"]))
+        print("Total Cost: ${:.10f}".format(
+            totals["total_cost_usd"]
+        ))

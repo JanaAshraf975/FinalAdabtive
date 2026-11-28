@@ -1,105 +1,187 @@
+
 import json
+from pathlib import Path
 
 from rag import answer, build_prompt, SYSTEM
 from llm import ask_llm, GENERATOR_MODEL, JUDGE_MODEL
 
 
-DATASET_PATH = "../evaluation/evaluation_dataset.json"
+# =========================
+# CONFIG
+# =========================
+
+DATASET_PATH = "../evaluation/eval2_dataset.json"
+OUTPUT_PATH = "../evaluation/summary_comparison_results.json"
+
+K = 5
+GENERATOR_MAX_TOKENS = 800
+JUDGE_MAX_TOKENS = 500
+
+METRICS = [
+    "factual_correctness",
+    "faithfulness",
+    "answer_relevance",
+    "citation_compliance",
+]
 
 
-# ==========================================
-# 1. Get Ground Truth from Dataset
-# ==========================================
+# =========================
+# HELPERS
+# =========================
 
 def get_ground_truth(item):
-
+    """Support different ground-truth field names."""
     possible_keys = [
         "expected_answer",
         "ground_truth",
-        "answer"
+        "answer",
     ]
 
     for key in possible_keys:
-        if item.get(key):
-            return item[key]
+        value = item.get(key)
+        if value:
+            return value
 
     raise KeyError(
-        "No Ground Truth field found. "
-        "Expected one of: expected_answer, ground_truth, answer"
+        f"No ground-truth field found. "
+        f"Expected one of: {possible_keys}"
     )
 
 
-# ==========================================
-# 2. LLM-as-a-Judge Evaluation
-# ==========================================
+def extract_texts(items):
+    """
+    Convert a list of strings or dictionaries into a list of texts.
+    """
+    texts = []
 
-def judge_answer(question, chunks, summaries, response, ground_truth):
+    for item in items or []:
+        if isinstance(item, dict):
+            text = item.get("text", "")
+        else:
+            text = str(item)
+
+        if text and text.strip():
+            texts.append(text.strip())
+
+    return texts
+
+
+def parse_json_response(result):
+    """Parse JSON returned by the judge LLM."""
+    if isinstance(result, dict):
+        return result
+
+    result = str(result).strip()
+
+    # Remove Markdown code fences if present.
+    if result.startswith("```"):
+        lines = result.splitlines()
+
+        if lines and lines[0].startswith("```"):
+            lines = lines[1:]
+
+        if lines and lines[-1].startswith("```"):
+            lines = lines[:-1]
+
+        result = "\n".join(lines).strip()
+
+    return json.loads(result)
+
+
+# =========================
+# LLM JUDGE
+# =========================
+
+def judge_answer(
+    question,
+    chunks,
+    summaries,
+    response,
+    ground_truth,
+):
+    """
+    Evaluate one generated answer.
+
+    Scores:
+        1 = Very poor
+        2 = Poor
+        3 = متوسط
+        4 = Good
+        5 = Excellent
+    """
 
     chunk_context = "\n\n".join(
-        f"[{i}]\n{c['text'] if isinstance(c, dict) else c}"
-        for i, c in enumerate(chunks, start=1)
+        f"[Chunk {i}]\n{text}"
+        for i, text in enumerate(chunks, start=1)
     )
 
     summary_context = "\n\n".join(
-        f"[S{i}] PDF Summary:\n"
-        f"{s['text'] if isinstance(s, dict) else s}"
-        for i, s in enumerate(summaries, start=1)
+        f"[Summary {i}]\n{text}"
+        for i, text in enumerate(summaries, start=1)
     )
 
-    prompt = f"""
-You are an expert evaluator for a Retrieval-Augmented Generation system.
+    if not summary_context:
+        summary_context = "No PDF summaries were provided."
 
-Question:
+    prompt = f"""
+You are an impartial evaluator for a Retrieval-Augmented Generation system.
+
+Evaluate the generated answer using the question, ground-truth answer,
+original retrieved chunks, and PDF summaries when available.
+
+QUESTION:
 {question}
 
-Ground Truth Answer:
+GROUND-TRUTH ANSWER:
 {ground_truth}
 
-Original Retrieved Chunks:
+ORIGINAL RETRIEVED CHUNKS:
 {chunk_context}
 
-PDF Summaries:
-{summary_context if summary_context else "No summaries provided."}
+PDF SUMMARIES:
+{summary_context}
 
-Generator Answer:
+GENERATED ANSWER:
 {response}
 
-Evaluate the Generator Answer using the following criteria:
+Evaluate the answer using these four metrics:
 
 1. factual_correctness:
-Compare the answer with the Ground Truth.
-Set true if the answer contains the correct facts.
-Accept different wording if the meaning is correct.
-Set false if the answer gives incorrect information or misses a critical fact.
+How factually correct is the answer compared with the ground-truth answer?
 
 2. faithfulness:
-Check whether the answer is supported by the provided Original Retrieved Chunks
-or PDF Summaries.
-Set false if it contains unsupported or invented information.
+Does the answer stay faithful to the provided retrieved context?
+Penalize unsupported claims or hallucinations.
 
 3. answer_relevance:
-Check whether the answer directly answers the question.
-Set false if the answer is irrelevant or refuses to answer despite sufficient
-information being available in the context.
+Does the answer directly and completely address the question?
 
 4. citation_compliance:
-Check whether citations are present where needed, refer to available sources,
-and support the claims.
-Do not mark true just because citation numbers exist.
+Does the answer correctly support its claims using the provided context
+and citations, if citations are expected by the system?
 
-Important:
-- Do not require exact wording from the Ground Truth.
-- Do not accept unsupported claims.
-- A refusal is incorrect if the provided context contains the answer.
-- Evaluate only the answer provided, not what the model might have intended.
+Give each metric an integer score from 1 to 5:
 
-Return JSON only:
+1 = Very poor
+2 = Poor
+3 = متوسط
+4 = Good
+5 = Excellent
+
+IMPORTANT:
+- Be objective and consistent.
+- Do not reward an answer just because it is longer.
+- Do not assume information that is not in the provided context.
+- Evaluate the answer itself, not the quality of the retrieval process.
+- Return ONLY valid JSON.
+- Every score must be an integer between 1 and 5.
+
+Required JSON format:
 {{
-    "factual_correctness": true,
-    "faithfulness": true,
-    "answer_relevance": true,
-    "citation_compliance": true,
-    "reason": "Short explanation"
+    "factual_correctness": 1,
+    "faithfulness": 1,
+    "answer_relevance": 1,
+    "citation_compliance": 1
 }}
 """
 
@@ -108,182 +190,329 @@ Return JSON only:
         model=JUDGE_MODEL,
         temperature=0,
         json_mode=True,
-        max_tokens=500
+        max_tokens=JUDGE_MAX_TOKENS,
     )
 
-    return json.loads(result)
+    scores = parse_json_response(result)
+
+    # Validate judge output.
+    validated_scores = {}
+
+    for metric in METRICS:
+        value = scores.get(metric)
+
+        if isinstance(value, bool):
+            raise ValueError(
+                f"Invalid boolean score for {metric}: {value}"
+            )
+
+        value = int(value)
+
+        if value < 1 or value > 5:
+            raise ValueError(
+                f"Score for {metric} must be between 1 and 5. "
+                f"Received: {value}"
+            )
+
+        validated_scores[metric] = value
+
+    return validated_scores
 
 
-# ==========================================
-# 3. Load Evaluation Dataset
-# ==========================================
+# =========================
+# GENERATE ANSWERS
+# =========================
 
-with open(DATASET_PATH, "r", encoding="utf-8") as f:
-    dataset = json.load(f)
+def generate_answer(question, chunks, summaries):
+    """
+    Generate an answer using the same model and settings
+    for both baseline and summary-augmented versions.
+    """
+
+    prompt = build_prompt(
+        question,
+        chunks,
+        summaries=summaries,
+    )
+
+    response = ask_llm(
+        prompt,
+        model=GENERATOR_MODEL,
+        system=SYSTEM,
+        temperature=0,
+        max_tokens=GENERATOR_MAX_TOKENS,
+    )
+
+    return response
 
 
-baseline_scores = []
-summary_scores = []
+# =========================
+# EVALUATION
+# =========================
 
-successful_questions = 0
-failed_questions = 0
+def run_evaluation():
 
+    dataset_path = Path(DATASET_PATH)
 
-# ==========================================
-# 4. Run Summary Comparison
-# ==========================================
+    with dataset_path.open("r", encoding="utf-8") as file:
+        dataset = json.load(file)
 
-for index, item in enumerate(dataset, start=1):
+    baseline_scores = []
+    summary_scores = []
 
-    question = item["question"]
-    ground_truth = get_ground_truth(item)
+    successful_questions = 0
+    skipped_questions = 0
+    failed_questions = 0
 
-    print("\n" + "=" * 60)
-    print(f"Question {index}: {question}")
+    question_results = []
 
-    print("\nGround Truth:")
-    print(ground_truth)
+    total = len(dataset)
 
-    try:
+    print(f"Total questions: {total}")
+    print("=" * 70)
 
-        # Run Adaptive RAG once to get final chunks and summaries
-        result = answer(
-            question,
-            k=5,
-            history=[],
-            conversation_summary=""
+    for index, item in enumerate(dataset, start=1):
+
+        question = item["question"]
+        ground_truth = get_ground_truth(item)
+
+        print(f"\nQuestion {index}/{total}")
+        print(f"Question: {question}")
+
+        try:
+            # ---------------------------------
+            # 1. Retrieve chunks and summaries
+            # ---------------------------------
+
+            retrieval_result = answer(
+                question,
+                k=K,
+                history=[],
+                conversation_summary="",
+            )
+
+            route = retrieval_result.get("route")
+
+            # This experiment is intended for normal search questions.
+            if route != "search":
+                print(f"Skipped: unexpected route = {route}")
+                skipped_questions += 1
+                continue
+
+            chunks = extract_texts(
+                retrieval_result.get("contexts", [])
+            )
+
+            summaries = extract_texts(
+                retrieval_result.get("summaries", [])
+            )
+
+            if not chunks:
+                print("Skipped: no retrieved chunks.")
+                skipped_questions += 1
+                continue
+
+            if not summaries:
+                print("Skipped: no PDF summaries retrieved.")
+                skipped_questions += 1
+                continue
+
+            print(f"Retrieved chunks: {len(chunks)}")
+            print(f"Retrieved summaries: {len(summaries)}")
+
+            # ---------------------------------
+            # 2. Generate baseline answer
+            # ---------------------------------
+
+            baseline_response = generate_answer(
+                question=question,
+                chunks=chunks,
+                summaries=[],
+            )
+
+            # ---------------------------------
+            # 3. Generate summary-augmented answer
+            # ---------------------------------
+
+            summary_response = generate_answer(
+                question=question,
+                chunks=chunks,
+                summaries=summaries,
+            )
+
+            # ---------------------------------
+            # 4. Judge baseline answer
+            # ---------------------------------
+
+            baseline_eval = judge_answer(
+                question=question,
+                chunks=chunks,
+                summaries=[],
+                response=baseline_response,
+                ground_truth=ground_truth,
+            )
+
+            # ---------------------------------
+            # 5. Judge summary-augmented answer
+            # ---------------------------------
+
+            summary_eval = judge_answer(
+                question=question,
+                chunks=chunks,
+                summaries=summaries,
+                response=summary_response,
+                ground_truth=ground_truth,
+            )
+
+            # ---------------------------------
+            # 6. Save scores
+            # ---------------------------------
+
+            baseline_scores.append(baseline_eval)
+            summary_scores.append(summary_eval)
+
+            successful_questions += 1
+
+            question_result = {
+                "question": question,
+                "ground_truth": ground_truth,
+                "route": route,
+                "retrieved_chunks_count": len(chunks),
+                "retrieved_summaries_count": len(summaries),
+
+                "baseline": {
+                    "response": baseline_response,
+                    "scores": baseline_eval,
+                },
+
+                "summary_augmented": {
+                    "response": summary_response,
+                    "scores": summary_eval,
+                },
+            }
+
+            question_results.append(question_result)
+
+            print("\nBaseline scores:")
+            print(json.dumps(baseline_eval, indent=4))
+
+            print("\nSummary-augmented scores:")
+            print(json.dumps(summary_eval, indent=4))
+
+        except Exception as error:
+            print(f"Error evaluating question {index}: {error}")
+            failed_questions += 1
+            continue
+
+    # =========================
+    # FINAL RESULTS
+    # =========================
+
+    def calculate_average(scores, metric):
+        if not scores:
+            return None
+
+        return round(
+            sum(item[metric] for item in scores) / len(scores),
+            3,
         )
 
-        chunks = result["contexts"]
-        summaries = result["summaries"]
+    baseline_averages = {
+        metric: calculate_average(baseline_scores, metric)
+        for metric in METRICS
+    }
 
-        print("\nChunks used:", len(chunks))
-        print("Summaries used:", len(summaries))
+    summary_averages = {
+        metric: calculate_average(summary_scores, metric)
+        for metric in METRICS
+    }
 
-        # ----------------------------------
-        # Experiment A: Baseline
-        # Chunks only
-        # ----------------------------------
+    improvements = {}
 
-        baseline_response = ask_llm(
-            build_prompt(question, chunks, summaries=[]),
-            model=GENERATOR_MODEL,
-            system=SYSTEM,
-            temperature=0,
-            max_tokens=800
+    for metric in METRICS:
+        baseline_value = baseline_averages[metric]
+        summary_value = summary_averages[metric]
+
+        if baseline_value is None or summary_value is None:
+            improvements[metric] = None
+        else:
+            improvements[metric] = round(
+                summary_value - baseline_value,
+                3,
+            )
+
+    report = {
+        "configuration": {
+            "dataset": DATASET_PATH,
+            "k": K,
+            "generator_model": GENERATOR_MODEL,
+            "judge_model": JUDGE_MODEL,
+            "score_range": "1-5",
+        },
+
+        "statistics": {
+            "total_questions": total,
+            "successful_questions": successful_questions,
+            "skipped_questions": skipped_questions,
+            "failed_questions": failed_questions,
+        },
+
+        "baseline_averages": baseline_averages,
+
+        "summary_augmented_averages": summary_averages,
+
+        "improvements": improvements,
+
+        "question_results": question_results,
+    }
+
+    # Save the report.
+    output_path = Path(OUTPUT_PATH)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    with output_path.open("w", encoding="utf-8") as file:
+        json.dump(
+            report,
+            file,
+            indent=4,
+            ensure_ascii=False,
         )
 
-        # ----------------------------------
-        # Experiment B: New System
-        # Chunks + Summary
-        # ----------------------------------
+    # Print final comparison.
+    print("\n" + "=" * 70)
+    print("FINAL EVALUATION RESULTS")
+    print("=" * 70)
 
-        summary_response = result["answer"]
+    print(f"Total questions: {total}")
+    print(f"Successful: {successful_questions}")
+    print(f"Skipped: {skipped_questions}")
+    print(f"Failed: {failed_questions}")
 
-        # ----------------------------------
-        # Evaluate Baseline
-        # ----------------------------------
+    print("\nMetric comparison:")
+    print(
+        f"{'Metric':<25}"
+        f"{'Baseline':<15}"
+        f"{'With Summary':<17}"
+        f"{'Difference':<12}"
+    )
 
-        baseline_eval = judge_answer(
-            question,
-            chunks,
-            [],
-            baseline_response,
-            ground_truth
+    print("-" * 70)
+
+    for metric in METRICS:
+        baseline_value = baseline_averages[metric]
+        summary_value = summary_averages[metric]
+        improvement = improvements[metric]
+
+        print(
+            f"{metric:<25}"
+            f"{str(baseline_value):<15}"
+            f"{str(summary_value):<17}"
+            f"{str(improvement):<12}"
         )
 
-        # ----------------------------------
-        # Evaluate New System
-        # ----------------------------------
-
-        summary_eval = judge_answer(
-            question,
-            chunks,
-            summaries,
-            summary_response,
-            ground_truth
-        )
-
-        # ----------------------------------
-        # Print Results
-        # ----------------------------------
-
-        print("\n--- BASELINE: CHUNKS ONLY ---")
-        print(baseline_response)
-        print(baseline_eval)
-
-        print("\n--- NEW SYSTEM: CHUNKS + SUMMARY ---")
-        print(summary_response)
-        print(summary_eval)
-
-        baseline_scores.append(baseline_eval)
-        summary_scores.append(summary_eval)
-
-        successful_questions += 1
-
-    except Exception as e:
-
-        print("\nQuestion failed:", question)
-        print("Error:", str(e))
-
-        failed_questions += 1
-
-        continue
+    print("\nReport saved to:")
+    print(output_path.resolve())
 
 
-# ==========================================
-# 5. Calculate Final Scores
-# ==========================================
-
-def calculate_scores(results):
-
-    metrics = [
-        "factual_correctness",
-        "faithfulness",
-        "answer_relevance",
-        "citation_compliance"
-    ]
-
-    scores = {}
-
-    for metric in metrics:
-
-        scores[metric] = (
-            sum(
-                1 for result in results
-                if result.get(metric) is True
-            ) / len(results)
-            if results else 0
-        )
-
-    return scores
-
-
-baseline_final = calculate_scores(baseline_scores)
-summary_final = calculate_scores(summary_scores)
-
-
-# ==========================================
-# 6. Final Comparison
-# ==========================================
-
-print("\n" + "=" * 60)
-print("========== FINAL COMPARISON ==========")
-
-print("\nSuccessful questions:", successful_questions)
-print("Failed questions:", failed_questions)
-
-print("\nEvaluated answers:", len(baseline_scores))
-
-for metric in baseline_final:
-
-    print(f"\n{metric}:")
-
-    print(f"Baseline:     {baseline_final[metric]:.3f}")
-    print(f"With Summary: {summary_final[metric]:.3f}")
-
-    difference = summary_final[metric] - baseline_final[metric]
-
-    print(f"Difference:   {difference:+.3f}")
-
-print("\n======================================")
+if __name__ == "__main__":
+    run_evaluation()

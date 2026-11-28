@@ -5,7 +5,7 @@ from statistics import mean
 from vectoredb import search
 
 
-DATASET_FILE = "../evaluation/eval2_dataset.json"
+DATASET_FILE = "../evaluation/eng_evaluation.json"
 
 K_VALUES = [3]
 THRESHOLD = 0.6

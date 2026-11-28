@@ -9,3 +9,14 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+modules/logs/
+
+# ChromaDB
+modules/chroma_db/

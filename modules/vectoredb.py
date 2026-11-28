@@ -1,8 +1,13 @@
-
-import chromadb
 import hashlib
+import chromadb
 
-from embedding import embed_documents, embed_question
+from langchain_chroma import Chroma
+from langchain_core.embeddings import Embeddings
+
+from embedding import (
+    embed_documents as qwen_embed_documents,
+    embed_question as qwen_embed_question
+)
 
 
 DB_PATH = "./chroma_db"
@@ -11,6 +16,26 @@ COLLECTION = "docs"
 SUMMARY_COLLECTION = "pdf_summaries"
 
 CANDIDATE_MULTIPLIER = 10
+
+
+# ==============================
+# Qwen Embeddings Adapter
+# ==============================
+
+class QwenEmbeddings(Embeddings):
+    """
+    Connect our existing Qwen embedding functions
+    to LangChain Vector Store.
+    """
+
+    def embed_documents(self, texts):
+        return qwen_embed_documents(texts)
+
+    def embed_query(self, text):
+        return qwen_embed_question(text)
+
+
+_embeddings = QwenEmbeddings()
 
 _client = None
 
@@ -24,29 +49,59 @@ def _get_client():
     return _client
 
 
+# ==============================
+# Vector Stores
+# ==============================
+
 def get_collection(collection_name=COLLECTION, reset=False):
+
     client = _get_client()
 
     if reset:
         try:
             client.delete_collection(collection_name)
+            print(f"Old collection '{collection_name}' deleted.")
         except Exception:
             pass
 
-    return client.get_or_create_collection(
-        name=collection_name,
-        metadata={"hnsw:space": "cosine"}
+    return Chroma(
+        client=client,
+        collection_name=collection_name,
+        embedding_function=_embeddings,
+        collection_metadata={"hnsw:space": "cosine"}
     )
 
 
 def get_summary_collection():
-    client = _get_client()
 
-    return client.get_or_create_collection(
-        name=SUMMARY_COLLECTION,
-        metadata={"hnsw:space": "cosine"}
+    return Chroma(
+        client=_get_client(),
+        collection_name=SUMMARY_COLLECTION,
+        embedding_function=_embeddings,
+        collection_metadata={"hnsw:space": "cosine"}
     )
 
+
+def reset_summary_collection():
+
+    client = _get_client()
+
+    try:
+        client.delete_collection(SUMMARY_COLLECTION)
+        print("Old pdf_summaries collection deleted.")
+    except Exception:
+        print("No previous pdf_summaries collection found.")
+
+    collection = get_summary_collection()
+
+    print("New pdf_summaries collection created.")
+
+    return collection
+
+
+# ==============================
+# Index PDF Chunks
+# ==============================
 
 def index_chunks(
     chunks,
@@ -54,11 +109,12 @@ def index_chunks(
     batch=256,
     collection_name=COLLECTION
 ):
+
     if not chunks:
         print("No chunks to index.")
-        return
+        return 0
 
-    collection = get_collection(
+    vector_store = get_collection(
         collection_name=collection_name,
         reset=reset
     )
@@ -82,18 +138,16 @@ def index_chunks(
         metadatas = [
             {
                 "source": chunk["source"],
-                "page": chunk["page"]
+                "page": chunk["page"],
+                "chunk_id": chunk["id"]
             }
             for chunk in batch_chunks
         ]
 
-        embeddings = embed_documents(documents)
-
-        collection.upsert(
-            ids=ids,
-            documents=documents,
+        vector_store.add_texts(
+            texts=documents,
             metadatas=metadatas,
-            embeddings=embeddings
+            ids=ids
         )
 
         print(
@@ -101,39 +155,56 @@ def index_chunks(
         )
 
     print(
-        f"Successfully indexed {total} chunks "
-        f"in '{collection_name}'"
+        f"Successfully indexed {total} chunks in '{collection_name}'"
     )
 
+    return total
+
+
+# ==============================
+# Save PDF Summary
+# ==============================
 
 def save_summary(source, summary):
 
     if not summary or not summary.strip():
+        print(f"Empty summary for {source}. Not saved.")
         return False
 
-    collection = get_summary_collection()
+    vector_store = get_summary_collection()
 
-    summary_id = "summary_" + hashlib.sha256(
-        source.encode("utf-8")
-    ).hexdigest()
-
-    embeddings = embed_documents([summary])
-
-    collection.upsert(
-        ids=[summary_id],
-        documents=[summary],
-        embeddings=embeddings,
-        metadatas=[{"source": source}]
+    summary_id = (
+        "summary_"
+        + hashlib.sha256(
+            source.encode("utf-8")
+        ).hexdigest()
     )
+
+    vector_store.add_texts(
+        texts=[summary],
+        ids=[summary_id],
+        metadatas=[
+            {
+                "source": source,
+                "chunk_id": summary_id
+            }
+        ]
+    )
+
+    print(f"Summary saved: {source}")
 
     return True
 
 
+# ==============================
+# Get PDF Summary
+# ==============================
+
 def get_summary(source):
 
-    collection = get_summary_collection()
+    vector_store = get_summary_collection()
 
-    result = collection.get(
+    result = vector_store.get(
         where={"source": source},
         include=["documents", "metadatas"]
     )
@@ -147,85 +218,61 @@ def get_summary(source):
     }
 
 
+# ==============================
+# Search
+# ==============================
+
 def search(
     question,
     k=3,
-    threshold=0.65,
+    threshold=0.6,
     source=None,
     collection_name=COLLECTION,
     candidate_multiplier=CANDIDATE_MULTIPLIER
 ):
-    """
-    Semantic search using embeddings and cosine similarity.
-
-    1. Embed the question.
-    2. Retrieve more candidates than k.
-    3. Print raw Top 10 results before threshold.
-    4. Convert cosine distance to similarity.
-    5. Apply similarity threshold.
-    6. Remove duplicate chunks.
-    7. Sort by similarity score.
-    8. Return top k results.
-    """
 
     if not question or not question.strip() or k <= 0:
         return []
 
-    collection = get_collection(
+    vector_store = get_collection(
         collection_name=collection_name
     )
 
-    total_count = collection.count()
+    total_count = vector_store._collection.count()
 
     if total_count == 0:
         return []
-
-    query_embedding = embed_question(question)
 
     candidate_k = min(
         max(k * candidate_multiplier, 20),
         total_count
     )
 
-    query_args = {
-        "query_embeddings": [query_embedding],
-        "n_results": candidate_k,
-        "include": [
-            "documents",
-            "metadatas",
-            "distances"
-        ]
-    }
+    search_filter = {"source": source} if source else None
 
-    if source:
-        query_args["where"] = {"source": source}
+    results = vector_store.similarity_search_with_score(
+        query=question,
+        k=candidate_k,
+        filter=search_filter
+    )
 
-    results = collection.query(**query_args)
-
-    if not results["ids"] or not results["ids"][0]:
+    if not results:
         print("No raw retrieval results.")
         return []
 
-    ids = results["ids"][0]
-    documents = results["documents"][0]
-    metadatas = results["metadatas"][0]
-    distances = results["distances"][0]
-
-    # DEBUG: Print raw results BEFORE threshold
     print("\n========== RAW RETRIEVAL TOP 10 ==========")
     print(f"Question: {question}")
-    print(f"Candidates retrieved: {len(ids)}")
+    print(f"Candidates retrieved: {len(results)}")
     print(f"Threshold: {threshold}")
 
-    for i in range(min(10, len(ids))):
+    for i, (doc, distance) in enumerate(results[:10]):
 
-        distance = float(distances[i])
-        similarity = 1.0 - distance
-        metadata = metadatas[i] or {}
+        similarity = 1.0 - float(distance)
+        metadata = doc.metadata or {}
 
         print(
             f"Rank: {i + 1} | "
-            f"ID: {ids[i]} | "
+            f"ID: {metadata.get('chunk_id') or doc.id} | "
             f"Similarity: {similarity:.4f} | "
             f"Source: {metadata.get('source')} | "
             f"Page: {metadata.get('page')}"
@@ -236,23 +283,22 @@ def search(
     output = []
     seen_ids = set()
 
-    for i in range(len(ids)):
+    for doc, distance in results:
 
-        chunk_id = ids[i]
+        metadata = doc.metadata or {}
+        chunk_id = metadata.get("chunk_id") or doc.id
+
+        similarity = 1.0 - float(distance)
 
         if chunk_id in seen_ids:
             continue
 
-        similarity = 1.0 - float(distances[i])
-
         if similarity < threshold:
             continue
 
-        metadata = metadatas[i] or {}
-
         output.append({
             "id": chunk_id,
-            "text": documents[i],
+            "text": doc.page_content,
             "source": metadata.get("source"),
             "page": metadata.get("page"),
             "score": similarity
@@ -275,9 +321,20 @@ def search(
     return final_results
 
 
-def count():
-    return get_collection().count()
+# ==============================
+# Count
+# ==============================
 
+def count():
+
+    vector_store = get_collection()
+
+    return vector_store._collection.count()
+
+
+# ==============================
+# Get All Chunks
+# ==============================
 
 def get_all_chunks(
     batch_size=1000,
@@ -285,7 +342,7 @@ def get_all_chunks(
     collection_name=COLLECTION
 ):
 
-    collection = get_collection(
+    vector_store = get_collection(
         collection_name=collection_name
     )
 
@@ -306,7 +363,7 @@ def get_all_chunks(
         if source:
             get_args["where"] = {"source": source}
 
-        res = collection.get(**get_args)
+        res = vector_store.get(**get_args)
 
         if not res["ids"]:
             break
@@ -316,7 +373,7 @@ def get_all_chunks(
             metadata = res["metadatas"][i] or {}
 
             all_chunks.append({
-                "id": res["ids"][i],
+                "id": metadata.get("chunk_id", res["ids"][i]),
                 "text": res["documents"][i],
                 "source": metadata.get("source"),
                 "page": metadata.get("page")
@@ -325,3 +382,4 @@ def get_all_chunks(
         offset += len(res["ids"])
 
     return all_chunks
+   
