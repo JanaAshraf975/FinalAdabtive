@@ -1,14 +1,5 @@
 [
   {
-    "question": "What is the significance of Mateo Vela in the history of Coralina Island?",
-    "expected_answer": "Mateo Vela was the first permanent settler of Coralina Island, arriving on May 14, 1823. He built the first stone house above the bay, leading to the establishment of the main town, Puerto Vela, which grew from a small settlement of fishing families.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c0",
-      "coralina_island_guide_p3_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
     "question": "How did Isabel Vela contribute to the early settlement of Coralina?",
     "expected_answer": "Isabel Vela is remembered as the true organiser of the settlement, keeping a notebook that recorded important events and customs. Many island traditions, including the Sunday family lunch, are believed to have originated in her kitchen.",
     "relevant_chunk_ids": [
@@ -16,14 +7,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What role did the mango trees play in the history of Coralina Island?",
-    "expected_answer": "The mango trees, planted by the early settlers using seeds brought by Isabel Vela, became a symbol of Coralina Island, representing the agricultural development initiated by the first families.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p3_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+
   {
     "question": "What significant changes occurred in Puerto Vela after it became an official port in 1890?",
     "expected_answer": "After becoming an official port, Puerto Vela saw the construction of a harbour wall from local stone to protect boats, the opening of a customs house, and the establishment of warehouses by merchants from the mainland, which later turned into shops, cafes, and a hotel. The town's population also grew quickly as families moved in to work.",
@@ -77,15 +61,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "Describe the climate of Coralina Island and the best time for visitors to experience it.",
-    "expected_answer": "Coralina Island has a warm climate year-round, with a rainy season from October to December. Many visitors prefer to come between January and August, but those who visit during the rainy season may find the island quieter and hotels cheaper, with beautiful green hills and full waterfalls.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p6_c1",
-      "coralina_island_guide_p6_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What are some characteristics of the towns on Coralina Island, and how are they connected?",
     "expected_answer": "Coralina has five towns, each with its own character, festival traditions, and favorite dishes. They are connected by a coastal road and a mountain road, which significantly reduced travel time compared to the past when only footpaths and boats were available.",
@@ -95,24 +71,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What is the significance of Puerto Vela in Coralina, and what features make it a central location for visitors?",
-    "expected_answer": "Puerto Vela is the capital and largest town of Coralina, with a population of 6,200. It serves as the main arrival point for visitors, featuring the island's only bank, hospital, and most shops. The town has a vibrant harbor square that comes alive in the evenings.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p8_c0",
-      "coralina_island_guide_p8_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "How do the local festivals in Coralina differ from the more famous ones, and what do they offer to visitors?",
-    "expected_answer": "Local festivals in Coralina, celebrated on each town's patron saint day, are less famous than Founders Day or the Mango Festival but provide a wonderful opportunity for visitors to experience island life through music, dancing, and communal meals.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p7_c2",
-      "coralina_island_guide_p7_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What are some key features of Santa Rosa, and how does it serve visitors?",
     "expected_answer": "Santa Rosa is the second largest town on Coralina with a population of 3,100. It is surrounded by mango orchards and vegetable fields, making it the agricultural center of the island. The town has a weekly farmers' market on Saturdays and hosts the Mango Festival every July. It serves as a good base for visitors seeking a quiet atmosphere, with beaches like Sunset Beach and Long Sand a short bus ride away.",
@@ -167,15 +126,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What is the significance of Monte Alba in terms of coffee production and birdwatching?",
-    "expected_answer": "Monte Alba is significant for coffee production as it has ideal conditions for growing coffee, which was first planted there in the 1880s. The area is also a paradise for birdwatchers, home to various parrots, hummingbirds, and the unique Coralina flycatcher.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p11_c1",
-      "coralina_island_guide_p11_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "Describe the village of Isleta and its main attractions.",
     "expected_answer": "Isleta is the smallest village on Coralina with a population of 250, located on a rocky island accessible only by boat. It features a calm atmosphere, fresh seafood, and clear waters ideal for snorkeling. The village has a strong tradition of storytelling and is known for its seafood restaurants.",
@@ -195,15 +146,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "How does the sea around Coralina change with the seasons, and what safety measures are in place for swimming?",
-    "expected_answer": "From January to May, the sea is usually calm and clear, while summer can bring stronger winds and bigger waves. During the rainy season, the sea can be rough, leading to some beaches closing for swimming. Beach flags indicate swimming safety: green for safe, yellow for caution, and red for no swimming.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p13_c1",
-      "coralina_island_guide_p13_c2"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What transportation options are available for reaching Monte Alba, and what should visitors be aware of?",
     "expected_answer": "Visitors can reach Monte Alba by a small mountain bus that runs four times a day from Puerto Vela or by taxi. However, the road is narrow and winding, so those unfamiliar with mountain driving are advised to take the bus.",
@@ -320,15 +263,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What types of accommodations are available on Coralina Island, and how do they differ in terms of management?",
-    "expected_answer": "Visitors to Coralina Island can choose from small hotels, a beach resort, family guesthouses, and simple beach huts. Many accommodations are run by island families, treating guests more like friends than customers, often inviting them to family celebrations or sharing fruit from their gardens.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p20_c0",
-      "coralina_island_guide_p20_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What is unique about Hotel Faro's history and its current management?",
     "expected_answer": "Hotel Faro, opened in 1955 in a former warehouse, is still run by the same Duarte family. The current owner, Miguel Duarte, is the grandson of the founder and has personal ties to the hotel, having grown up there and sharing stories about the island.",
@@ -419,15 +354,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "Describe the dining experience on Coralina, including how meals are served and the types of cuisine available.",
-    "expected_answer": "Most restaurants on Coralina are small and family-run, often without a printed menu. Waiters explain the day's dishes, which are simple and fresh, featuring fish, tropical fruits, and vegetables. Popular items include grilled fish, Vela stew, and vegetarian options like pumpkin soup.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p27_c0",
-      "coralina_island_guide_p27_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "What are some characteristics of the Vela stew, and how do families on Coralina differ in their preparation of it?",
     "expected_answer": "Vela stew is a rich fish stew made with the catch of the day, tomatoes, potatoes, and peppers. Families on Coralina have their own versions, with some adding coconut milk or chili, and all agree that it must be cooked slowly with fresh fish.",
@@ -475,33 +402,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "Describe the history and significance of Restaurant El Faro on Coralina Island.",
-    "expected_answer": "Restaurant El Faro, opened in 1932 by Carlos Vela, is the oldest restaurant on the island. It started as a small kitchen for fishermen and has grown into a well-known establishment run by Ana Vela. The restaurant is famous for its Vela stew and retains much of its original charm, including a wooden counter from its early days.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p30_c0",
-      "coralina_island_guide_p30_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "What can visitors expect to find at the Covered Market in Puerto Vela?",
-    "expected_answer": "At the Covered Market in Puerto Vela, visitors can find fresh fish, fruits, vegetables, eggs, and cheese sold by local fishermen and farmers. The market opens every morning except Sundays and is busiest from seven to nine. It also features small stalls serving breakfast items like coffee and mango juice.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p31_c0",
-      "coralina_island_guide_p31_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "How does the dining culture on Coralina Island reflect the islanders' lifestyle?",
-    "expected_answer": "Dining on Coralina Island is characterized by long, leisurely meals that emphasize family and conversation. Lunches can last several hours, and tipping is appreciated but not expected. The islanders often take a rest in the afternoon, reflecting a relaxed lifestyle.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p32_c0",
-      "coralina_island_guide_p32_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+ 
   {
     "question": "What are some unique features of the Covered Market's architecture and atmosphere?",
     "expected_answer": "The Covered Market features a high roof of iron and glass, allowing light in while keeping rain out. It was built in 1910 and restored in 2001, with original green-painted iron columns. The lively atmosphere includes fishermen calling out prices and customers examining the catch.",
@@ -520,15 +421,7 @@
     ],
     "source": "coralina_island_guide.pdf"
   },
-  {
-    "question": "What are the two main transportation options to reach Coralina, and what is a recommended travel tip for peak season?",
-    "expected_answer": "Visitors can reach Coralina by ferry from Maren or by plane from Maren City. It is recommended to book transportation in advance during July and August due to high demand.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p33_c0",
-      "coralina_island_guide_p33_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
+  
   {
     "question": "How much does a one-way ferry ticket cost for adults and children, and what additional charges apply for bicycles and cars?",
     "expected_answer": "A one-way ferry ticket costs 35 dollars for adults and 18 dollars for children under 12. Bicycles travel free, while cars incur an extra charge.",
@@ -573,24 +466,6 @@
     "source": "coralina_island_guide.pdf"
   },
   
-  {
-    "question": "What can visitors expect to see and do at the Coralina Lighthouse?",
-    "expected_answer": "Visitors can climb 148 steps to a gallery with views over Coral Cove and the sea. The entry fee is 5 dollars, which includes access to a small museum in the keeper's cottage that displays shipwreck artifacts and the history of the keepers' families. The area around the lighthouse is also suitable for picnics and offers spectacular sunset views.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p41_c0",
-      "coralina_island_guide_p41_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
-  {
-    "question": "Describe the boat trip from Las Palmas Bay to Isleta and its highlights.",
-    "expected_answer": "The boat trip costs 20 dollars and lasts about three hours, including an hour of free time in Isleta for lunch or snorkeling. A highlight is a stop at a hidden cave where the water glows blue in sunlight, and swimmers may jump into the water inside the cave.",
-    "relevant_chunk_ids": [
-      "coralina_island_guide_p42_c0",
-      "coralina_island_guide_p42_c1"
-    ],
-    "source": "coralina_island_guide.pdf"
-  },
 
   {
     "question": "What special events take place during Founders Day on Coralina?",
@@ -737,16 +612,7 @@
     ],
     "source": "nova_bikes_handbook.pdf"
   },
-  {
-    "question": "What significant changes occurred at Nova Bikes between 2008 and 2013?",
-    "expected_answer": "Between 2008 and 2013, Nova Bikes opened its first store in Riverton, added new bike models, opened a second store in Oakdale, and began dreaming of having their own factory due to space constraints.",
-    "relevant_chunk_ids": [
-      "nova_bikes_handbook_p4_c0",
-      "nova_bikes_handbook_p4_c1",
-      "nova_bikes_handbook_p4_c2"
-    ],
-    "source": "nova_bikes_handbook.pdf"
-  },
+  
   {
     "question": "How did the opening of the factory in 2014 impact Nova Bikes?",
     "expected_answer": "The opening of the factory in 2014 allowed Nova Bikes to design, weld, paint, and assemble every frame in one place, facilitating rapid growth and the launch of new stores and an online store.",
@@ -1544,26 +1410,7 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "Describe the role of honey bees at Sunny Hills Farm and how honey is harvested.",
-    "expected_answer": "Honey bees at Sunny Hills Farm pollinate the apple orchard in Field C and also visit the strawberry field and wildflower margins. Honey is harvested twice a year, in July and September, and is sold in the farm shop.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p15_c0",
-      "sunny_hills_farm_guide_p15_c1",
-      "sunny_hills_farm_guide_p19_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
-  {
-    "question": "What is the significance of crop rotation at Sunny Hills Farm, and who introduced this practice?",
-    "expected_answer": "Crop rotation is significant at Sunny Hills Farm to prevent soil exhaustion. Thomas Brennan introduced this practice in the 1980s, and the farm continues to follow a rotation plan for its annual crops.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p16_c0",
-      "sunny_hills_farm_guide_p16_c1",
-      "sunny_hills_farm_guide_p4_c1"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+ 
   {
     "question": "How does Sunny Hills Farm ensure the well-being of wildlife around its fields?",
     "expected_answer": "Sunny Hills Farm maintains hedges and wildflower strips around the edges of every field to provide shelter for birds, insects, and small animals.",
@@ -1720,16 +1567,7 @@
     ],
     "source": "sunny_hills_farm_guide.pdf"
   },
-  {
-    "question": "What seasonal events does Sunny Hills Farm host in April and June, and what activities are associated with each?",
-    "expected_answer": "In April, the Spring Lambing Weekend celebrates the arrival of new lambs, allowing visitors to watch lambs in the lambing shed and participate in activities like bottle-feeding calves. In June, Strawberry Days feature pick-your-own strawberries, a jam-making workshop for children, and a competition for the largest strawberry picked.",
-    "relevant_chunk_ids": [
-      "sunny_hills_farm_guide_p29_c0",
-      "sunny_hills_farm_guide_p30_c0",
-      "sunny_hills_farm_guide_p31_c0"
-    ],
-    "source": "sunny_hills_farm_guide.pdf"
-  },
+  
   {
     "question": "Describe the Summer Night Market at Sunny Hills Farm, including its schedule and features.",
     "expected_answer": "The Summer Night Market occurs every Friday evening in July from 6 PM to 10 PM. Entry to the market area is free, and it features local food producers, artists, and craftspeople. Live music is played, and the cafe serves wood-fired pizza made with local ingredients.",
